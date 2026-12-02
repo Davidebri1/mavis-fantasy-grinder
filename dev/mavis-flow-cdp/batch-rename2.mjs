@@ -1,0 +1,56 @@
+import { connectRelay } from './relayclient.mjs';
+import fs from 'node:fs';
+import path from 'node:path';
+const DIR = path.dirname(process.argv[1]);
+const ex = (f) => fs.readFileSync(path.join(DIR, f), 'utf8');
+const relay = connectRelay();
+await relay.ready;
+function wt(p,ms){ return Promise.race([ p.then(function(r){return {ok:true,r:r};}).catch(function(e){return {ok:false,e:String(e.message).slice(0,140)};}), new Promise(function(res){setTimeout(function(){res({ok:false,e:'LOCAL_TIMEOUT'});},ms);}) ]); }
+async function txt(tool,args,ms){ ms=ms||25000; const res=await wt(relay.call(tool,args),ms); if(!res.ok) return 'ERR '+res.e; return res.r&&res.r.text!==undefined?res.r.text:JSON.stringify(res.r); }
+async function raw(tool,args,ms){ ms=ms||25000; const res=await wt(relay.call(tool,args),ms); return res.ok?res.r:null; }
+const TAB = Number(process.argv[2]);
+const items = JSON.parse(fs.readFileSync(process.argv[3], 'utf8'));
+const OUTP = process.argv[4];
+const ROOT = 'https://flow.google.com/u/0/project/d2402eb2-b5dd-437f-b906-7fb64674421c';
+const results = [];
+for (const it of items) {
+  let step = 'start';
+  try {
+    await txt('goto', { tabId: TAB, url: ROOT }, 25000);
+    await new Promise(function(r){setTimeout(r,7000);});
+    const open = await txt('evaluate', { tabId: TAB, maxChars: 1200, expression: "(() => { const want=" + JSON.stringify(it.source) + "; for (const t of document.querySelectorAll('flow-video-tile, flow-image-tile')) { const b=t.querySelector('.footer-left'); const n=b?(b.getAttribute('aria-label')||'').trim():''; if (n === want) { const img=t.querySelector('img'); (img||b).click(); return n; } } return null; })()" }, 20000);
+    if (!open) { results.push({ source: it.source, name: it.name, ok:false, err:'tile not found', step:step }); console.log('MISS', it.source); fs.writeFileSync(OUTP, JSON.stringify(results,null,1)); continue; }
+    await new Promise(function(r){setTimeout(r,3500);});
+    step = 'opened';
+    const f = await txt('evaluate', { tabId: TAB, maxChars: 900, expression: ex('expr-rename.js') }, 20000);
+    let F = {}; try { F = JSON.parse(String(f).trim()); } catch(e) {}
+    if (!F.found) { results.push({ source: it.source, name: it.name, ok:false, err:'no title field', step:step }); console.log('NOFIELD', it.source); fs.writeFileSync(OUTP, JSON.stringify(results,null,1)); continue; }
+    await txt('click', { tabId: TAB, x: F.x, y: F.y });
+    await new Promise(function(r){setTimeout(r,350);});
+    await txt('press_key', { tabId: TAB, keys: 'Control+a' });
+    await new Promise(function(r){setTimeout(r,200);});
+    await txt('type', { tabId: TAB, x: F.x, y: F.y, text: it.name });
+    await new Promise(function(r){setTimeout(r,600);});
+    step = 'typed';
+    // COMMIT: blur the field, then confirm the scene edit
+    await txt('press_key', { tabId: TAB, keys: 'Tab' });
+    await new Promise(function(r){setTimeout(r,900);});
+    const done = await txt('locate', { tabId: TAB, query: 'Done editing scene', limit: 4 });
+    const dm = done.match(/\[(e\d+)\]/);
+    if (dm) { await txt('click', { tabId: TAB, ref: dm[1], force: true }); await new Promise(function(r){setTimeout(r,2500);}); }
+    else { await txt('press_key', { tabId: TAB, keys: 'Escape' }); await new Promise(function(r){setTimeout(r,1200);}); }
+    step = 'committed';
+    const back = await txt('evaluate', { tabId: TAB, maxChars: 700, expression: ex('expr-readname.js') }, 20000);
+    let B = {}; try { B = JSON.parse(String(back).trim()); } catch(e) {}
+    results.push({ source: it.source, name: it.name, ok: B.value === it.name, readback: B.value, step:step });
+    console.log((B.value === it.name ? 'SET  ' : 'UNCLEAR ') + it.source + ' -> ' + B.value);
+    fs.writeFileSync(OUTP, JSON.stringify(results,null,1));
+  } catch (e) {
+    results.push({ source: it.source, name: it.name, ok:false, err: String(e).slice(0,140), step:step });
+    console.log('ERR', it.source, String(e).slice(0,100));
+    fs.writeFileSync(OUTP, JSON.stringify(results,null,1));
+  }
+}
+fs.writeFileSync(OUTP, JSON.stringify(results,null,1));
+console.log('DONE', results.length);
+relay.close();

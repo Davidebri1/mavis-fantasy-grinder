@@ -1,0 +1,445 @@
+{
+ "scannedAt": "2026-12-02T20:36:29.307Z",
+ "before": {
+  "tiles": 444,
+  "labels": 395,
+  "duplicateGroups": 48,
+  "duplicateTiles": 97,
+  "note": "baseline scan taken after one earlier validation removal (the original library scan showed 446 tiles)"
+ },
+ "after": {
+  "tiles": 395,
+  "labels": 395,
+  "duplicateGroups": 0,
+  "duplicateTiles": 0
+ },
+ "tilesRemoved": 49,
+ "labelsStillDuplicated": [],
+ "keepersMissing": [],
+ "groupsChecked": 48,
+ "allGroupsSingleTile": true,
+ "allKeepersPresent": true,
+ "renameVerification": {
+  "curatedNamesExactlyOnce": true,
+  "curatedNameCounts": {
+   "Alpenglow Mirror": 1,
+   "Cat on the Windowsill": 1,
+   "Moonrise over the Milky Way": 1,
+   "One Lit Window": 1,
+   "Sunbeams Through the Pines": 1,
+   "Neon Megalopolis Dusk": 1,
+   "Goku's Ultra Instinct": 1,
+   "Striding Down the Red Alley": 1,
+   "Waiting for the Comet": 1,
+   "Flaring in Blue Flame": 1,
+   "Drifting Through the Pine Valley": 1,
+   "Walking Through the Bamboo": 1,
+   "Windows on a Winter Night": 1,
+   "Nightfall in the Gorge": 1,
+   "Cathedral of Moss": 1,
+   "Menorca Cove": 1,
+   "Milford Sound in Rain": 1
+  },
+  "previousNamesAbsent": true,
+  "previousNameCounts": {
+   "Moonrise Tide": 0,
+   "Blue Flame Nebula": 0,
+   "Amber Alley Nights": 0,
+   "Comet Over the Meadow": 0,
+   "Blue Flame Column": 0,
+   "Morning Mist, Pine Valley": 0,
+   "Emerald Tunnel": 0,
+   "Rainfall in Milford": 0
+  },
+  "curatedNamesPresentOnce": 17,
+  "curatedNamesTotal": 17
+ },
+ "groups": [
+  {
+   "label": "Morning Mist, Pine Valley",
+   "before": 2,
+   "after": 0,
+   "expectedAfter": 0,
+   "keeperKept": true,
+   "keeper": null
+  },
+  {
+   "label": "ferrari-f40-night-drive-moewalls-com",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "12c07251"
+  },
+  {
+   "label": "ursa-major-ursa-minor-constellations.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "91660ce0"
+  },
+  {
+   "label": "spaceship-interior-with-view-planet-earth-3d-rendering.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "90003731"
+  },
+  {
+   "label": "milky-way.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "c0255b01"
+  },
+  {
+   "label": "sachin-khadka-TQO-r1-fdHc-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "3453490d"
+  },
+  {
+   "label": "puscas-adryan-OrSXmPEwqnc-unsplash.jpg",
+   "before": 3,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "907ffb84"
+  },
+  {
+   "label": "stunning-spiral-galaxy-vastness-space.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "727f99f0"
+  },
+  {
+   "label": "cosmic-nebula-space-background (2) - Copy - Copy.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "1958f8c8"
+  },
+  {
+   "label": "cosmic-nebula-space-background (1) - Copy - Copy.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "b2798178"
+  },
+  {
+   "label": "backdrop-stars-space-shiny-stars-may-be-seen-gradient-sky-night - Copy - Copy.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "dbf4660e"
+  },
+  {
+   "label": "a-chan_l-PCFSUVvrS6E-unsplash - Copy (2) - Copy.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "a337b7b8"
+  },
+  {
+   "label": "mak-WA9NI75iqlY-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "9c0a801c"
+  },
+  {
+   "label": "ashish-kumar-senapati-GnNYd0pfSoM-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "bb8ac294"
+  },
+  {
+   "label": "lu-ISv2fl07LyE-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "c26d70fd"
+  },
+  {
+   "label": "zhu-hongzhi-6HzJtgAbZgU-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "3605a11b"
+  },
+  {
+   "label": "tuna-ekici-0xySZZ8OK1o-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "c5b8d460"
+  },
+  {
+   "label": "sangam-sharma-cLJ0JngB4ts-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "414b630"
+  },
+  {
+   "label": "tim-oun-AakdaaDPLww-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "7218dcdc"
+  },
+  {
+   "label": "sangam-sharma-cLJ0JngB4ts-unsplash (1).jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "fea72860"
+  },
+  {
+   "label": "osman-icli-Mz5lK95oMHU-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "b333eafc"
+  },
+  {
+   "label": "sachin-khadka-TQO-r1-fdHc-unsplash (1).jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "72a5f260"
+  },
+  {
+   "label": "mario-canino-tMz6oeQ-X8Q-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "ee0d7c28"
+  },
+  {
+   "label": "sachin-khadka-7L2-sf19x78-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "6ba22038"
+  },
+  {
+   "label": "magnific_uploadreference_p8qtsE6ehw.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "d3322b4"
+  },
+  {
+   "label": "karsten-winegeart-_nVZCbYefrc-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "f72d4834"
+  },
+  {
+   "label": "queensland-australia-GicW29bfXYM-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "612b1318"
+  },
+  {
+   "label": "max-omen-R-CoXmMrWFk-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "17d9cd63"
+  },
+  {
+   "label": "mche-lee-gPGYhrbisXc-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "23811469"
+  },
+  {
+   "label": "the-metropolitan-museum-of-art-CZy5qMP6X7A-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "1f2ca7ac"
+  },
+  {
+   "label": "maciej-marko-z3d17lcC3Eo-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "8677bd0"
+  },
+  {
+   "label": "xy-yew-t8qOBhI198g-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "d2b8fa74"
+  },
+  {
+   "label": "valentin-lacoste-zclu21pUkQ4-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "892ca600"
+  },
+  {
+   "label": "kane-taylor-ex8adIIqwvM-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "5021fc3c"
+  },
+  {
+   "label": "rodrigo-kugnharski-V9UpOTGFOtA-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "47974daa"
+  },
+  {
+   "label": "GettyImages-1216668776",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "4e709851"
+  },
+  {
+   "label": "liam-pozz-yjmJBkKn26k-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "f48ad054"
+  },
+  {
+   "label": "spencer-watson-dEOC8M_lmxI-unsplash.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "c3b5eb94"
+  },
+  {
+   "label": "galaxy-night-landscape.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "84512c3c"
+  },
+  {
+   "label": "galaxy-deep-space-image-science-fiction-fantasy-high-resolution-ideal-wallpaper-print-elements-this-image-furnished-by-nasa - Copy.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "3a73eb8"
+  },
+  {
+   "label": "fatih-berat-orer-QXUmmF0rHWc-unsplash - Copy.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "b479cb33"
+  },
+  {
+   "label": "gatis-marcinkevics-a5uptAdUmjE-unsplash - Copy.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "542aedf8"
+  },
+  {
+   "label": "francesco-ungaro-1sW4bAPd2-A-unsplash - Copy.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "f95f2534"
+  },
+  {
+   "label": "cr-IG1yO9YDkqU-unsplash - Copy.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "3a7bc0e8"
+  },
+  {
+   "label": "francesco-ungaro-tKEyKVRxOwc-unsplash - Copy.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "ec1a43a0"
+  },
+  {
+   "label": "douglas-schneiders-LmOCyhsPMfg-unsplash - Copy.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "3c2b7670"
+  },
+  {
+   "label": "francesco-ungaro-kdBTa-E6RFU-unsplash - Copy.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "3031a724"
+  },
+  {
+   "label": "chuttersnap-Xl_aoOpoR9A-unsplash - Copy.jpg",
+   "before": 2,
+   "after": 1,
+   "expectedAfter": 1,
+   "keeperKept": true,
+   "keeper": "4cc86bd8"
+  }
+ ],
+ "allCuratedNamesExactlyOnce": true,
+ "allPreviousNamesAbsent": true
+}
