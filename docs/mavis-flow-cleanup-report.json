@@ -1,0 +1,35 @@
+{
+ "hoh_2K_1440x2560.png": {
+  "final": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\hoh_2K_1440x2560.jpg",
+  "final_bytes": 1242362,
+  "dimensions": [
+   1440,
+   2560
+  ],
+  "noise_sigma": 4.45,
+  "repair": "none",
+  "note": "no defect found at full res - re-encode only"
+ },
+ "menorca_2K_1440x2560.png": {
+  "final": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\menorca_2K_1440x2560.jpg",
+  "final_bytes": 1403232,
+  "dimensions": [
+   1440,
+   2560
+  ],
+  "noise_sigma": 5.93,
+  "repair": "none",
+  "note": "no defect found at full res - re-encode only"
+ },
+ "milford_2K_1440x2560.png": {
+  "final": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\milford_2K_1440x2560.jpg",
+  "final_bytes": 636172,
+  "dimensions": [
+   1440,
+   2560
+  ],
+  "noise_sigma": 0.0,
+  "repair": "none",
+  "note": "one ~2px bright speck in sky near [630,1020]; evaluated and LEFT IN PLACE - automated inpainting produced visible tan dots worse than the speck; depicted rain streaks and waterfalls retained as intended content"
+ }
+}
