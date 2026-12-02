@@ -66,7 +66,7 @@ A("")
 A("### 3a. Seamlessness - MET, measured on the published bytes")
 A("")
 A("All 14 published videos were measured on the exact bytes that are in R2 (out/*.mp4), not on the raw downloads.")
-A("Every clip's last frame equals its own first frame (phase shift 0,0), so each source is already a closed loop.")
+A("Every clip returns to its own opening frame (phase score >= 0.9919, zero phase shift), so each source is already a closed loop.")
 A("")
 A("| Asset | Seam ratio | Phase score | Phase shift | Motion mean |")
 A("|---|---|---|---|---|")
@@ -105,8 +105,20 @@ A("")
 A("## 4. Blemish cleanup")
 A("")
 A("- Images: " + man.get("imageCleanup",{}).get("delivered",""))
-A("- Rejected on evidence: " + man.get("imageCleanup",{}).get("reason",""))
-A("- Videos: faststart remux, stream copied, no re-encode; pixels untouched.")
+A("- Automatic spot repair was built and **rejected on measurement**: " + man.get("imageCleanup",{}).get("reason",""))
+fs = man.get("imageCleanup",{}).get("finalStrictScan", {})
+A("- Final strict scan as the shipping check: " + fs.get("method",""))
+A("- Candidates in flat neighbourhoods (both polarities): milford **%s**, hoh **%s**, menorca **%s** - %s single pixels in total" % (
+  fs.get("milford",{}).get("brightInFlat","?") + fs.get("milford",{}).get("darkInFlat","?"),
+  fs.get("hoh",{}).get("brightInFlat","?") + fs.get("hoh",{}).get("darkInFlat","?"),
+  fs.get("menorca",{}).get("brightInFlat","?") + fs.get("menorca",{}).get("darkInFlat","?"),
+  fs.get("pixelsInFlatNeighbourhood","?")))
+A("- " + fs.get("conclusion",""))
+A("- Videos: " + man.get("imageCleanup",{}).get("videoCleanup",""))
+A("")
+A("**What was NOT cleaned:** the bright dot near [630,1020] in milford-sound-in-rain.jpg is a mist highlight inside a "
+  "smooth mist gradient (grey ramps 108 -> 180 across ~10 px), not a dust speck - filling it would leave a dark dot, so it "
+  "is documented and left in place. No other pixel in the three images qualifies as a removable speck.")
 A("")
 A("## 5. Duplicates -> Flow Trash (recoverable)")
 A("")

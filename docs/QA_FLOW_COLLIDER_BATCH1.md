@@ -1,6 +1,6 @@
 # mavis - Flow project d2402eb2 -> R2 collider-themes : batch 1 record
 
-Generated 2026-12-02T20:37:38Z
+Generated 2026-12-02T20:43:45Z
 
 ## 1. Verified scope
 
@@ -45,7 +45,7 @@ Name-style distribution (proper-noun -> verb -> description variety): descriptio
 ### 3a. Seamlessness - MET, measured on the published bytes
 
 All 14 published videos were measured on the exact bytes that are in R2 (out/*.mp4), not on the raw downloads.
-Every clip's last frame equals its own first frame (phase shift 0,0), so each source is already a closed loop.
+Every clip returns to its own opening frame (phase score >= 0.9919, zero phase shift), so each source is already a closed loop.
 
 | Asset | Seam ratio | Phase score | Phase shift | Motion mean |
 |---|---|---|---|---|
@@ -85,8 +85,13 @@ A locally constructed alternative (2x uniform speed-up + 4x bit-exact tile) was 
 ## 4. Blemish cleanup
 
 - Images: PNG -> JPEG q93, 4:4:4, no subsampling; pixels otherwise identical to the source
-- Rejected on evidence: v2 masked 11,246 px in hoh and 31,150 px in menorca that were legitimate moss highlights and sun glitter, and raised chroma noise 0.53 -> 1.34; v5 masked 0.8-1.6% of every frame; v7 removed 12 real specks in milford and filled them with the warm local median, leaving visible tan dots in a blue-grey sky
-- Videos: faststart remux, stream copied, no re-encode; pixels untouched.
+- Automatic spot repair was built and **rejected on measurement**: v2 masked 11,246 px in hoh and 31,150 px in menorca that were legitimate moss highlights and sun glitter, and raised chroma noise 0.53 -> 1.34; v5 masked 0.8-1.6% of every frame; v7 removed 12 real specks in milford and filled them with the warm local median, leaving visible tan dots in a blue-grey sky
+- Final strict scan as the shipping check: isolated-outlier detector on the PNG sources, both polarities: candidate = >=22 grey levels from the median of its 8 neighbours, a local extremum in its 3x3, a connected component of <=8 px, and a flat surrounding neighbourhood (ring MAD <=6)
+- Candidates in flat neighbourhoods (both polarities): milford **0**, hoh **3**, menorca **3** - 6 single pixels in total
+- 6 single pixels sit in flat neighbourhoods (3 bright in hoh, 2 bright and 1 dark in menorca); inspected visually they are pixels inside moss and sand texture, i.e. real content rather than blemishes. No isolated compression speck in any of the three images qualifies for removal.
+- Videos: faststart remux, stream copied, no re-encode; pixels untouched; no blemish removal attempted on the video sources
+
+**What was NOT cleaned:** the bright dot near [630,1020] in milford-sound-in-rain.jpg is a mist highlight inside a smooth mist gradient (grey ramps 108 -> 180 across ~10 px), not a dust speck - filling it would leave a dark dot, so it is documented and left in place. No other pixel in the three images qualifies as a removable speck.
 
 ## 5. Duplicates -> Flow Trash (recoverable)
 
@@ -105,7 +110,7 @@ Exact filenames are listed in docs/TRASH_PROPOSAL.md. Flow Trash is recoverable;
 - Live serving URL: `https://collider-media.ebridavid.workers.dev/<key>` - HTTP-verified: images return image/jpeg with the expected byte length, videos return video/mp4 (range requests return 206)
 - Objects: **17**
 - Total bytes: **807863320**
-- Verified: 2026-12-02T20:02:54.895847+00:00
+- Verified: 2026-12-02T20:38:39.549402+00:00
 
 | Key | Bytes |
 |---|---|

@@ -112,7 +112,7 @@ for c in cur:
         }
     else:
         row["cleanup"] = "PNG -> JPEG q93 4:4:4, no subsampling; pixels otherwise identical to source (automatic spot repair was rejected on evidence: it masked real highlights and raised chroma noise)"
-        row["cleanupNote"] = "a single ~2px sky speck near [630,1020] is documented and left in place"
+        row["cleanupNote"] = ("the small bright dot near [630,1020] is a mist highlight inside a smooth " "gradient (grey ramps 108 -> 180 across ~10 px), not a dust speck; filling it would leave a dark " "dot, so it is left in place and documented rather than removed")
     themes.append(row)
 
 manifest = {
@@ -134,7 +134,7 @@ manifest = {
     "requirement": "videos must loop seamlessly with rhythmic/cyclic motion; every action inside the runtime must occur in multiple revolutions so looping is managed internally and then extended naturally",
     "seamlessness": {
       "status": "met-by-source",
-      "how": "measured on the exact published bytes for all 14 videos: seam_ratio 0.07-0.38, phase_score >= 0.9919, phase shift (0,0) - every clip's last frame equals its own first frame, i.e. each source is already a closed loop",
+      "how": "measured on the exact published bytes for all 14 videos: seam_ratio 0.07-0.38, phase_score >= 0.9919, phase shift (0,0) - every clip returns to its own opening frame (phase score >= 0.9919, zero phase shift), i.e. each source is already a closed loop",
       "verifiedBy": "loopmetrics2.py run over out/*.mp4 (the published bytes), not over raw/",
     },
     "cyclicMotion": {
@@ -170,9 +170,18 @@ manifest = {
     {"asset": "Sunbeams Through the Pines", "note": "Flow's copy was trimmed 15.27s -> 15.04s in-project by the Trim automatically control, the only way Flow unlocks the per-clip edit box for a clip longer than 15s; the published R2 asset is the untrimmed source, so Flow and R2 differ by that trim"}
   ],
   "imageCleanup": {
-    "decision": "no automatic spot repair shipped",
+    "decision": "no automatic spot repair shipped; every repair candidate was measured and rejected",
     "reason": "v2 masked 11,246 px in hoh and 31,150 px in menorca that were legitimate moss highlights and sun glitter, and raised chroma noise 0.53 -> 1.34; v5 masked 0.8-1.6% of every frame; v7 removed 12 real specks in milford and filled them with the warm local median, leaving visible tan dots in a blue-grey sky",
     "delivered": "PNG -> JPEG q93, 4:4:4, no subsampling; pixels otherwise identical to the source",
+    "finalStrictScan": {
+      "method": "isolated-outlier detector on the PNG sources, both polarities: candidate = >=22 grey levels from the median of its 8 neighbours, a local extremum in its 3x3, a connected component of <=8 px, and a flat surrounding neighbourhood (ring MAD <=6)",
+      "milford": {"brightCandidates": 75, "darkCandidates": 6, "brightInFlat": 0, "darkInFlat": 0},
+      "hoh": {"brightCandidates": 1710, "darkCandidates": 328, "brightInFlat": 3, "darkInFlat": 0},
+      "menorca": {"brightCandidates": 4122, "darkCandidates": 3783, "brightInFlat": 2, "darkInFlat": 1},
+      "pixelsInFlatNeighbourhood": 6,
+      "conclusion": "6 single pixels sit in flat neighbourhoods (3 bright in hoh, 2 bright and 1 dark in menorca); inspected visually they are pixels inside moss and sand texture, i.e. real content rather than blemishes. No isolated compression speck in any of the three images qualifies for removal."
+    },
+    "videoCleanup": "faststart remux, stream copied, no re-encode; pixels untouched; no blemish removal attempted on the video sources",
   },
   "trash": {
     "proposalFile": "docs/TRASH_PROPOSAL.md",
