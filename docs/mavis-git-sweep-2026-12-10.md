@@ -105,9 +105,11 @@ files (`web/configurator.html`, `tools/collider_config.py`, `dev/google_*.html`)
 3. **glm533flash-collider-files: the vendored `third_party/memex` tree (GPL-3.0) is left
    exactly as found.** A first pass removed it from tracking, and that was reverted in the
    same session: whether a GPL-3.0 vendored app stays tracked is Dave's call, not a side
-   effect of a sweep. Two files remain modified there:
-   `third_party/memex/pubspec.yaml` and a new
-   `third_party/memex/mavis-memex-vendor-notes.md`.
+   effect of a sweep. The tree is tracked, its GPL-3.0 licence text and attribution note
+   are in place, and the two files still being edited inside it
+   (`third_party/memex/lib/utils/user_storage.dart` and
+   `third_party/memex/mavis-memex-vendor-notes.md`) are live work from another session
+   working on the memex drop-in, so they were deliberately not committed by this sweep.
 4. **Diverged branches were pushed to new branches, not merged into `main`.** Forcing them
    onto `main` would have rewritten history. Where the branch's own commits applied
    cleanly they were cherry-picked into `main` (see the merge table above). The rest
