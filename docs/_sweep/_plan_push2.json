@@ -1,0 +1,86 @@
+[
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\gh_main_9d86",
+  "remote": "origin",
+  "branch": "closeout/20261210-ents-collider-source-builds-gh-main-9d86",
+  "setup": true
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\gh_main_keyless",
+  "remote": "origin",
+  "branch": "closeout/20261210-s-collider-source-builds-gh-main-keyless",
+  "setup": true
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\gh_mvl",
+  "remote": "origin",
+  "branch": "closeout/20261210-Documents-collider-source-builds-gh-mvl",
+  "setup": true
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\gh_v920n",
+  "remote": "origin",
+  "branch": "closeout/20261210-ocuments-collider-source-builds-gh-v920n",
+  "setup": true
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\gh_v920o1",
+  "remote": "origin",
+  "branch": "closeout/20261210-cuments-collider-source-builds-gh-v920o1",
+  "setup": true
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\live_916h",
+  "remote": "origin",
+  "branch": "closeout/20261210-cuments-collider-source-builds-live-916h",
+  "setup": true
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\main_v920",
+  "remote": "origin",
+  "branch": "closeout/20261210-cuments-collider-source-builds-main-v920",
+  "setup": true
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\restore_live",
+  "remote": "origin",
+  "branch": "closeout/20261210-ents-collider-source-builds-restore-live",
+  "setup": true
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\collider-source_v9_2_0",
+  "remote": "origin",
+  "branch": "closeout/20261210-Documents-collider-source-v9-2-0",
+  "setup": true
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\collider-source-Mimo",
+  "remote": "origin",
+  "branch": "main",
+  "setup": false
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\collider-source-Mimo\\.worktrees\\premium-market-phone",
+  "remote": "origin",
+  "branch": "fix/premium-market-phone-layout",
+  "setup": false
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\.mavis-review\\source-main",
+  "remote": "origin",
+  "branch": "closeout/20261210-Documents-mavis-review-source-main",
+  "setup": true
+ }
+]

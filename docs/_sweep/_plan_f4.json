@@ -1,0 +1,27 @@
+[
+ {
+  "action": "commit",
+  "stage": "add",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\flash41923",
+  "files": [
+   "docs/HIG_prd55.csv",
+   "docs/HIG_rubric.json",
+   "docs/QA_mavis-collider-consensus-defect-2026-11-22.md",
+   "docs/QA_mavis-collider-front-runner-testcard-2026-11-22.md",
+   "docs/QA_mavis-hig-action-items-2026-11-17.md",
+   "docs/QA_mavis-hig-worktree-review-2026-11-12.md",
+   "docs/hig_audit.json",
+   "docs/shots",
+   "docs/source_inventory.json"
+  ],
+  "message": "docs: add the HIG audit, action items and QA records",
+  "body": "The HIG PRD rows, rubric and audit output, the QA write-ups for the consensus defect and the front-runner test card, and the screenshots they reference.\nThese were sitting untracked in a second copy of this same branch; they are committed here in the registered worktree."
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\flash41923",
+  "remote": "origin",
+  "branch": "session-41924-argon-high",
+  "setup": false
+ }
+]
