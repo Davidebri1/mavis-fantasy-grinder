@@ -11,13 +11,14 @@ database were left untouched.
 
 | Metric | Before (15:03–15:05) | After (16:00, settled) | Change |
 |---|---:|---:|---:|
-| **Free commit** | **6.6 GB** | **10.0 – 10.9 GB** | **+3.4 to +4.3 GB** |
-| **Free RAM** | **6.8 GB** | **7.7 GB** | **+0.9 GB** |
-| **C: free disk** (the only local disk) | **4.8 GB** | **8.33 GB** | **+3.5 GB** |
-| E: / H: free | 4.6 GB | 8.1 GB | cloud quota, not local storage — see §1.1 |
+| **Free commit** | **6.6 GB** | **11.9 GB** | **+5.3 GB** |
+| **Free RAM** | **6.8 GB** | **8.8 GB** | **+2.0 GB** |
+| **C: free disk** (the only local disk) | **4.8 GB** | **8.47 GB** | **+3.7 GB** |
+| E: / H: free | 4.6 GB | 8.0 GB | cloud quota, not local storage — see §1.1 |
 | P: free | 1.5 GB | 1.46 GB | cloud quota, unchanged — separate Google account |
-| Processes running | 453 | 396 | −57 |
-| Commit released by stopping orphans | — | **4.69 GB** | measured per process at kill time |
+| Processes running | 453 | 390 | −63 |
+| Total process commit | 44.6 GB | 26.9 GB | −17.7 GB |
+| Commit released by stopping orphans | — | **4.72 GB** | measured per process at kill time (29 processes) |
 | Disk reclaimed by deleting my scratch | — | **2.84 GB** | 20 paths, all listed in §2.2 |
 
 **C: is the only local disk on this machine.** E:, H: and P: are Google Drive virtual mounts
@@ -77,8 +78,9 @@ CPU over a 5-second window**.
 | 8 | `node` device-tester servers ×2 | 42808, 39172 | 130 MB | 15.7 h | ports 8123/8124, no connections | ✅ |
 | 9 | `python -m http.server` previews ×3 | 25060, 37112, 39392 | 39 MB | 8.9–9.5 h | ports 8491/8492/8500, no connections | ✅ |
 | 10 | `chrome` GPU in idle devtools-MCP browser | 43284 | **1,564 MB** | — | died on its own between samples; verified gone | ✅ (self-exited) |
+| 11 | `node` closeout preview mirror | 42660 | 27 MB | 16.0 h | port 8011, no clients; hosted mirror at `collider-convene-8474.pages.dev` | ✅ |
 
-**Total commit released by stopping processes: 4,804 MB (4.69 GB).**
+**Total commit released by stopping processes: 4,830 MB (4.72 GB).**
 
 The two single biggest wasters were the `flutter_tester` harness holding **2.06 GB** for
 9 hours, and my own leftover Edge launcher tree holding **1.98 GB** across 15 processes for
@@ -216,6 +218,13 @@ entirely alone and am reporting it instead. The earlier file-level breakdown of 
 | `C:\Users\D\.lmstudio` | 6.20 GB | LM Studio models | his |
 | `C:\Users\D\.collider-bg-pipeline\collider-media` | 3.47 GB | my old Flow pipeline output | staged assets, may still be needed — needs your call |
 | `C:\Users\D\AppData\Local\.dartServer\.analysis-driver` | 2.33 GB | Dart analysis server cache | 256 buckets; it rebuilds itself, currently being written by the live build |
+
+**Left running on purpose:** the 10-port build-comparison harness on
+`127.0.0.1:8001–8010` (node `mavis-serve-builds.mjs`). It is the review harness for the
+Collider closeout and it still works — the ports whose local `build/web` roots I removed now
+**302-redirect to their hosted Pages equivalents** (8002 → `collider-build-mavis-6420`,
+8008 → `collider-build-source-main`, 8003 → `collider-build-argon-6420`, and so on), so no
+review link broke. Verified: all 10 ports return HTTP 200 or a working redirect.
 
 ### 5.3 One growing thing my own job is producing right now
 
