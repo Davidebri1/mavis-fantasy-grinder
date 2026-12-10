@@ -1,0 +1,2 @@
+﻿COMMIT-OK|C:\Users\D\Documents\gtoons|067d6ce|feat(cards): update the card catalogs, app shell and art pipeline
+COMMIT-OK|C:\Users\D\Documents\gtoons|e2f9aa1|chore(assets): add the classic and fable card art

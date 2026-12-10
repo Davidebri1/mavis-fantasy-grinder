@@ -1,0 +1,46 @@
+[
+ {
+  "action": "commit",
+  "stage": "add",
+  "repo": "C:\\Users\\D\\Documents\\gtoons",
+  "files": [
+   "assets/combined_cards_catalog.json",
+   "assets/fable_cards_catalog.csv",
+   "assets/fable_cards_catalog.json",
+   "docs/SPEC_AND_ACTION_TRACKER.md",
+   "lib/web/combined_cards_catalog.json",
+   "lib/web/fable_cards_catalog.json",
+   "lib/web/ftoons.css",
+   "lib/web/ftoons_engine.js",
+   "lib/web/ftoons_ui.js",
+   "lib/web/index.html",
+   "lib/web/manifest.webmanifest",
+   "lib/web/sw.js",
+   "scripts/build_fable_catalog.py",
+   "scripts/build_index_html.py",
+   "scripts/make_contact_sheets.py",
+   "server.py",
+   "tests/engine_tests.mjs",
+   "tests/verify_app_e2e.py",
+   "scripts/gen_8_missing.py",
+   "scripts/m19_art_pipeline.py",
+   "scripts/m20_art_pipeline.py",
+   "scripts/m20_art_repair.py",
+   "scripts/poll_horde.py"
+  ],
+  "message": "feat(cards): update the card catalogs, app shell and art pipeline",
+  "body": "Catalog and app shell updates for the new card set, plus the art pipeline scripts (gen_8_missing, the m19/m20 pipeline and repair pass, and poll_horde) and the catalog and build scripts they pair with."
+ },
+ {
+  "action": "commit",
+  "stage": "add",
+  "repo": "C:\\Users\\D\\Documents\\gtoons",
+  "files": [
+   "assets/fable_cards",
+   "lib/web/assets/fable_cards",
+   "lib/web/assets/classic_cards"
+  ],
+  "message": "chore(assets): add the classic and fable card art",
+  "body": "The regenerated card images for the new set: 136 updated fable cards plus the new classic and fable card files.\nThis repo has no remote configured, so these commits stay local."
+ }
+]
