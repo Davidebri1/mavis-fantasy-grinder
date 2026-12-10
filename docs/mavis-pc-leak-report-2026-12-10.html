@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mavis PC leak report - 2026-12-10</title>
+<style>
+  :root{
+    --ink:#111214; --ink-2:#5a6068; --ink-3:#8b929c;
+    --line:#e6e8ec; --line-2:#f0f2f5; --bg:#fbfbfc; --card:#fff;
+    --ok:#0f7b4f; --ok-bg:#e8f6ee; --warn:#8a5a00; --warn-bg:#fdf3e0;
+    --bad:#a32020; --bad-bg:#fbeaea; --info:#2c5aa0; --info-bg:#eaf1fb;
+    --muted:#5a6068; --muted-bg:#f0f1f4; --accent:#14161a;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:var(--bg); color:var(--ink);
+    font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",Inter,Roboto,Helvetica,Arial,sans-serif;
+    -webkit-font-smoothing:antialiased;
+  }
+  .band{background:var(--accent); color:#fff; padding:38px 20px 34px}
+  .band .inner{max-width:1400px; margin:0 auto}
+  .band h1{margin:0; font-size:26px; letter-spacing:-.02em; font-weight:650}
+  .band p{margin:8px 0 0; color:#b9bec7; font-size:14px; max-width:92ch}
+  .tiles{max-width:1400px; margin:-22px auto 0; padding:0 20px; display:grid; gap:12px;
+    grid-template-columns:repeat(auto-fit,minmax(168px,1fr)); position:relative}
+  .tile{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; box-shadow:0 1px 2px rgba(16,18,22,.04)}
+  .tile .n{font-size:23px; font-weight:640; letter-spacing:-.02em}
+  .tile .n small{font-size:13px; font-weight:600; color:var(--ok); letter-spacing:0}
+  .tile .l{font-size:11.5px; color:var(--ink-3); text-transform:uppercase; letter-spacing:.06em; margin-top:3px}
+  main{max-width:1400px; margin:26px auto 60px; padding:0 20px}
+  h2{font-size:18px; letter-spacing:-.01em; margin:32px 0 12px}
+  h2:first-child{margin-top:0}
+  .sub{color:var(--ink-2); font-size:13.5px; margin:-6px 0 14px; max-width:96ch}
+  .card{background:var(--card); border:1px solid var(--line); border-radius:12px; overflow:auto}
+  table{width:100%; border-collapse:collapse; font-size:13.5px}
+  thead th{background:#f7f8fa; text-align:left; font-weight:600; color:var(--ink-2);
+    padding:11px 12px; border-bottom:1px solid var(--line); white-space:nowrap; font-size:12px; letter-spacing:.02em}
+  tbody td{padding:11px 12px; border-bottom:1px solid var(--line-2); vertical-align:top}
+  tbody tr:last-child td{border-bottom:0}
+  tbody tr:hover{background:#fbfcfd}
+  td.num{text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums}
+  td.mono, code{font:12.5px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+  td.mono{background:#f7f8fa; white-space:nowrap}
+  .path{font:12px/1.5 ui-monospace,SFMono-Regular,Menlo,Consolas,monospace; color:var(--ink-2); word-break:break-all}
+  .badge{display:inline-block; padding:3px 9px; border-radius:999px; font-size:11.5px; font-weight:600; white-space:nowrap}
+  .badge.ok{background:var(--ok-bg); color:var(--ok)}
+  .badge.warn{background:var(--warn-bg); color:var(--warn)}
+  .badge.bad{background:var(--bad-bg); color:var(--bad)}
+  .badge.info{background:var(--info-bg); color:var(--info)}
+  .badge.muted{background:var(--muted-bg); color:var(--muted)}
+  .beforeafter{display:grid; grid-template-columns:1fr 1fr; gap:12px}
+  .ba{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px}
+  .ba h3{margin:0 0 12px; font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--ink-3); font-weight:600}
+  .ba .row{display:flex; align-items:center; gap:12px; margin:9px 0}
+  .ba .row .k{width:132px; flex:none; font-size:13px; color:var(--ink-2)}
+  .bar{flex:1; height:9px; background:var(--line-2); border-radius:999px; overflow:hidden}
+  .bar span{display:block; height:100%; border-radius:999px; background:var(--info)}
+  .bar.ok span{background:var(--ok)}
+  .ba .v{width:104px; flex:none; text-align:right; font-size:13px; font-variant-numeric:tabular-nums; color:var(--ink)}
+  .note{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-top:14px}
+  .note.warn{border-left:3px solid var(--warn)}
+  .note.info{border-left:3px solid var(--info)}
+  .note h3{margin:0 0 8px; font-size:15px; letter-spacing:-.01em}
+  .note p{margin:0 0 8px; color:var(--ink-2)}
+  .note p:last-child{margin-bottom:0}
+  .bar2{display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin-top:12px}
+  .gauge{background:#fff; border:1px solid var(--line); border-radius:10px; padding:12px 14px}
+  .gauge .lab{font-size:11.5px; color:var(--ink-3); text-transform:uppercase; letter-spacing:.05em}
+  .gauge .val{font-size:19px; font-weight:640; margin:5px 0 7px; font-variant-numeric:tabular-nums}
+  .gauge .bar{height:7px}
+  ul{margin:0; padding-left:18px; color:var(--ink-2)}
+  li{margin:5px 0}
+  footer{max-width:1400px; margin:0 auto 50px; padding:0 20px; color:var(--ink-3); font-size:12.5px}
+  @media (max-width:860px){
+    .band{padding:28px 16px 26px} .band h1{font-size:21px}
+    .tiles{padding:0 16px; grid-template-columns:repeat(auto-fit,minmax(132px,1fr))}
+    main{padding:0 16px} .beforeafter{grid-template-columns:1fr}
+    .ba .row .k{width:104px}
+  }
+</style>
+</head>
+<body>
+<div class="band"><div class="inner">
+  <h1>PC leak report &mdash; 2026-12-10</h1>
+  <p>Measured on this machine 15:03&ndash;15:52 EST. Two samples, minutes apart, so every figure below is growth rather than a snapshot.
+     Nothing of yours was deleted, no software was changed, the Recycle Bin was not emptied, and <code>.gemini</code> and every conversation database were left alone.</p>
+</div></div>
+
+<div class="tiles">
+  <div class="tile"><div class="n">9.2 <small>GB</small></div><div class="l">Free commit &middot; was 6.6</div></div>
+  <div class="tile"><div class="n">+4.2 <small>GB</small></div><div class="l">C: free disk</div></div>
+  <div class="tile"><div class="n">4.69 <small>GB</small></div><div class="l">Commit released</div></div>
+  <div class="tile"><div class="n">2.84 <small>GB</small></div><div class="l">Disk reclaimed</div></div>
+  <div class="tile"><div class="n">28</div><div class="l">Processes stopped</div></div>
+  <div class="tile"><div class="n">20</div><div class="l">Temp paths removed</div></div>
+</div>
+
+<main>
+
+<h2>Before and after</h2>
+<p class="sub">Commit limit was 46.67 GB throughout and the pagefile stayed at its full 16&nbsp;GB. Nothing was shrunk to flatter the numbers.</p>
+<div class="beforeafter">
+  <div class="ba">
+    <h3>Before &mdash; 15:05</h3>
+    <div class="row"><span class="k">Free commit</span><span class="bar"><span style="width:14%"></span></span><span class="v">6.6 GB</span></div>
+    <div class="row"><span class="k">Free RAM</span><span class="bar"><span style="width:14%"></span></span><span class="v">6.8 GB</span></div>
+    <div class="row"><span class="k">C: free disk</span><span class="bar"><span style="width:1%"></span></span><span class="v">4.8 GB</span></div>
+    <div class="row"><span class="k">E: free disk</span><span class="bar"><span style="width:1%"></span></span><span class="v">4.6 GB</span></div>
+    <div class="row"><span class="k">P: free disk</span><span class="bar"><span style="width:0.3%"></span></span><span class="v">1.5 GB</span></div>
+    <div class="row"><span class="k">Processes</span><span class="bar"><span style="width:100%"></span></span><span class="v">453</span></div>
+    <div class="row"><span class="k">Process commit</span><span class="bar"><span style="width:96%"></span></span><span class="v">44.6 GB</span></div>
+  </div>
+  <div class="ba">
+    <h3>After &mdash; 15:52</h3>
+    <div class="row"><span class="k">Free commit</span><span class="bar ok"><span style="width:20%"></span></span><span class="v">9.2 GB</span></div>
+    <div class="row"><span class="k">Free RAM</span><span class="bar ok"><span style="width:14%"></span></span><span class="v">6.6 GB</span></div>
+    <div class="row"><span class="k">C: free disk</span><span class="bar ok"><span style="width:1.9%"></span></span><span class="v">9.0 GB</span></div>
+    <div class="row"><span class="k">E: free disk</span><span class="bar ok"><span style="width:1.8%"></span></span><span class="v">8.6 GB</span></div>
+    <div class="row"><span class="k">P: free disk</span><span class="bar"><span style="width:0.3%"></span></span><span class="v">1.5 GB</span></div>
+    <div class="row"><span class="k">Processes</span><span class="bar ok"><span style="width:90%"></span></span><span class="v">407</span></div>
+    <div class="row"><span class="k">Process commit</span><span class="bar ok"><span style="width:80%"></span></span><span class="v">37.5 GB</span></div>
+  </div>
+</div>
+
+<div class="note warn">
+  <h3>Why free RAM did not rise</h3>
+  <p>A live <code>flutter build</code> for the premium-market job started at 15:46 and holds <strong>3.3&nbsp;GB of commit on its own</strong> (3 dart processes).
+     The leak I removed and the build that replaced it are about the same size. The 4.7&nbsp;GB that was being wasted on dead processes is gone and went back to the disk &mdash;
+     the machine was fighting for memory before and it is fighting for memory now, but it is no longer fighting two battles at once.</p>
+</div>
+
+<h2>What leaked &mdash; and what I stopped</h2>
+<p class="sub">Every row was confirmed by three independent signals before anything was stopped: <strong>parent process dead</strong>, <strong>zero established connections</strong>, and <strong>0.00&nbsp;s CPU over a 5-second window</strong>.</p>
+<div class="card">
+<table>
+<thead><tr><th>Process</th><th>PIDs</th><th class="num">Commit held</th><th class="num">Age</th><th>Proof it was dead</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td><strong>flutter_tester</strong> &mdash; test harness</td><td class="mono">30636</td><td class="num"><strong>2,059 MB</strong></td><td class="num">9.1 h</td><td>Parent PID 8548 gone; 0.0&nbsp;s CPU</td><td><span class="badge ok">Stopped</span></td></tr>
+<tr><td><strong>flutter_tester</strong> &mdash; second harness</td><td class="mono">38108</td><td class="num">275 MB</td><td class="num">9.1 h</td><td>Same dead parent tree</td><td><span class="badge ok">Stopped</span></td></tr>
+<tr><td>dart &mdash; test VM</td><td class="mono">44312</td><td class="num">2 MB</td><td class="num">9.1 h</td><td>Child of the same dead tree</td><td><span class="badge ok">Stopped</span></td></tr>
+<tr><td>cmd &mdash; <code>flutter.bat test</code></td><td class="mono">21452</td><td class="num">4 MB</td><td class="num">9.1 h</td><td>Parent gone</td><td><span class="badge ok">Stopped</span></td></tr>
+<tr><td><strong>msedge</strong> GPU + renderer</td><td class="mono">18316, 18340</td><td class="num"><strong>741 + 740 MB</strong></td><td class="num">41.8 h</td><td>My own Dec-8 launcher profile; no client</td><td><span class="badge ok">Stopped</span></td></tr>
+<tr><td><strong>msedge</strong> tree &mdash; 15 processes</td><td class="mono">27400 + 14</td><td class="num">2,036 MB</td><td class="num">41.8 h</td><td><code>collider-launcher-edge-20261208-212216</code></td><td><span class="badge ok">Stopped</span></td></tr>
+<tr><td>cloudflared quick tunnels &times;4</td><td class="mono">38492, 41692,<br>16080, 12040</td><td class="num">259 MB</td><td class="num">14&ndash;15 h</td><td>All four aimed at port 8488 &mdash; nothing listening</td><td><span class="badge ok">Stopped</span></td></tr>
+<tr><td>node &mdash; device-tester servers &times;2</td><td class="mono">42808, 39172</td><td class="num">130 MB</td><td class="num">15.7 h</td><td>Ports 8123 / 8124; no connections</td><td><span class="badge ok">Stopped</span></td></tr>
+<tr><td>python &mdash; <code>http.server</code> previews &times;3</td><td class="mono">25060, 37112, 39392</td><td class="num">39 MB</td><td class="num">8.9&ndash;9.5 h</td><td>Ports 8491 / 8492 / 8500; no connections</td><td><span class="badge ok">Stopped</span></td></tr>
+<tr><td>chrome GPU in idle devtools-MCP browser</td><td class="mono">43284</td><td class="num">1,564 MB</td><td class="num">&mdash;</td><td>Died on its own between samples</td><td><span class="badge ok">Self-exited</span></td></tr>
+</tbody>
+</table>
+</div>
+<p class="sub" style="margin-top:10px"><strong>Total commit released by stopping processes: 4,804&nbsp;MB (4.69&nbsp;GB).</strong> The two biggest wasters were the <code>flutter_tester</code> harness holding 2.06&nbsp;GB for 9 hours, and my own leftover Edge launcher holding 1.98&nbsp;GB across 15 processes for <strong>41.8 hours</strong>.</p>
+
+<h2>Temporary output my own jobs created &mdash; and I removed</h2>
+<p class="sub">All 20 paths are scratch created by my jobs. Each was checked against every running process's command line first: <strong>zero live processes referenced any of them</strong>.</p>
+<div class="card">
+<table>
+<thead><tr><th class="num">Size</th><th>Full path</th><th>Kind</th></tr></thead>
+<tbody>
+<tr><td class="num">575 MB</td><td class="path">C:\Users\D\AppData\Local\Temp\flutter_tools.80798fad</td><td>flutter tool temp scratch</td></tr>
+<tr><td class="num">269.5 MB</td><td class="path">C:\Users\D\AppData\Local\Temp\flutter_tools.9afb923c</td><td>flutter tool temp scratch</td></tr>
+<tr><td class="num">246.4 MB</td><td class="path">C:\Users\D\AppData\Local\Temp\flutter_tools.b1a56882</td><td>flutter tool temp scratch</td></tr>
+<tr><td class="num">124.4 MB</td><td class="path">C:\Users\D\AppData\Local\Temp\flutter_tools.3d539d84</td><td>flutter tool temp scratch</td></tr>
+<tr><td class="num">6.1 MB</td><td class="path">C:\Users\D\AppData\Local\Temp\flutter_tools.33f82b3e</td><td>flutter tool temp scratch</td></tr>
+<tr><td class="num">523.3 MB</td><td class="path">C:\Users\D\AppData\Local\Temp\collider-launcher-edge-20261208-212216</td><td>my launcher browser profile</td></tr>
+<tr><td class="num">129.1 MB</td><td class="path">C:\Users\D\AppData\Local\Temp\collider-launcher-edge-20261208-213440</td><td>my launcher browser profile</td></tr>
+<tr><td class="num">114.1 MB</td><td class="path">C:\Users\D\AppData\Local\Temp\collider-launcher-edge-20261208-213858</td><td>my launcher browser profile</td></tr>
+<tr><td class="num">37.5 MB</td><td class="path">C:\Users\D\AppData\Local\Temp\collider-launcher-chrome</td><td>my launcher browser profile</td></tr>
+<tr><td class="num">50.2 MB</td><td class="path">C:\Users\D\AppData\Local\Temp\collider-launcher-chrome-20261208-212658</td><td>my launcher browser profile</td></tr>
+<tr><td class="num">50.2 MB</td><td class="path">C:\Users\D\AppData\Local\Temp\collider-launcher-chrome-20261208-213235</td><td>my launcher browser profile</td></tr>
+<tr><td class="num">50.2 MB</td><td class="path">C:\Users\D\AppData\Local\Temp\collider-launcher-chrome-20261208-213716</td><td>my launcher browser profile</td></tr>
+<tr><td class="num">6 MB</td><td class="path">C:\Users\D\AppData\Local\Temp\collider-launcher-chrome-20261208-214020</td><td>my launcher browser profile</td></tr>
+<tr><td class="num">153.9 MB</td><td class="path">C:\Users\D\AppData\Local\Temp\collider-baseline-8474</td><td>my scratch baseline copy</td></tr>
+<tr><td class="num">142.9 MB</td><td class="path">C:\Users\D\AppData\Local\Temp\collider-baseline-8474.tar</td><td>my scratch baseline copy</td></tr>
+<tr><td class="num">49.2 MB</td><td class="path">C:\Users\D\Documents\.mavis-review\source-main\build</td><td>gitignored flutter build output</td></tr>
+<tr><td class="num">234.5 MB</td><td class="path">C:\Users\D\Documents\collider_flutter_ARGON_8474\.worktrees\feat-home-consensus-voting\build</td><td>gitignored flutter build output</td></tr>
+<tr><td class="num">49.2 MB</td><td class="path">C:\Users\D\Documents\collider-source-Mimo\.worktrees\live-wallpaper-resume\build</td><td>gitignored flutter build output</td></tr>
+<tr><td class="num">92 MB</td><td class="path">C:\Users\D\Documents\collider_flutter_ARGON_8474\build</td><td>gitignored flutter build output</td></tr>
+</tbody>
+</table>
+</div>
+<p class="sub" style="margin-top:10px"><strong>Total disk reclaimed: 2,904&nbsp;MB (2.84&nbsp;GB).</strong> Safety check after deletion &mdash; <code>git status --porcelain</code> on all three repos and both worktrees returned <strong>zero deleted tracked files</strong>. Every path removed was either in <code>%TEMP%</code> or in a gitignored, regenerable <code>build/</code> directory.</p>
+
+<h2>Needs your decision &mdash; reported, not touched</h2>
+
+<div class="bar2">
+  <div class="gauge"><div class="lab">C:\Users\D\.gemini</div><div class="val">22.63 GB</div><div class="bar"><span style="width:100%; background:var(--warn)"></span></div><div class="lab" style="margin-top:7px; text-transform:none; letter-spacing:0">0 files changed in 60 min &mdash; growth has stopped</div></div>
+  <div class="gauge"><div class="lab">uv package cache</div><div class="val">30.95 GB</div><div class="bar"><span style="width:100%; background:var(--warn)"></span></div><div class="lab" style="margin-top:7px; text-transform:none; letter-spacing:0">C:\Users\D\AppData\Local\uv\cache</div></div>
+  <div class="gauge"><div class="lab">Claude-Data</div><div class="val">10.31 GB</div><div class="bar"><span style="width:33%"></span></div><div class="lab" style="margin-top:7px; text-transform:none; letter-spacing:0">installed app data</div></div>
+  <div class="gauge"><div class="lab">Downloads</div><div class="val">7.87 GB</div><div class="bar"><span style="width:25%"></span></div><div class="lab" style="margin-top:7px; text-transform:none; letter-spacing:0">your files</div></div>
+  <div class="gauge"><div class="lab">collider-bg-pipeline</div><div class="val">3.47 GB</div><div class="bar"><span style="width:11%"></span></div><div class="lab" style="margin-top:7px; text-transform:none; letter-spacing:0">my old Flow output</div></div>
+  <div class="gauge"><div class="lab">Dart analysis cache</div><div class="val">2.33 GB</div><div class="bar"><span style="width:8%"></span></div><div class="lab" style="margin-top:7px; text-transform:none; letter-spacing:0">rebuilds itself; live build writing now</div></div>
+</div>
+
+<div class="note info">
+  <h3>The 6.22&nbsp;GiB Recycle Bin was already empty &mdash; and not by me</h3>
+  <p>The brief cites a Recycle Bin holding 197,439 files / 6.22&nbsp;GiB. I measured it at <strong>8 files / 0.01&nbsp;GB</strong> across C:, E:, H: and P:. I did not empty it and deleted nothing from it. It was already empty when I looked.</p>
+  <p>This matters for the before/after: roughly <strong>6.2&nbsp;GB was reclaimed before I started</strong>, which is why C: free space rose more than the 2.84&nbsp;GB I deleted plus the process releases.</p>
+</div>
+
+<div class="note">
+  <h3>One growing thing my own live job is producing</h3>
+  <p><code>C:\Users\D\Documents\collider-source-Mimo\.worktrees\mavis-premium-market-media\artifacts\qa\</code> holds five Chrome QA profiles, <strong>1,029&nbsp;MB total</strong>, all untracked, all written in the last 90 minutes: <code>.chrome-live-before</code> 299.8&nbsp;MB, <code>.chrome-amb-live</code> 300.1&nbsp;MB, <code>.chrome-card-live</code> 299.1&nbsp;MB, <code>.chrome-asset-pine</code> 58.0&nbsp;MB, <code>.chrome-tl-pine</code> 58.1&nbsp;MB.</p>
+  <p>Not removed &mdash; the job using them is still running. They should be deleted by the job that made them, once it finishes.</p>
+</div>
+
+<h2>What I did not touch</h2>
+<div class="card">
+<table>
+<thead><tr><th>Thing</th><th>Status</th></tr></thead>
+<tbody>
+<tr><td><code>C:\Users\D\.gemini</code> &mdash; 22.63 GB</td><td><span class="badge muted">Untouched</span> explicitly out of scope</td></tr>
+<tr><td>Recycle Bin, all volumes</td><td><span class="badge muted">Not emptied</span> already empty, not by me</td></tr>
+<tr><td><code>C:\Users\D\.mavis</code> / <code>.minimax</code> &mdash; session DBs</td><td><span class="badge muted">Untouched</span> running app's own state</td></tr>
+<tr><td>Any file of yours</td><td><span class="badge ok">No deletions</span> outside %TEMP% and gitignored <code>build/</code></td></tr>
+<tr><td>Installed software</td><td><span class="badge ok">No change</span> nothing uninstalled or disabled</td></tr>
+<tr><td>Pagefile (16 GB)</td><td><span class="badge ok">Untouched</span> left at full size</td></tr>
+<tr><td>Git history, branches, remotes</td><td><span class="badge ok">Untouched</span> no commits or pushes</td></tr>
+<tr><td>The live premium-market job</td><td><span class="badge ok">Untouched</span> still building normally</td></tr>
+<tr><td>Chrome / Edge / ChatGPT / Notepad</td><td><span class="badge ok">Untouched</span> all verified alive afterwards</td></tr>
+<tr><td>chrome-devtools MCP tooling</td><td><span class="badge ok">Verified working</span> list_pages returns a live page</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>How this was verified</h2>
+<div class="note">
+<ul>
+  <li>Two independent memory samples 7 minutes apart, plus a 5-second CPU-delta window, plus a parent-PID liveness check &mdash; three signals had to agree before a process was stopped.</li>
+  <li>Established-connection check on all 13 ports the candidate servers listened on: <strong>zero inbound connections anywhere</strong>.</li>
+  <li><code>git status --porcelain</code> on all three repos and both worktrees after deletion: <strong>zero deleted tracked files</strong>.</li>
+  <li><code>.NET</code> <code>Directory.GetFiles</code> enumeration cross-checked against <code>robocopy /L</code> and <code>Get-ChildItem</code> on every reported folder. This is how the 8.4&nbsp;GB double-count in <code>Documents\Codex</code> was caught &mdash; <code>robocopy</code> counted 7 directory symlinks twice. Authoritative figure: <strong>1.718&nbsp;GB / 33,431 files</strong>.</li>
+  <li>After cleanup: deployed <code>collider-build-source-main.pages.dev</code> returns HTTP&nbsp;200; the live job's worktree shows fresh writes every 5 minutes.</li>
+  <li>Volume free space read three times in a row to confirm the figures were stable, not transient.</li>
+</ul>
+</div>
+
+</main>
+<footer>
+Raw measurement data: <code>mavis-pc-leak-audit/</code> &mdash; <code>killed.csv</code> (every process with the commit it held and the reason), <code>removed.csv</code> (every path, size, kind), <code>mem-samples.csv</code> (8 one-minute samples), <code>disk-top.csv</code>, <code>disk-sizes.csv</code>, <code>growth-t1.json</code>.
+</footer>
+</body>
+</html>
