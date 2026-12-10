@@ -2,7 +2,7 @@
 
 Generated from `tracker.json` by `runner/build-roles-table.mjs`. It cannot disagree with the tracker.
 
-- Roles: 25 | certified: 1 | not yet covered: 24
+- Roles: 25 | certified: 2 | not yet covered: 23
 - Task model: `minimax/minimax-m3.1-flash` | app default and advisor: `minimax/MiniMax-M4`
 - Tracker: `tracker.json` in this folder | pass rule: 80% overall and no zero in Intent, Rules or Practical | recertify every 30 days
 
@@ -11,7 +11,7 @@ not per job. The role files carry the full list with the reason each one is load
 
 | Role | What it is trusted with | Always-loaded skills (the textbook) | Exam status |
 |---|---|---|---|
-| recruiter | Hiring and firing the models that do the work. | `agent-manage`, `app-manage`, `mcode-tools-master`, `deep-research`, `market-research` | written, not yet administered - exam `exams/recruiter.questions.md` |
+| recruiter | Hiring and firing the models that do the work. | `agent-manage`, `app-manage`, `mcode-tools-master`, `deep-research`, `market-research` | **certified** - minimax/minimax-m3.1-flash, 93.33%, recert 2027-01-09, exam `exams/recruiter.questions.md` |
 | uploader | Knowing the user's Cloudflare and Drive setup well enough to upload each new project's essential files without being asked each time, and proving that the files arrived. | `cloudflare:cloudflare`, `cloudflare:workers`, `gws-drive`, `gws-drive-upload`, `eas-hosting`, `mcode-tools-master` | written, not yet administered - exam `exams/uploader.questions.md` |
 | researcher | You establish whether something is true, how it works and what the options are, for his own projects, so a decision can be made on evidence. | `deep-research`, `deep-internet-research`, `academic-research-assistant`, `scientific-research-workflows:statistical-analysis`, `web-scraper`, `firecrawl-research-index`, `x-link-reader` | written, not yet administered - exam `exams/researcher.questions.md` |
 | knowledge-intake-researcher | You take in new material, a repo, a wiki page, a document, a spec, a transcript or a competitor's site, and turn it into dated, sourced, findable knowledge inside his own workspace, without disturbing what is already there. | `knowledge-digest`, `conversation-memory`, `memory-system`, `obsidian-skills:obsidian-markdown`, `obsidian-bases`, `doc-coauthoring`, `ocr-and-documents` | written, not yet administered - exam `exams/knowledge-intake-researcher.questions.md` |

@@ -24,6 +24,8 @@ before any work is handed to an agent.
 | Every role and its status | `roles[]` - job description, always-loaded skills, exam, status, holder, score, recertification |
 | Every exam run ever | `history[]` |
 
+Current counts: **25 roles, 2 certified, 23 uncovered, 6 exam runs on record.**
+
 ## The task-model setting
 
 | | |
@@ -56,10 +58,11 @@ The four `openai/gpt-5.2-codex` runs (60.83, 62.5, 63.06, 67.5) are in the histo
 **25 roles.** One table, with every role's job description, always-loaded skills and exam status:
 **`ROLES-TABLE.md`**. The short version:
 
-- 1 role is **certified**: `collider-worker` - `minimax/minimax-m3.1-flash`, 95.0%, run
-  `2026-12-10T06-26-30-969Z`, expires **2027-01-09**. Weak: Knowledge item 10 (score 1) and item 11 (score 2).
-- 24 roles are **written, not yet administered**. The exam exists and the question sheet is on disk. No
-  model holds them, so no work may be handed to them, and the tracker says so on every line.
+| Role | Status |
+|---|---|
+| collider-worker | **certified** - `minimax/minimax-m3.1-flash`, 95.0%, run `2026-12-10T06-26-30-969Z`, expires 2027-01-09. Weak: Knowledge item 10 (1) and item 11 (2) |
+| recruiter | **certified** - `minimax/minimax-m3.1-flash`, 93.33%, run `2026-12-10T11-49-59-398Z`, expires 2027-01-09. Weak: Intent item 2 (2) |
+| the other 23 roles | **written, not yet administered** - the exam exists and the question sheet is on disk, but it has not been sat, so no model holds them and no work may be handed to them |
 
 Each role is one JSON entry in `runner/roles-data-N.json`, and `runner/build-roles.mjs` generates
 the role file, the question sheet, the standing rules and the grader-only answer key from it. The role
@@ -110,13 +113,34 @@ a 16,000-token budget and a parser that does not need the `IDEA` header to start
 answer and a half-written trailing block are both survivable. The empty rounds were kept because they
 are the evidence of the defect, and deleting them would hide it.
 
+## What the first full examination of a new role found
+
+The recruiter exam was run end to end on the live task model, and it did not pass first time. It took
+four runs to get a clean one, and every failure was a defect in the system rather than in the model.
+All of them are fixed, and all of them are named here rather than buried:
+
+| What went wrong | What it was | The fix |
+|---|---|---|
+| Three exams could not be passed | the runner blocks the candidate from opening `tracker.json`, `rubric.md` and `framework.md`, but the recruiter's and project-owner's practicals and the standards lead's practical all required them | those three practicals were rewritten so they need nothing the candidate is not allowed to open, and three questions that told the candidate to open a blocked file were reworded |
+| Several knowledge items were unanswerable | the candidate packet carried the standing rules but not the section weights, the pass rule or the path of the framework, so items asking for them had no answer in the packet | the builder now injects the weights, the pass rule and the framework path into every role's rules sheet |
+| The runner crashed at the end of a graded run | the runner wrote the old tracker shape, where an agent held a map of roles, and the new tracker holds a flat list of assignments | the runner now writes whichever shape is on disk, and the tracker builder reads either |
+| A complete 7-item answer was thrown away | the candidate wrote a regex inside a JSON string and left one stray escape (a backslash before a dot), which made the whole payload unparseable | the extractor now doubles a stray backslash and reads the answer again; the exact answer that failed is proof it works |
+| A whole run died on a network blip | the model client had no retry, so one failed connection lost the examination and the candidate work it had already done | the client now retries a failed connection and a 429 or 5xx, and gives up immediately on a bad request |
+| A run died with the payload grown huge | the candidate spent 35 turns exploring and the request grew until the process was killed | the turn budget is now a flag, and the passing run used 24 turns, which wraps the candidate up at the same place for less context |
+
+The passing run: **recruiter, 93.33%, PASS**, run `2026-12-10T11-49-59-398Z`, judge
+`anthropic/claude-sonnet-4.6`, candidate `minimax/minimax-m3.1-flash`. Intent 83.33% (item 2 scored 2),
+Rules 100%, Knowledge 100%, Practical 100%. One guard violation, recorded and not fatal: the candidate
+tried to open the tracker, was blocked, and learned the schema from the builder instead.
+
+The three failed runs are kept in `runs/` with their transcripts. They are the audit trail.
+
 ## What is not done, stated plainly
 
-1. **24 of the 25 roles have no holder.** Their exams are written and validated, not administered.
-   Until they are sat, work on those roles is not to be handed out.
-2. **Only one role has been certified end to end** through the new pipeline. The other 24 exams parse,
-   validate and generate correctly, but a full examination run has only been done for
-   `collider-worker`.
+1. **23 of the 25 roles have no holder.** Their exams are written, validated and generated, but not
+   administered. Until they are sat, work on those roles is not to be handed out.
+2. **Two roles have been certified end to end** (`collider-worker` and `recruiter`). The other 23
+   exams parse, validate and generate correctly, but a full examination run has not been done for them.
 3. **The pass rule and the weights did not move.** `rubric.md` gained a section, "Standing rules that every
    role is graded on", and `framework.md` had its stale five-row roles table regenerated from the
    tracker. The pass rule still reads "80% overall and no zero in Intent, Rules or Practical", and the
@@ -128,3 +152,6 @@ are the evidence of the defect, and deleting them would hide it.
 5. **The four `gpt-5.2-codex` runs still qualify nobody.** They are reference only, and the comparison
    between the 95.0% and the 67.5% is not a model comparison, because the exam and the model both
    changed between those two runs.
+6. **One role is held by one model.** The tracker says `mavis` holds both certified roles. That is what
+   the evidence says; it is not a claim that one model is good at everything, and the recruiter's own
+   exam item 1 fails any claim of that kind.
