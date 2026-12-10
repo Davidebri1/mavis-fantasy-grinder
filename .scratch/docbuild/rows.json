@@ -1,0 +1,185 @@
+{
+ "segment": "all these Home and ticker viewers are moot and behind rev. . ive come up with a better way to handle the Home and Consensus Views. \nFirst read those two voting layout docs. part 1 and 2. and implement that. then:\n1. settings popup stays small, demure. but tabbed. Each view has a tab: General,home, consensus,  files, smart gen\n2. Each tab contains the essential controls/toggles/settings applicable to that view as shown below:\n\nGeneral: include any 1-3 general applying settings. useful settings, not frivolous preferences. no \"dark mode\" toggle. \nHome: Models\" button that pops open to an overview of similar styling to the app pane. and like the app overlay pane, it will only have a frosted backgrop to its immediate container. the rest of the screen is unaffected. instead of \"SMART GEN, FILES, BROWSER, etc.\" it's the model names and their badges ( get the logos from online) and borderless cinematic tabs at bottom (or top) like thefigma reference the tabs are for model category. it's single select. it can also be opened from the Home/Conversations view in the side nav bar.. Like the conversations/history button (which opens up the conversation selector slide out pane, which is pinnable)  locked models should bevisually and effectively locked. getting a subscription should unlock them visuallly and effectively. Pro unlocks the pro models in image and video tab and smart genie(not pictured in this view. click on a model to toggle it off or on.locked model will have their entire row dimmed and chainlocked. toggled off models can recede and gray out. selected models can cinemaically float (ambient animation opprtunity, take it seriously or youre out) and of course light up. animate all activities. all movement. smooth and realistic. you know the drill. \nModels tab in settings will also have an autosave conversation history toggle and a smart gen uato generate toggle, with the requisite tooltip popup on first toggle. \nConsensus settings tab: Same model button to same models popup overlay selector (remember it only has the localized border fade. no removal of content in the back or blurring of it. it's a quick selector. a multi selector in fact. so thats a major difference between this view's consensus settings tab's model selector and Home's settings tab's model selector\nAnd then instead of the auto save conversation history toggle, it's autosave consensus history toggles \n\nfill out the settings tab for the remaining views. 1-3 important ones each\n\n3. opening settings via the icon in the nav bar at bottom will open up the settings menu to that view's screen. If youre in smart gen and you click settings, it opens up the smart gens tab in settings . you can still access other tabs from here. but focus is always on the current view's tab initially. \n\nvisually, ssettings pane is demure and so are all of its tabs. all equal size, regardless of the amount of information displayed.  it should also resemble the jarvis (from iron man) hologram projection look, where it's embedded in the foreground for the user. like a projection. like mysterio's presentation of earth 626 and the elementals to spiderman in no way home.  the attached photo only shows the size. the content will be adjusted according to my description, and the visual design will also. and also, remember, these arent work surfaces. so the background ui processes will not be affected. only its edge fade blur or whatever oyu come up with will bring it to foreground. the background everything stays put.  same with all menus within it and throughout the app like context menus. \n\ni think edge fade blur will work. but use your skills to figure out how to do this.\n",
+ "rows": [
+  {
+   "id": "R99",
+   "domain": "Home",
+   "requirement": "all these Home and ticker viewers are moot and behind rev. . ive come up with a better way to handle the Home and Consensus Views. \nFirst read those two voting layout docs. part 1 and 2. and implement that.",
+   "verify": "The Home and Consensus views are built to the two voting layout documents (part 1 and 2); the previous Home and ticker viewers are behind rev.",
+   "source": "Owner message of 2026-12-10, Home and Consensus views and settings popup (verbatim); see mavis-collider-home-consensus-settings-requirements-2026-12-10.md",
+   "status": "Required",
+   "class": "Functional Requirement (owner-stated verbatim; no reinterpretation)",
+   "flag": "Verbatim from the owner's 2026-12-10 message; no reinterpretation. See the requirements document of the same name."
+  },
+  {
+   "id": "R100",
+   "domain": "Settings",
+   "requirement": "1. settings popup stays small, demure. but tabbed. Each view has a tab: General,home, consensus,  files, smart gen",
+   "verify": "Open settings: the pane is small and demure, with one tab per view - General, Home, Consensus, Files, Smart Gen.",
+   "source": "Owner message of 2026-12-10, Home and Consensus views and settings popup (verbatim); see mavis-collider-home-consensus-settings-requirements-2026-12-10.md",
+   "status": "Required",
+   "class": "Functional Requirement (owner-stated verbatim; no reinterpretation)",
+   "flag": "Verbatim from the owner's 2026-12-10 message; no reinterpretation. See the requirements document of the same name."
+  },
+  {
+   "id": "R101",
+   "domain": "Settings",
+   "requirement": "2. Each tab contains the essential controls/toggles/settings applicable to that view as shown below:",
+   "verify": "Each tab shows the essential controls, toggles and settings that apply to that view.",
+   "source": "Owner message of 2026-12-10, Home and Consensus views and settings popup (verbatim); see mavis-collider-home-consensus-settings-requirements-2026-12-10.md",
+   "status": "Required",
+   "class": "Functional Requirement (owner-stated verbatim; no reinterpretation)",
+   "flag": "Verbatim from the owner's 2026-12-10 message; no reinterpretation. See the requirements document of the same name."
+  },
+  {
+   "id": "R102",
+   "domain": "Settings (General)",
+   "requirement": "General: include any 1-3 general applying settings. useful settings, not frivolous preferences. no \"dark mode\" toggle.",
+   "verify": "The General tab carries 1-3 general, useful settings that apply across the app, and no dark mode toggle.",
+   "source": "Owner message of 2026-12-10, Home and Consensus views and settings popup (verbatim); see mavis-collider-home-consensus-settings-requirements-2026-12-10.md",
+   "status": "Required",
+   "class": "Functional Requirement (owner-stated verbatim; no reinterpretation)",
+   "flag": "Verbatim from the owner's 2026-12-10 message; no reinterpretation. See the requirements document of the same name."
+  },
+  {
+   "id": "R103",
+   "domain": "Settings (Home)",
+   "requirement": "Home: Models\" button that pops open to an overview of similar styling to the app pane. and like the app overlay pane, it will only have a frosted backgrop to its immediate container. the rest of the screen is unaffected.",
+   "verify": "The Home tab's Models button opens an overview styled like the app pane; only its immediate container is frosted and the rest of the screen is unaffected.",
+   "source": "Owner message of 2026-12-10, Home and Consensus views and settings popup (verbatim); see mavis-collider-home-consensus-settings-requirements-2026-12-10.md",
+   "status": "Required",
+   "class": "Functional Requirement (owner-stated verbatim; no reinterpretation)",
+   "flag": "Verbatim from the owner's 2026-12-10 message; no reinterpretation. See the requirements document of the same name."
+  },
+  {
+   "id": "R104",
+   "domain": "Settings (Home)",
+   "requirement": "instead of \"SMART GEN, FILES, BROWSER, etc.\" it's the model names and their badges ( get the logos from online) and borderless cinematic tabs at bottom (or top) like thefigma reference the tabs are for model category.",
+   "verify": "The Models overlay lists model names and their badges, with the logos taken from online, and borderless cinematic category tabs at the bottom or top as in the Figma reference.",
+   "source": "Owner message of 2026-12-10, Home and Consensus views and settings popup (verbatim); see mavis-collider-home-consensus-settings-requirements-2026-12-10.md",
+   "status": "Required",
+   "class": "Functional Requirement (owner-stated verbatim; no reinterpretation)",
+   "flag": "Verbatim from the owner's 2026-12-10 message; no reinterpretation. See the requirements document of the same name."
+  },
+  {
+   "id": "R105",
+   "domain": "Settings (Home)",
+   "requirement": "it's single select. it can also be opened from the Home/Conversations view in the side nav bar.. Like the conversations/history button (which opens up the conversation selector slide out pane, which is pinnable)",
+   "verify": "The Home model selector is single select and is also reachable from the Home/Conversations view in the side nav, like the pinnable conversations/history slide-out.",
+   "source": "Owner message of 2026-12-10, Home and Consensus views and settings popup (verbatim); see mavis-collider-home-consensus-settings-requirements-2026-12-10.md",
+   "status": "Required",
+   "class": "Functional Requirement (owner-stated verbatim; no reinterpretation)",
+   "flag": "Verbatim from the owner's 2026-12-10 message; no reinterpretation. See the requirements document of the same name."
+  },
+  {
+   "id": "R106",
+   "domain": "Settings (Home)",
+   "requirement": "locked models should bevisually and effectively locked. getting a subscription should unlock them visuallly and effectively. Pro unlocks the pro models in image and video tab and smart genie(not pictured in this view.",
+   "verify": "Locked models are visually and effectively locked; a subscription unlocks them visually and effectively; Pro unlocks the pro models in the image and video tabs and Smart Genie.",
+   "source": "Owner message of 2026-12-10, Home and Consensus views and settings popup (verbatim); see mavis-collider-home-consensus-settings-requirements-2026-12-10.md",
+   "status": "Required",
+   "class": "Functional Requirement (owner-stated verbatim; no reinterpretation)",
+   "flag": "Verbatim from the owner's 2026-12-10 message; no reinterpretation. See the requirements document of the same name."
+  },
+  {
+   "id": "R107",
+   "domain": "Settings (Home)",
+   "requirement": "click on a model to toggle it off or on.locked model will have their entire row dimmed and chainlocked. toggled off models can recede and gray out. selected models can cinemaically float (ambient animation opprtunity, take it seriously or youre out) and of course light up. animate all activities. all movement. smooth and realistic. you know the drill.",
+   "verify": "A locked model's row is dimmed and chain-locked; toggled-off models recede and grey out; selected models float cinematically and light up; all movement is animated, smooth and realistic.",
+   "source": "Owner message of 2026-12-10, Home and Consensus views and settings popup (verbatim); see mavis-collider-home-consensus-settings-requirements-2026-12-10.md",
+   "status": "Required",
+   "class": "Functional Requirement (owner-stated verbatim; no reinterpretation)",
+   "flag": "Verbatim from the owner's 2026-12-10 message; no reinterpretation. See the requirements document of the same name."
+  },
+  {
+   "id": "R108",
+   "domain": "Settings (Home)",
+   "requirement": "Models tab in settings will also have an autosave conversation history toggle and a smart gen uato generate toggle, with the requisite tooltip popup on first toggle.",
+   "verify": "The Models tab also has an autosave conversation history toggle and a smart gen auto generate toggle, each with its tooltip popup on first toggle.",
+   "source": "Owner message of 2026-12-10, Home and Consensus views and settings popup (verbatim); see mavis-collider-home-consensus-settings-requirements-2026-12-10.md",
+   "status": "Required",
+   "class": "Functional Requirement (owner-stated verbatim; no reinterpretation)",
+   "flag": "Verbatim from the owner's 2026-12-10 message; no reinterpretation. See the requirements document of the same name."
+  },
+  {
+   "id": "R109",
+   "domain": "Settings (Consensus)",
+   "requirement": "Consensus settings tab: Same model button to same models popup overlay selector (remember it only has the localized border fade. no removal of content in the back or blurring of it. it's a quick selector. a multi selector in fact. so thats a major difference between this view's consensus settings tab's model selector and Home's settings tab's model selector",
+   "verify": "The Consensus tab's Models button opens the same models popup overlay with only the localized border fade - no removal of content behind it and no blurring - as a quick multi-selector, which is the major difference from the Home tab's single selector.",
+   "source": "Owner message of 2026-12-10, Home and Consensus views and settings popup (verbatim); see mavis-collider-home-consensus-settings-requirements-2026-12-10.md",
+   "status": "Required",
+   "class": "Functional Requirement (owner-stated verbatim; no reinterpretation)",
+   "flag": "Verbatim from the owner's 2026-12-10 message; no reinterpretation. See the requirements document of the same name."
+  },
+  {
+   "id": "R110",
+   "domain": "Settings (Consensus)",
+   "requirement": "And then instead of the auto save conversation history toggle, it's autosave consensus history toggles",
+   "verify": "The Consensus tab carries autosave consensus history toggles in place of the autosave conversation history toggle.",
+   "source": "Owner message of 2026-12-10, Home and Consensus views and settings popup (verbatim); see mavis-collider-home-consensus-settings-requirements-2026-12-10.md",
+   "status": "Required",
+   "class": "Functional Requirement (owner-stated verbatim; no reinterpretation)",
+   "flag": "Verbatim from the owner's 2026-12-10 message; no reinterpretation. See the requirements document of the same name."
+  },
+  {
+   "id": "R111",
+   "domain": "Settings (Files, Smart Gen)",
+   "requirement": "fill out the settings tab for the remaining views. 1-3 important ones each",
+   "verify": "The settings tabs for the remaining views are filled out with 1-3 important settings each.",
+   "source": "Owner message of 2026-12-10, Home and Consensus views and settings popup (verbatim); see mavis-collider-home-consensus-settings-requirements-2026-12-10.md",
+   "status": "Required",
+   "class": "Functional Requirement (owner-stated verbatim; no reinterpretation)",
+   "flag": "Verbatim from the owner's 2026-12-10 message; no reinterpretation. See the requirements document of the same name."
+  },
+  {
+   "id": "R112",
+   "domain": "Settings",
+   "requirement": "3. opening settings via the icon in the nav bar at bottom will open up the settings menu to that view's screen. If youre in smart gen and you click settings, it opens up the smart gens tab in settings . you can still access other tabs from here. but focus is always on the current view's tab initially.",
+   "verify": "Opening settings from the icon in the bottom nav opens the settings pane focused on the current view's tab - Smart Gen opens the Smart Gen tab - while the other tabs stay reachable.",
+   "source": "Owner message of 2026-12-10, Home and Consensus views and settings popup (verbatim); see mavis-collider-home-consensus-settings-requirements-2026-12-10.md",
+   "status": "Required",
+   "class": "Functional Requirement (owner-stated verbatim; no reinterpretation)",
+   "flag": "Verbatim from the owner's 2026-12-10 message; no reinterpretation. See the requirements document of the same name."
+  },
+  {
+   "id": "R113",
+   "domain": "Settings",
+   "requirement": "visually, ssettings pane is demure and so are all of its tabs. all equal size, regardless of the amount of information displayed.  it should also resemble the jarvis (from iron man) hologram projection look, where it's embedded in the foreground for the user. like a projection.",
+   "verify": "The settings pane and all of its tabs are demure and of equal size whatever the amount of information, and read as a foreground hologram projection.",
+   "source": "Owner message of 2026-12-10, Home and Consensus views and settings popup (verbatim); see mavis-collider-home-consensus-settings-requirements-2026-12-10.md",
+   "status": "Required",
+   "class": "Functional Requirement (owner-stated verbatim; no reinterpretation)",
+   "flag": "Verbatim from the owner's 2026-12-10 message; no reinterpretation. See the requirements document of the same name."
+  },
+  {
+   "id": "R114",
+   "domain": "Settings",
+   "requirement": "and also, remember, these arent work surfaces. so the background ui processes will not be affected. only its edge fade blur or whatever oyu come up with will bring it to foreground. the background everything stays put.  same with all menus within it and throughout the app like context menus.",
+   "verify": "The settings pane and the menus within it are not work surfaces: the background UI processes are unaffected, only the edge fade blur brings the pane to the foreground, and the background stays put.",
+   "source": "Owner message of 2026-12-10, Home and Consensus views and settings popup (verbatim); see mavis-collider-home-consensus-settings-requirements-2026-12-10.md",
+   "status": "Required",
+   "class": "Functional Requirement (owner-stated verbatim; no reinterpretation)",
+   "flag": "Verbatim from the owner's 2026-12-10 message; no reinterpretation. See the requirements document of the same name."
+  },
+  {
+   "id": "R115",
+   "domain": "Settings",
+   "requirement": "i think edge fade blur will work. but use your skills to figure out how to do this.",
+   "verify": "The pane is brought to the foreground with an edge fade blur; the way it is done is worked out on skill.",
+   "source": "Owner message of 2026-12-10, Home and Consensus views and settings popup (verbatim); see mavis-collider-home-consensus-settings-requirements-2026-12-10.md",
+   "status": "Required",
+   "class": "Functional Requirement (owner-stated verbatim; no reinterpretation)",
+   "flag": "Verbatim from the owner's 2026-12-10 message; no reinterpretation. See the requirements document of the same name."
+  },
+  {
+   "id": "R116",
+   "domain": "Settings",
+   "requirement": " like mysterio's presentation of earth 626 and the elementals to spiderman in no way home.  the attached photo only shows the size. the content will be adjusted according to my description, and the visual design will also. ",
+   "verify": "The settings pane is presented in the look of Mysterio's presentation of Earth 626 in No Way Home, and the attached photo fixes only the pane's size - the content and the visual design follow the description in this requirement.",
+   "source": "Owner message of 2026-12-10, Home and Consensus views and settings popup (verbatim); see mavis-collider-home-consensus-settings-requirements-2026-12-10.md",
+   "status": "Required",
+   "class": "Functional Requirement (owner-stated verbatim; no reinterpretation)",
+   "flag": "Verbatim from the owner's 2026-12-10 message; no reinterpretation. See the requirements document of the same name."
+  }
+ ]
+}

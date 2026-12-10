@@ -30,3 +30,14 @@ dev/dk-bundleconfig.json
 # Generated fact extracts (rebuilt by dev/mavis-doc-facts.mjs)
 dev/mavis-doc-facts.json
 
+
+# Nested git worktrees (separate checkouts of this repo)
+.worktrees/
+
+# Chrome profile used for browser automation (local state, cookies, caches)
+mavis-chrome-alias/
+
+# Credential-bearing scratch exports - held back deliberately, never committed
+.scratch/Collider-PRD 5.5.backup-before-R116.xlsx
+.scratch/Collider-PRD 5.5.backup-before-R99-R115.xlsx
+tmp/prd55_dump.txt

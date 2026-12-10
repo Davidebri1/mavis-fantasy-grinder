@@ -1,0 +1,1652 @@
+﻿[
+    {
+        "repo":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_8473_branch",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider_flutter_ARGON_8474.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_8473_branch",
+        "branch":  "session-8473-config",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_8474_clean_v2",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider_flutter_ARGON_8474.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_8474_clean_v2",
+        "branch":  "main",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_8474_clean_v3",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider_flutter_ARGON_8474.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_8474_clean_v3",
+        "branch":  "closeout/20261210--83535c6517b1-scratch-push-8474-clean-v3",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_8474_clean_v4",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider_flutter_ARGON_8474.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_8474_clean_v4",
+        "branch":  "argon-oct24-5180",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/argon-oct24-5180"
+    },
+    {
+        "repo":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_8474_clean_v4",
+        "branch":  "argon-oct25-41923",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/argon-oct25-41923"
+    },
+    {
+        "repo":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_8474_clean_v4",
+        "branch":  "main",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_remaining_branches",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider_flutter_ARGON_8474.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_remaining_branches",
+        "branch":  "mimo-conveyor-coverflow",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/mimo-conveyor-coverflow"
+    },
+    {
+        "repo":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_remaining_branches",
+        "branch":  "session-8480-opus",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/session-8480-opus"
+    },
+    {
+        "repo":  "C:\\Users\\D\\.gemini\\antigravity\\scratch\\ssd-diagnostics-4812",
+        "branch":  "session-4812-argon",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\.gemini\\antigravity\\scratch\\ssd-diagnostics-4812",
+        "branch":  "session-4813-hydrogen",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/dfs-optimizer.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "fantasy-grinder-current",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "fantasy-grinder-root",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "fantasy-grinder/current",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "flutter-original-backup",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "g1/gauntlet/nvidia-google-gemma-4-31b-it/1",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/g1/gauntlet/nvidia-google-gemma-4-31b-it/1"
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "g1/gauntlet/nvidia-google-gemma-4-31b-it/2",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/g1/gauntlet/nvidia-google-gemma-4-31b-it/2"
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "g2/gauntlet/nvidia-meta-muse-glimmer-30b/1",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/g2/gauntlet/nvidia-meta-muse-glimmer-30b/1"
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "g2/gauntlet/nvidia-meta-muse-glimmer-30b/2",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/g2/gauntlet/nvidia-meta-muse-glimmer-30b/2"
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "g3/gauntlet/opencode-nemotron-3-ultra-free/1",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/g3/gauntlet/opencode-nemotron-3-ultra-free/1"
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "g3/gauntlet/opencode-nemotron-3-ultra-free/2",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/g3/gauntlet/opencode-nemotron-3-ultra-free/2"
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "g4/gauntlet/opencode-go-deepseek-v4-flash-vision-exp/1",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/g4/gauntlet/opencode-go-deepseek-v4-flash-vision-exp/1"
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "g4/gauntlet/opencode-go-deepseek-v4-flash-vision-exp/2",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/g4/gauntlet/opencode-go-deepseek-v4-flash-vision-exp/2"
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "g5/gauntlet/opencode-go-minimax-m3/1",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/g5/gauntlet/opencode-go-minimax-m3/1"
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "g5/gauntlet/opencode-go-minimax-m3/2",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/g5/gauntlet/opencode-go-minimax-m3/2"
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "g6/gauntlet/opencode-go-glm-5-3-flash/1",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/g6/gauntlet/opencode-go-glm-5-3-flash/1"
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "g6/gauntlet/opencode-go-glm-5-3-flash/2",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/g6/gauntlet/opencode-go-glm-5-3-flash/2"
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "g7/gauntlet/opencode-go-qwen3-8-flash/1",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/g7/gauntlet/opencode-go-qwen3-8-flash/1"
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "g7/gauntlet/opencode-go-qwen3-8-flash/2",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/g7/gauntlet/opencode-go-qwen3-8-flash/2"
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "kimiclever-gopher",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/kimiclever-gopher"
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "main",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider COS gauntlet",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider-cos-gauntlet.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider COS gauntlet",
+        "branch":  "1-vort-lance",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider COS gauntlet",
+        "branch":  "2-vort-lance",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider COS gauntlet",
+        "branch":  "3-vort-lance",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider COS gauntlet",
+        "branch":  "4-vort-lance",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider COS gauntlet",
+        "branch":  "5-vort-lance",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider COS gauntlet",
+        "branch":  "6-vort-lance",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider COS gauntlet",
+        "branch":  "glm/spatial-consistency",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider COS gauntlet",
+        "branch":  "main",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_commandcode",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider-commandcode.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_commandcode",
+        "branch":  "feature/mavis-memex-dropin",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_commandcode",
+        "branch":  "feature/mavis-memex-dropin-collider-commandcode",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_commandcode",
+        "branch":  "main",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "\u003cremote:github_8474\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider_flutter_ARGON_8474.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "\u003cremote:neworigin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider-crouton-alpha.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider-flutter-claude.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "a778e66-ia",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "argon-oct24-original",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "argon-oct25-41923",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "crouton-alpha",
+        "state":  "pushed-remote-ahead",
+        "detail":  "neworigin/crouton-alpha"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "feature/ambient-chat-card",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "feature/mavis-memex-dropin",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "feature/mavis-memex-dropin-collider-crouton-alpha",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "main",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "port/argon-37418",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "port/flash-41923",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "session-37418-argon",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/session-37418-argon"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "session-37418-dac1394",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "session-37418-rollback-backup",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "session-41923-flash",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "session-41923-flash-worktree",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "session-52917-opus",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "session-8474-argon-high",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/session-8474-argon-high"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "session-8922-gemini-flash",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter__CLAUDE_live-models-consensus_20260927",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider-flutter-claude.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter__CLAUDE_live-models-consensus_20260927",
+        "branch":  "feature/mavis-memex-dropin",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter__CLAUDE_live-models-consensus_20260927",
+        "branch":  "feature/mavis-memex-dropin-collider-flutter-claude-live-models-consensus",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter__CLAUDE_live-models-consensus_20260927",
+        "branch":  "main",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter__CLAUDE_live-models-consensus_20260927",
+        "branch":  "session-8473-argon-high",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter__CLAUDE_live-models-consensus_20260927",
+        "branch":  "session-8474-flash-high",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter__CLAUDE_live-models-consensus_20260927",
+        "branch":  "session-8476-argon-high",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter__CLAUDE_live-models-consensus_20260927",
+        "branch":  "session-8480-opus-high",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/session-8480-opus-high"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter__DEEPSEEK-V4.1-FLASH_config-form-reorderable_20261023",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider-flutter-claude.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter__DEEPSEEK-V4.1-FLASH_config-form-reorderable_20261023",
+        "branch":  "feature/mavis-memex-dropin",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter__DEEPSEEK-V4.1-FLASH_config-form-reorderable_20261023",
+        "branch":  "feature/mavis-memex-dropin-collider-flutter-deepseek-v4-1-flash-config-fo",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter__DEEPSEEK-V4.1-FLASH_config-form-reorderable_20261023",
+        "branch":  "main",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter__DEEPSEEK-V4.1-FLASH_config-form-reorderable_20261023",
+        "branch":  "session-8473-argon-high",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/session-8473-argon-high"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider_flutter_ARGON_6420.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "argon-orchestrator-6421",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/argon-orchestrator-6421"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "closeout/2026-12-10-mavis-collider-6420",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "closeout/2026-12-10-mavis-collider-6420-artifacts",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "consensus-colors",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "feature/mavis-memex-dropin",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "feature/mavis-memex-dropin-collider-flutter-argon-6420",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "feature/mavis-memex-dropin-mavis-collider-6420",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "hydrogen-6422",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "hydrogen-6426",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/hydrogen-6426"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "hydrogen-xhigh-6425",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "main",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "\u003cremote:github_8474\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider_flutter_ARGON_8474.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider-flutter-claude.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "a778e66-ia",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "argon-oct24-original",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "argon-oct25-41923",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "closeout/base-8474",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/closeout/base-8474"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "closeout/wp4-wp5",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/closeout/wp4-wp5"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "feat/auto-20261207-ced20dda",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/feat/auto-20261207-ced20dda"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "feat/device-tester",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/feat/device-tester"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "feat/home-consensus-voting-20261210",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/feat/home-consensus-voting-20261210"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "feat/live-wallpaper-resume",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/feat/live-wallpaper-resume"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "feat/test-launcher",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/feat/test-launcher"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "feature/ambient-chat-card",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "feature/ambient-chat-card-v2",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/feature/ambient-chat-card-v2"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "feature/glm533flash-closeout",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/feature/glm533flash-closeout"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "feature/mavis-memex-dropin",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "feature/mavis-memex-dropin-collider-flutter-argon-8474",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "feature/mavis-memex-dropin-collider-flutter-oct25-highlight-41923",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "feature/mavis-memex-dropin-glm533flash-collider-files",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "feature/mavis-memex-dropin-mavis-collider-pane",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "glm8474-fixes",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "main",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "port/argon-37418",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/port/argon-37418"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "port/flash-41923",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/port/flash-41923"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "rename/pane",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/rename/pane"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "review/oct25-41923-snapshot-2026-12-03",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "session-37418-argon",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/session-37418-argon"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "session-37418-dac1394",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "session-37418-mobile-refined",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "session-37418-restored-fixed",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "session-37418-rollback-backup",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "session-41923-flash",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "session-41923-flash-worktree",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "session-41923-verified-baseline",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/session-41923-verified-baseline"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "session-41924-argon-high",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/session-41924-argon-high"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "session-52917-opus",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "session-8474-argon-high",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/session-8474-argon-high"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "session-8492-hydrogen-high",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/session-8492-hydrogen-high"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "session-8922-gemini-flash",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/session-8922-gemini-flash"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474\\artifacts\\mavis-collider-6420",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474\\artifacts\\mavis-collider-6420",
+        "branch":  "hydrogen-6426",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/hydrogen-6426"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "\u003cremote:github_8474\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider_flutter_ARGON_8474.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider-flutter-claude.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "a778e66-ia",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "argon-oct24-original",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "argon-oct25-41923",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "crouton-alpha",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/crouton-alpha"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "feature/ambient-chat-card",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "feature/mavis-memex-dropin",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "feature/mavis-memex-dropin-collider-flutter-argon-8474-crouton-alpha",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "main",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "port/argon-37418",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "port/flash-41923",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "session-37418-argon",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/session-37418-argon"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "session-37418-dac1394",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "session-37418-rollback-backup",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "session-41923-flash",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "session-41923-flash-worktree",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "session-52917-opus",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "session-8474-argon-high",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/session-8474-argon-high"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "session-8922-gemini-flash",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "\u003cremote:github_8474\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider_flutter_ARGON_8474.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider-flutter-claude.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "a778e66-ia",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "argon-oct24-original",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "argon-oct25-41923",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "feature/ambient-chat-card",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "feature/ambient-chat-card-v2",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "feature/glm533flash-closeout",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "feature/mavis-memex-dropin",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "feature/mavis-memex-dropin-collider-flutter-claude-argon",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "main",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "port/argon-37418",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "port/flash-41923",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "session-37418-argon",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/session-37418-argon"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "session-37418-dac1394",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "session-37418-mobile-refined",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "session-37418-restored-fixed",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "session-37418-rollback-backup",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "session-41923-flash",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "session-41923-flash-worktree",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "session-52917-opus",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "session-8474-argon-high",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/session-8474-argon-high"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "session-8510-prd5-compliance",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/session-8510-prd5-compliance"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "session-8922-gemini-flash",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE_20261020",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider-flutter-claude.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE_20261020",
+        "branch":  "feature/mavis-memex-dropin",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE_20261020",
+        "branch":  "feature/mavis-memex-dropin-collider-flutter-claude-20261020",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE_20261020",
+        "branch":  "main",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE_20261020",
+        "branch":  "session-41928-argon",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE_20261020",
+        "branch":  "session-41929-neon",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE_20261020",
+        "branch":  "session-41930-argon",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE_20261020",
+        "branch":  "session-41930-hydrogen",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/session-41930-hydrogen"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_raycast\\Collider_source_v8.4",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider-source.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_raycast\\Collider_source_v8.4",
+        "branch":  "main",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_raycast\\Collider_source_v8.4",
+        "branch":  "qa/v8.4-fixes",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/qa/v8.4-fixes"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\Collider_source_v8.4\\Collider Source COS",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider-source.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\Collider_source_v8.4\\Collider Source COS",
+        "branch":  "glm/spatial-consistency",
+        "state":  "local-ahead-remote",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\Collider_source_v8.4\\v9",
+        "branch":  "\u003cremote:github\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider-source.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\Collider_source_v8.4\\v9",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "C:\\Users\\D\\Documents\\Collider Proper"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\Collider_source_v8.4\\v9",
+        "branch":  "e2e-base",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\Collider_source_v8.4\\v9",
+        "branch":  "qa/e2e-fixes",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/qa/e2e-fixes"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\Collider_source_v8.4\\v9",
+        "branch":  "v9",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\Collider_source_v8.4\\v9",
+        "branch":  "v9-final",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\Collider_source_v8.4\\v9-home",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "C:\\Users\\D\\Documents\\Collider"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\Collider_source_v8.4\\v9-home",
+        "branch":  "_v9fix",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\Collider_source_v8.4\\v9-home",
+        "branch":  "qa/e2e-fixes",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/qa/e2e-fixes"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\Collider_source_v8.4\\v9-home",
+        "branch":  "v9/home",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_unified_7423",
+        "branch":  "feature/mavis-memex-dropin",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider-source.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "closeout/20261210-Documents-collider-source-builds-gh-mvl",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/closeout/20261210-Documents-collider-source-builds-gh-mvl"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "closeout/20261210-Documents-collider-source-v9-2-0",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/closeout/20261210-Documents-collider-source-v9-2-0"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "closeout/20261210-Documents-mavis-review-source-main",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/closeout/20261210-Documents-mavis-review-source-main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "closeout/20261210-collider-source-main-preserved",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "closeout/20261210-cuments-collider-source-builds-gh-v920o1",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/closeout/20261210-cuments-collider-source-builds-gh-v920o1"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "closeout/20261210-cuments-collider-source-builds-live-916h",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/closeout/20261210-cuments-collider-source-builds-live-916h"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "closeout/20261210-cuments-collider-source-builds-main-v920",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/closeout/20261210-cuments-collider-source-builds-main-v920"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "closeout/20261210-ents-collider-source-builds-gh-main-9d86",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/closeout/20261210-ents-collider-source-builds-gh-main-9d86"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "closeout/20261210-ents-collider-source-builds-restore-live",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/closeout/20261210-ents-collider-source-builds-restore-live"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "closeout/20261210-memo-pre-secret-scrub",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "closeout/20261210-ocuments-collider-source-builds-gh-v920n",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/closeout/20261210-ocuments-collider-source-builds-gh-v920n"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "closeout/20261210-s-collider-source-builds-gh-main-keyless",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/closeout/20261210-s-collider-source-builds-gh-main-keyless"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "feature/mavis-memex-dropin",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "feature/mavis-memex-dropin-collider-source-mimo",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "feature/mavis-memex-dropin-collider-source-v9-2-0",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "fix/live-wallpaper-resume",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/fix/live-wallpaper-resume"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "fix/premium-market-phone-layout",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/fix/premium-market-phone-layout"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "main",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\GitHub\\collider-flutter-claude",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider-flutter-claude.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\GitHub\\collider-flutter-claude",
+        "branch":  "main",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\GitHub\\collider-source-DS",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider-source.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\GitHub\\collider-source-DS",
+        "branch":  "integration/best-of-branches",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/integration/best-of-branches"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\GitHub\\collider-source-DS",
+        "branch":  "main",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\glm533flash-collider",
+        "branch":  "\u003cremote:oldclaude\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider-flutter-claude.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\glm533flash-collider",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/glm533flash-collider.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\glm533flash-collider",
+        "branch":  "feature/mavis-memex-dropin",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\glm533flash-collider",
+        "branch":  "feature/mavis-memex-dropin-glm533flash-collider",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\glm533flash-collider",
+        "branch":  "main",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\gtoons",
+        "branch":  "\u003cremote:github\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/mavis-gtoons.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\gtoons",
+        "branch":  "session-6264-m19-520-conquest-lane-hud-foil-ui-art-cert",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\gtoons",
+        "branch":  "session-6312-m19-520-conquest-lane-hud-foil-ui-art-cert",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\gtoons",
+        "branch":  "session-6360-m19-cert-m20-polish",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\gtoons",
+        "branch":  "session-6412-m19-cert-m20-polish",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\gtoons",
+        "branch":  "session-6460-m20-560-cards-factions-polish",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\gtoons",
+        "branch":  "session-6512-m20-560-cards-factions-polish",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\gtoons",
+        "branch":  "session-6568-m20-560-cards-factions-polish",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\gtoons",
+        "branch":  "session-6612-m20-560-cards-polish-cert",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\mavis-collider-6420",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\mavis-collider-6420",
+        "branch":  "feature/mavis-memex-dropin",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\mavis-collider-6420",
+        "branch":  "feature/mavis-memex-dropin-mavis-collider-6420",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\mavis-collider-6420",
+        "branch":  "hydrogen-6426",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/hydrogen-6426"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\mavis-fantasy-grinder",
+        "branch":  "\u003cremote:monorepo\u003e",
+        "state":  "remote-url",
+        "detail":  "C:\\Users\\D\\DFS Github"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\mavis-fantasy-grinder",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/mavis-fantasy-grinder.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\mavis-fantasy-grinder",
+        "branch":  "main",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\mavis-flutter-app-cloud-workspace-2026-12-07\\mavis",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/collider-source.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\mavis-flutter-app-cloud-workspace-2026-12-07\\mavis",
+        "branch":  "main",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\The_Seer",
+        "branch":  "\u003cremote:github\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/mavis-the-seer.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\The_Seer",
+        "branch":  "feature/mavis-memex-dropin",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\The_Seer",
+        "branch":  "feature/mavis-memex-dropin-the-seer",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\The_Seer",
+        "branch":  "feature/mavis-memex-dropin-the-seer-gpt6",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\The_Seer",
+        "branch":  "main",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\The_Seer",
+        "branch":  "session-8238-gpt6-figma",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\The_Seer",
+        "branch":  "session-8239-gpt6-product",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\The_Seer",
+        "branch":  "session-8240-gpt6-wallpaper",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\The_Seer_GPT6",
+        "branch":  "\u003cremote:github\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/mavis-the-seer-gpt6.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\The_Seer_GPT6",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "C:/Users/D/Documents/The_Seer"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\The_Seer_GPT6",
+        "branch":  "feature/mavis-memex-dropin",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\The_Seer_GPT6",
+        "branch":  "feature/mavis-memex-dropin-the-seer-gpt6",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\The_Seer_GPT6",
+        "branch":  "main",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\The_Seer_GPT6",
+        "branch":  "session-8238-gpt6-figma",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\The_Seer_GPT6",
+        "branch":  "session-8239-gpt6-product",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\The_Seer_GPT6",
+        "branch":  "session-8240-gpt6-wallpaper",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Downloads\\dfs-optimizer-app",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/dfs-optimizer-app.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Downloads\\dfs-optimizer-app",
+        "branch":  "master",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/master"
+    },
+    {
+        "repo":  "C:\\Users\\D\\mavis-outlier",
+        "branch":  "\u003cremote:origin\u003e",
+        "state":  "remote-url",
+        "detail":  "https://github.com/Davidebri1/mavis-fantasy-grinder.git"
+    },
+    {
+        "repo":  "C:\\Users\\D\\mavis-outlier",
+        "branch":  "feature/flow-collider-themes-batch1",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/feature/flow-collider-themes-batch1"
+    },
+    {
+        "repo":  "C:\\Users\\D\\mavis-outlier",
+        "branch":  "feature/mavis-agent-organisation",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/feature/mavis-agent-organisation"
+    },
+    {
+        "repo":  "C:\\Users\\D\\mavis-outlier",
+        "branch":  "feature/mavis-collider-pages-deploy",
+        "state":  "pushed-in-sync",
+        "detail":  "origin/feature/mavis-collider-pages-deploy"
+    },
+    {
+        "repo":  "C:\\Users\\D\\mavis-outlier",
+        "branch":  "feature/mavis-dreamtop-teaser-site",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\mavis-outlier",
+        "branch":  "main",
+        "state":  "pushed-remote-ahead",
+        "detail":  "origin/main"
+    }
+]
