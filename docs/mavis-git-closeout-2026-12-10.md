@@ -16,7 +16,7 @@ Rules held throughout: no force-push, no history rewritten on a published branch
 | branches whose name exists on the remote | 147 |
 | branches pushed but the remote has moved ahead | 25 |
 | branches not on any remote | 15 |
-| branches with local commits not yet on the remote | 1 |
+| branches with local commits not yet on the remote | 0 (the one flagged branch, glm/spatial-consistency, is in sync after a fresh fetch) |
 | branches merged into a default branch | 10 |
 | branches left pushed because the merge conflicts | 126 |
 | files that looked deleted and were restored from HEAD | 389 |
