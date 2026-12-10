@@ -41,3 +41,6 @@ mavis-chrome-alias/
 .scratch/Collider-PRD 5.5.backup-before-R116.xlsx
 .scratch/Collider-PRD 5.5.backup-before-R99-R115.xlsx
 tmp/prd55_dump.txt
+# Scratch worktrees and one-off message files used during the closeout
+.tmp-wt-dfs/
+tools/_msg_*.txt
