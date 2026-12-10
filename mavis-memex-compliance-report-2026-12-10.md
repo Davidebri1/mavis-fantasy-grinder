@@ -6,7 +6,7 @@
 
 ## The short version
 
-memex is integrated as the real Smart Gen surface in 25 project trees. In each one the entire upstream app is vendored into <code>third_party/memex</code> and the host renders memex's own app shell - its router, its providers, its theme - so the memex screens behave exactly as they do standalone. No tree received a re-skinned or partial version. 18 branches are pushed to a remote; 7 are committed locally because the tree has no remote or no git at all.
+memex is integrated as the real Smart Gen surface in 25 project trees. In each one the entire upstream app is vendored into <code>third_party/memex</code> and the host renders memex's own app shell - its router, its providers, its theme - so the memex screens behave exactly as they do standalone. No tree received a re-skinned or partial version. 19 branches are pushed to a remote; 6 are committed locally because the tree has no remote or no git at all.
 
 Two things are genuinely open and are named rather than glossed: **memex is not the Kanban board suite** Dave described for Smart Gen, and **memex is GPL-3.0**, which is a distribution decision that has to be settled before any closed-source release ships.
 
@@ -49,7 +49,7 @@ Every tree received the same integration:
 | collider_flutter_CLAUDE_20261020 | ok | 0 | 0 | feature/mavis-memex-dropin-collider-flutter-claude-20261020 | yes |
 | collider_flutter_ARGON_6420 | ok | 0 | 0 | feature/mavis-memex-dropin-collider-flutter-argon-6420 | yes |
 | collider_unified_7423 | ok | 0 | 0 | feature/mavis-memex-dropin | no |
-| The_Seer | ok | 0 | 0 | feature/mavis-memex-dropin | no |
+| The_Seer | ok | 0 | 0 | feature/mavis-memex-dropin-the-seer | yes |
 | collider_flutter_OCT25_HIGHLIGHT_41923 | ok | 0 | 0 | feature/mavis-memex-dropin-collider-flutter-oct25-highlight-41923 | yes |
 | collider_flutter_CLAUDE ARGON | ok | 0 | 0 | feature/mavis-memex-dropin-collider-flutter-claude-argon | yes |
 | collider_flutter_ARGON_8474_CROUTON_ALPHA | ok | 0 | 0 | feature/mavis-memex-dropin-collider-flutter-argon-8474-crouton-alpha | yes |
@@ -181,7 +181,7 @@ hint: See the 'Note about fast-forwards' in 'git push --help' for details.
 )
 error: failed to push some refs to 'https://github.com/Davidebri1/collider_flutter_ARGON_6420.git'
  |
-| collider_unified_7423 | repository has no remote configured, so the branch was committed locally but there is nowhere to push it |
+| collider_unified_7423 | repository has no remote configured, so the change is committed locally but there is nowhere to push it |
 | The_Seer | push failed: To https://github.com/Davidebri1/mavis-the-seer.git
  ! [rejected]        HEAD -> feature/mavis-memex-dropin (non-fast-forward)
 error: failed to push some refs to 'https://github.com/Davidebri1/mavis-the-seer.git'
@@ -222,7 +222,7 @@ hint: the same ref. If you want to integrate the remote changes, use
 hint: 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
  |
-| collider_flutter__COS_release_20260929 | repository has no remote configured, so the branch was committed locally but there is nowhere to push it |
+| collider_flutter__COS_release_20260929 | repository has no remote configured, so the change is committed locally but there is nowhere to push it |
 | collider-source_v9_2_0 | push failed: ce.git
  ! [rejected]        HEAD -> feature/mavis-memex-dropin (fetch first)
 error: failed to push some refs to 'https://github.com/Davidebri1/collider-source.git'
@@ -232,10 +232,10 @@ hint: the same ref. If you want to integrate the remote changes, use
 hint: 'git pull' before pushing again.
 hint: See the 'Note about fast-forwards' in 'git push --help' for details.
  |
-| Aletheia | no .git directory in this tree, so no branch can be created or pushed |
-| collider_flutter_premium_theme_market | no .git directory in this tree, so no branch can be created or pushed |
-| collider_flutter_FLASH_5180 | no .git directory in this tree, so no branch can be created or pushed |
-| Collider Flutter - Vision OS Unified Build - WORKING COPY - from collider_flutter_premium_theme_market (Sept 23) - started 2026-09-24 | no .git directory in this tree, so no branch can be created or pushed |
+| Aletheia | no .git directory in this tree, so the files are in place but no branch can be created or pushed |
+| collider_flutter_premium_theme_market | no .git directory in this tree, so the files are in place but no branch can be created or pushed |
+| collider_flutter_FLASH_5180 | no .git directory in this tree, so the files are in place but no branch can be created or pushed |
+| Collider Flutter - Vision OS Unified Build - WORKING COPY - from collider_flutter_premium_theme_market (Sept 23) - started 2026-09-24 | no .git directory in this tree, so the files are in place but no branch can be created or pushed |
 
 ## 7. Licence
 
@@ -243,29 +243,31 @@ memex is GPL-3.0. The vendored copy keeps the upstream licence file and attribut
 
 ## 8. Branch and push record
 
+Every branch above received a second commit on 2026-12-10 that carries the web-safe platform helper and the device-only message (19 branches pushed, 2 committed locally because the tree has no remote, 4 trees have no git at all).
+
 | Project tree | Branch | Commit | Remote | Pushed |
 |---|---|---|---|---|
-| collider-source-Mimo | feature/mavis-memex-dropin-collider-source-mimo | d0be25a32f | origin | yes |
-| collider_flutter_ARGON_8474 | feature/mavis-memex-dropin-collider-flutter-argon-8474 | c988d1bb02 | origin | yes |
-| The_Seer_GPT6 | feature/mavis-memex-dropin-the-seer-gpt6 | 32a443da9b | origin | yes |
-| glm533flash-collider-files | feature/mavis-memex-dropin-glm533flash-collider-files | 3ea2c0d71e | origin | yes |
-| collider_flutter__CLAUDE_live-models-consensus_20260927 | feature/mavis-memex-dropin-collider-flutter-claude-live-models-consensus | b261ca7e28 | origin | yes |
-| mavis-collider-6420 | feature/mavis-memex-dropin-mavis-collider-6420 | 79210ec872 | origin | yes |
-| glm533flash-collider | feature/mavis-memex-dropin-glm533flash-collider | d4da50495a | origin | yes |
-| collider_crouton_alpha | feature/mavis-memex-dropin-collider-crouton-alpha | 9033f18ed4 | origin | yes |
-| mavis-collider-pane | feature/mavis-memex-dropin-mavis-collider-pane | 167b4db07e | origin | yes |
-| collider_flutter_CLAUDE_20261020 | feature/mavis-memex-dropin-collider-flutter-claude-20261020 | 5194f69f96 | origin | yes |
-| collider_flutter_ARGON_6420 | feature/mavis-memex-dropin-collider-flutter-argon-6420 | 373d99c1e1 | origin | yes |
-| collider_unified_7423 | feature/mavis-memex-dropin | cbf473e147 | - | no |
-| The_Seer | feature/mavis-memex-dropin | b61dfe3f4c | github | no |
-| collider_flutter_OCT25_HIGHLIGHT_41923 | feature/mavis-memex-dropin-collider-flutter-oct25-highlight-41923 | 998454f827 | origin | yes |
-| collider_flutter_CLAUDE ARGON | feature/mavis-memex-dropin-collider-flutter-claude-argon | 39a8554f64 | origin | yes |
-| collider_flutter_ARGON_8474_CROUTON_ALPHA | feature/mavis-memex-dropin-collider-flutter-argon-8474-crouton-alpha | 9169fc932b | origin | yes |
-| Bunny | feature/mavis-memex-dropin-bunny | 699aed15c5 | origin | yes |
-| collider_flutter__DEEPSEEK-V4.1-FLASH_config-form-reorderable_20261023 | feature/mavis-memex-dropin-collider-flutter-deepseek-v4-1-flash-config-fo | 513f4724a4 | origin | yes |
-| collider_flutter__COS_release_20260929 | feature/mavis-memex-dropin | 5488bae5a8 | - | no |
-| collider_commandcode | feature/mavis-memex-dropin-collider-commandcode | 01541ce5b4 | origin | yes |
-| collider-source_v9_2_0 | feature/mavis-memex-dropin-collider-source-v9-2-0 | c9a0cd575f | origin | yes |
+| collider-source-Mimo | feature/mavis-memex-dropin-collider-source-mimo | 6418d67365 | origin | yes |
+| collider_flutter_ARGON_8474 | feature/mavis-memex-dropin-collider-flutter-argon-8474 | b5c4e4e883 | origin | yes |
+| The_Seer_GPT6 | feature/mavis-memex-dropin-the-seer-gpt6 | 9fe5b28f17 | origin | yes |
+| glm533flash-collider-files | feature/mavis-memex-dropin-glm533flash-collider-files | 2dc1b4c1ec | origin | yes |
+| collider_flutter__CLAUDE_live-models-consensus_20260927 | feature/mavis-memex-dropin-collider-flutter-claude-live-models-consensus | 2246e8691b | origin | yes |
+| mavis-collider-6420 | feature/mavis-memex-dropin-mavis-collider-6420 | b12fbfa81b | origin | yes |
+| glm533flash-collider | feature/mavis-memex-dropin-glm533flash-collider | 35e08585be | origin | yes |
+| collider_crouton_alpha | feature/mavis-memex-dropin-collider-crouton-alpha | f0188614c7 | origin | yes |
+| mavis-collider-pane | feature/mavis-memex-dropin-mavis-collider-pane | a2b879eac0 | origin | yes |
+| collider_flutter_CLAUDE_20261020 | feature/mavis-memex-dropin-collider-flutter-claude-20261020 | 465d364174 | origin | yes |
+| collider_flutter_ARGON_6420 | feature/mavis-memex-dropin-collider-flutter-argon-6420 | 1b3b94606f | origin | yes |
+| collider_unified_7423 | feature/mavis-memex-dropin | 99c348e0c1 | - | no |
+| The_Seer | feature/mavis-memex-dropin-the-seer | bdd8cddf80 | github | yes |
+| collider_flutter_OCT25_HIGHLIGHT_41923 | feature/mavis-memex-dropin-collider-flutter-oct25-highlight-41923 | d37b30d79c | origin | yes |
+| collider_flutter_CLAUDE ARGON | feature/mavis-memex-dropin-collider-flutter-claude-argon | 9bb9511451 | origin | yes |
+| collider_flutter_ARGON_8474_CROUTON_ALPHA | feature/mavis-memex-dropin-collider-flutter-argon-8474-crouton-alpha | 6b332d6cff | origin | yes |
+| Bunny | feature/mavis-memex-dropin-bunny | 83e80ec445 | origin | yes |
+| collider_flutter__DEEPSEEK-V4.1-FLASH_config-form-reorderable_20261023 | feature/mavis-memex-dropin-collider-flutter-deepseek-v4-1-flash-config-fo | 58b2f83a01 | origin | yes |
+| collider_flutter__COS_release_20260929 | feature/mavis-memex-dropin | 50a5f216a0 | - | no |
+| collider_commandcode | feature/mavis-memex-dropin-collider-commandcode | 190fb09113 | origin | yes |
+| collider-source_v9_2_0 | feature/mavis-memex-dropin-collider-source-v9-2-0 | b529b097f7 | origin | yes |
 | Aletheia | feature/mavis-memex-dropin | - | - | no |
 | collider_flutter_premium_theme_market | feature/mavis-memex-dropin | - | - | no |
 | collider_flutter_FLASH_5180 | feature/mavis-memex-dropin | - | - | no |
@@ -283,7 +285,83 @@ memex is GPL-3.0. The vendored copy keeps the upstream licence file and attribut
 
 Every git repository under `C:\Users\D\Documents` (plus this working directory) was walked: every branch carrying a commit in the last eight weeks, every uncommitted change in the working tree, and the remote default branch of each repository. Uncommitted work was committed as a snapshot, branches that existed only locally were pushed, and branches that merged cleanly were merged into the remote default branch. The memex branches were deliberately left on their own branch, and snapshot or rollback branches were left alone. Branches that conflicted, and pushes the remote refused, are named in the table.
 
-The sweep has not been run.
+| Repository | Branches in the window | Uncommitted work committed | Branches pushed | Merged into the default branch | Needs a hand |
+|---|---|---|---|---|---|
+| oct25-41923 | 42 | nothing to commit | 35 | 1 | 31 |
+| source-main | 18 | nothing to commit | 14 | 1 | 14 |
+| COLLIDER-CLAUDE | 0 | nothing to commit | 0 | 0 | 0 |
+| collider to flutter openchamber | 0 | nothing to commit | 0 | 0 | 0 |
+| collider-muse | 0 | nothing to commit | 0 | 0 | 0 |
+| baseline_reference | 0 | nothing to commit | 0 | 0 | 0 |
+| collidermergedx3-glm | 1 | yes, 1 files | 0 | 0 | 1 |
+| Bunny | 2 | yes, 11 files | 0 | 0 | 0 |
+| COLLIDER-CLAUDE | 0 | nothing to commit | 0 | 0 | 0 |
+| Collider | 2 | yes, 8 files | 2 | 0 | 2 |
+| Collider Proper | 1 | yes, 22 files | 1 | 0 | 1 |
+| Collider Source COS - CommandCodeBot | 1 | yes, 19 files | 1 | 0 | 1 |
+| Collider v9 | 0 | nothing to commit | 0 | 0 | 0 |
+| Collider_row21 | 0 | nothing to commit | 0 | 0 | 0 |
+| Collider Source COS | 1 | nothing to commit | 1 | 0 | 1 |
+| v9 | 1 | nothing to commit | 1 | 0 | 0 |
+| v9-home | 2 | nothing to commit | 2 | 0 | 0 |
+| COLLIDER-CLAUDE | 0 | nothing to commit | 0 | 0 | 0 |
+| collider-flutter-claude | 1 | nothing to commit | 1 | 0 | 0 |
+| collider-source-DS | 2 | nothing to commit | 1 | 1 | 0 |
+| collider-source-sol | 0 | nothing to commit | 0 | 0 | 0 |
+| The_Seer | 7 | nothing to commit | 4 | 3 | 0 |
+| The_Seer_GPT6 | 6 | nothing to commit | 4 | 3 | 0 |
+| collider-app | 0 | nothing to commit | 0 | 0 | 0 |
+| collider-media | 0 | nothing to commit | 0 | 0 | 0 |
+| agitated-mendel | 0 | nothing to commit | 0 | 0 | 0 |
+| lucid-galileo | 0 | nothing to commit | 0 | 0 | 0 |
+| noble-newton | 0 | nothing to commit | 0 | 0 | 0 |
+| collider COS gauntlet | 7 | nothing to commit | 7 | 6 | 0 |
+| collider to flutter openchamber | 0 | nothing to commit | 0 | 0 | 0 |
+| collider-source-Mimo | 18 | nothing to commit | 14 | 1 | 14 |
+| collider-source_v9_2_0 | 18 | nothing to commit | 14 | 1 | 14 |
+| collider_commandcode | 3 | nothing to commit | 1 | 0 | 0 |
+| collider_crouton_alpha | 21 | nothing to commit | 17 | 1 | 17 |
+| baseline_reference | 0 | nothing to commit | 0 | 0 | 0 |
+| collider_flutter_ARGON_6420 | 12 | yes, 6 files | 7 | 4 | 6 |
+| collider_flutter_ARGON_8474 | 42 | nothing to commit | 37 | 1 | 29 |
+| collider_flutter_ARGON_8474_CROUTON_ALPHA | 21 | nothing to commit | 19 | 1 | 15 |
+| collider_flutter_CLAUDE ARGON | 25 | nothing to commit | 23 | 1 | 18 |
+| collider_flutter_CLAUDE_20261020 | 7 | nothing to commit | 5 | 0 | 5 |
+| collider_flutter_GEMINI_8922 | 0 | nothing to commit | 0 | 0 | 0 |
+| collider_flutter_OCT25_HIGHLIGHT_41923 | 42 | nothing to commit | 37 | 1 | 29 |
+| collider_flutter__CLAUDE_live-models-consensus_20260927 | 7 | nothing to commit | 4 | 3 | 1 |
+| collider_flutter__COS_release_20260929 | 1 | yes, 26 files | 0 | 0 | 0 |
+| collider_flutter__DEEPSEEK-V4.1-FLASH_config-form-reorderable_20261023 | 4 | nothing to commit | 1 | 0 | 1 |
+| Collider_source_v8.4 | 2 | nothing to commit | 2 | 0 | 1 |
+| collider_flutter_premium_theme_market | 1 | yes, 19 files | 0 | 0 | 1 |
+| ca | 0 | nothing to commit | 0 | 0 | 0 |
+| cm | 0 | nothing to commit | 0 | 0 | 0 |
+| argon-port-argon | 42 | nothing to commit | 37 | 1 | 29 |
+| argon-port-flash | 42 | nothing to commit | 37 | 1 | 29 |
+| argon-port-gemini | 42 | nothing to commit | 37 | 1 | 29 |
+| flash41923 | 42 | yes, 27 files | 37 | 1 | 29 |
+| gh_main_9d86 | 19 | nothing to commit | 14 | 1 | 16 |
+| gh_main_keyless | 19 | nothing to commit | 14 | 1 | 16 |
+| gh_mvl | 19 | nothing to commit | 14 | 1 | 16 |
+| gh_v920n | 19 | nothing to commit | 14 | 1 | 16 |
+| gh_v920o1 | 19 | nothing to commit | 14 | 1 | 16 |
+| live_916h | 19 | nothing to commit | 14 | 1 | 16 |
+| main_v920 | 19 | nothing to commit | 14 | 1 | 16 |
+| restore_live | 19 | nothing to commit | 14 | 1 | 16 |
+| collider_unified_7423 | 1 | yes, 2 files | 0 | 0 | 0 |
+| collidermergedx3-glm | 1 | nothing to commit | 0 | 0 | 1 |
+| dfs-optimizer-react | 1 | yes, 10 files | 1 | 0 | 1 |
+| gauntlet | 1 | nothing to commit | 0 | 0 | 1 |
+| glm533flash-collider | 3 | nothing to commit | 1 | 0 | 0 |
+| glm533flash-collider-files | 42 | nothing to commit | 37 | 1 | 29 |
+| gtoons | 8 | nothing to commit | 8 | 0 | 0 |
+| mavis | 1 | yes, 1 files | 1 | 0 | 0 |
+| mavis-collider-6420 | 3 | nothing to commit | 1 | 0 | 0 |
+| mavis-collider-pane | 42 | nothing to commit | 37 | 1 | 29 |
+| mavis-fantasy-grinder | 1 | nothing to commit | 0 | 0 | 0 |
+| mavis | 1 | nothing to commit | 1 | 0 | 0 |
+| mavis-main | 1 | yes, 4 files | 1 | 0 | 0 |
+| mavis-outlier | 6 | yes, 51 files | 5 | 4 | 2 |
 
 ## 11. What is queued behind this
 
