@@ -1,0 +1,210 @@
+﻿[
+    {
+        "label":  "mimo-scrub",
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "old":  "3216630",
+        "new":  "70a8c4a",
+        "changed":  1,
+        "utf16":  [
+
+                  ],
+        "utf8bom":  [
+
+                    ]
+    },
+    {
+        "label":  "mimo-memex-dropin",
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "old":  "70a8c4a",
+        "new":  "e90fa14e",
+        "changed":  30,
+        "utf16":  [
+
+                  ],
+        "utf8bom":  [
+
+                    ]
+    },
+    {
+        "label":  "argon-session-52917-opus",
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "old":  "f46e64dc8bb7fca941e4869c13913eddfd31a316",
+        "new":  "c8e7391a9b018a507696ce85a829a099bb2f1dd7",
+        "changed":  2,
+        "utf16":  [
+
+                  ],
+        "utf8bom":  [
+
+                    ]
+    },
+    {
+        "label":  "argon-glm8474-fixes",
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "old":  "ccfb2478ede3ed8e55f07f82ae828deabbeb3847",
+        "new":  "2adae48100e08683e2bac6e4326f43da9b31e37b",
+        "changed":  3,
+        "utf16":  [
+
+                  ],
+        "utf8bom":  [
+
+                    ]
+    },
+    {
+        "label":  "argon-feature/ambient-chat-card",
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "old":  "a0a8a71a19f5e3f91682d326263f3e20cac51b31",
+        "new":  "4b467e4ceb60f20f2e0fdb3d195db7b9fad68c4c",
+        "changed":  2,
+        "utf16":  [
+
+                  ],
+        "utf8bom":  [
+
+                    ]
+    },
+    {
+        "label":  "argon-session-37418-rollback-backup",
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "old":  "406fec20bc870ca1cf84393a4123db410ce87382",
+        "new":  "6f430ff6ab486badb52d99e8e673eafee750789f",
+        "changed":  2,
+        "utf16":  [
+
+                  ],
+        "utf8bom":  [
+
+                    ]
+    },
+    {
+        "label":  "argon-review/oct25-41923-snapshot-2026-12-03",
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "old":  "b091be6890301756dc5a807d245e3ec274f42c14",
+        "new":  "7555c1b72f8f7d792e75e594208687a01b0f7138",
+        "changed":  4,
+        "utf16":  [
+
+                  ],
+        "utf8bom":  [
+
+                    ]
+    },
+    {
+        "label":  "argon6420-memex",
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "old":  "1c0dd09",
+        "new":  "94e457bc",
+        "changed":  7,
+        "utf16":  [
+
+                  ],
+        "utf8bom":  [
+
+                    ]
+    },
+    {
+        "label":  "chain3-a954868",
+        "repo":  "C:\\Users\\D\\mavis-outlier",
+        "old":  "a95486878f6167d8a76518bdb570b4bd4c109b3a",
+        "new":  "f0399fbbb2f053b130e7e03c56f5614db03fa53a",
+        "changed":  0,
+        "utf16":  [
+
+                  ],
+        "utf8bom":  [
+
+                    ]
+    },
+    {
+        "label":  "chain3-ed5abaf",
+        "repo":  "C:\\Users\\D\\mavis-outlier",
+        "old":  "ed5abafefb28c84c449e1df8ed92a9f5ca8e25cb",
+        "new":  "fc0e711355be76258e8ff89c4a7ca5ef64995ba7",
+        "changed":  2,
+        "utf16":  [
+
+                  ],
+        "utf8bom":  [
+
+                    ]
+    },
+    {
+        "label":  "chain3-b651b01",
+        "repo":  "C:\\Users\\D\\mavis-outlier",
+        "old":  "b651b01f8da552cbb9f0cc491826f590c49af901",
+        "new":  "a558ed6cc05e0735a7a5bcc862e1a06fda62cb1d",
+        "changed":  2,
+        "utf16":  [
+
+                  ],
+        "utf8bom":  [
+
+                    ]
+    },
+    {
+        "label":  "chain3-1478288",
+        "repo":  "C:\\Users\\D\\mavis-outlier",
+        "old":  "1478288449b56fdeb18b182fc38919f99de0a4af",
+        "new":  "efd1435816375f65701cbf8702e35174b63da34d",
+        "changed":  2,
+        "utf16":  [
+
+                  ],
+        "utf8bom":  [
+
+                    ]
+    },
+    {
+        "label":  "chain3-76df4aa",
+        "repo":  "C:\\Users\\D\\mavis-outlier",
+        "old":  "76df4aadfcff3890a52d9be41af08209a60e5e35",
+        "new":  "a42c19f9a2931635551706eeaaf690590d6cb741",
+        "changed":  1,
+        "utf16":  [
+
+                  ],
+        "utf8bom":  [
+
+                    ]
+    },
+    {
+        "label":  "chain3-2dbcb62",
+        "repo":  "C:\\Users\\D\\mavis-outlier",
+        "old":  "2dbcb622248ebae78a697e18f6af860da4276f23",
+        "new":  "c537ea1a7dcd527379ea331f4bca8265aee8a66a",
+        "changed":  2,
+        "utf16":  [
+
+                  ],
+        "utf8bom":  [
+
+                    ]
+    },
+    {
+        "label":  "dfs-fantasy-grinder-current",
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "old":  "d7612caed38926b6a41fc09f640fa817766a12ed",
+        "new":  "d7612caed38926b6a41fc09f640fa817766a12ed",
+        "changed":  0,
+        "utf16":  [
+
+                  ],
+        "utf8bom":  [
+
+                    ]
+    },
+    {
+        "label":  "dfs-fantasy-grinder-root",
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "old":  "07fea1d4af92dc98fa23be4cd3fb892c74f95d59",
+        "new":  "07fea1d4af92dc98fa23be4cd3fb892c74f95d59",
+        "changed":  0,
+        "utf16":  [
+
+                  ],
+        "utf8bom":  [
+
+                    ]
+    }
+]

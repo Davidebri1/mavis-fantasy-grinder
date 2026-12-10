@@ -32,7 +32,7 @@
     {
         "repo":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_8474_clean_v3",
         "branch":  "closeout/20261210--83535c6517b1-scratch-push-8474-clean-v3",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -97,14 +97,26 @@
     },
     {
         "repo":  "C:\\Users\\D\\DFS Github",
-        "branch":  "fantasy-grinder-current",
+        "branch":  "closeout/20261210-pre-workflow-scope-fantasy-grinder-current",
         "state":  "no-upstream",
         "detail":  ""
     },
     {
         "repo":  "C:\\Users\\D\\DFS Github",
-        "branch":  "fantasy-grinder-root",
+        "branch":  "closeout/20261210-pre-workflow-scope-fantasy-grinder-root",
         "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "fantasy-grinder-current",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "fantasy-grinder-root",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -214,6 +226,12 @@
         "branch":  "main",
         "state":  "pushed-in-sync",
         "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\Codex\\2026-12-07\\how-can-you-help-me-what\\work\\Collider-8437",
+        "branch":  "session-8437-collider-unification",
+        "state":  "no-upstream",
+        "detail":  ""
     },
     {
         "repo":  "C:\\Users\\D\\Documents\\collider COS gauntlet",
@@ -331,6 +349,24 @@
     },
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "closeout/20261210-pre-secret-scrub-feature-ambient-chat-card",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "closeout/20261210-pre-secret-scrub-session-37418-rollback-backup",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "closeout/20261210-pre-secret-scrub-session-52917-opus",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
         "branch":  "crouton-alpha",
         "state":  "pushed-remote-ahead",
         "detail":  "neworigin/crouton-alpha"
@@ -338,7 +374,7 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
         "branch":  "feature/ambient-chat-card",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -386,7 +422,7 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
         "branch":  "session-37418-rollback-backup",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -404,7 +440,7 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
         "branch":  "session-52917-opus",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -512,12 +548,24 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
         "branch":  "closeout/2026-12-10-mavis-collider-6420",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
         "branch":  "closeout/2026-12-10-mavis-collider-6420-artifacts",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "closeout/20261210-memex-dropin-mavis-collider-6420",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "closeout/20261210-pre-secret-scrub-feature-mavis-memex-dropin",
         "state":  "no-upstream",
         "detail":  ""
     },
@@ -530,7 +578,7 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
         "branch":  "feature/mavis-memex-dropin",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -542,7 +590,7 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
         "branch":  "feature/mavis-memex-dropin-mavis-collider-6420",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -601,6 +649,36 @@
     },
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "closeout/20261210-pre-secret-scrub-feature-ambient-chat-card",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "closeout/20261210-pre-secret-scrub-glm8474-fixes",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "closeout/20261210-pre-secret-scrub-review-oct25-41923-snapshot-2026-12-03",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "closeout/20261210-pre-secret-scrub-session-37418-rollback-backup",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "closeout/20261210-pre-secret-scrub-session-52917-opus",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
         "branch":  "closeout/base-8474",
         "state":  "pushed-in-sync",
         "detail":  "origin/closeout/base-8474"
@@ -644,7 +722,7 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
         "branch":  "feature/ambient-chat-card",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -692,7 +770,7 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
         "branch":  "glm8474-fixes",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -722,7 +800,7 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
         "branch":  "review/oct25-41923-snapshot-2026-12-03",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -752,7 +830,7 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
         "branch":  "session-37418-rollback-backup",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -782,7 +860,7 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
         "branch":  "session-52917-opus",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -847,6 +925,24 @@
     },
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "closeout/20261210-pre-secret-scrub-feature-ambient-chat-card",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "closeout/20261210-pre-secret-scrub-session-37418-rollback-backup",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "closeout/20261210-pre-secret-scrub-session-52917-opus",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
         "branch":  "crouton-alpha",
         "state":  "pushed-in-sync",
         "detail":  "origin/crouton-alpha"
@@ -854,7 +950,7 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
         "branch":  "feature/ambient-chat-card",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -902,7 +998,7 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
         "branch":  "session-37418-rollback-backup",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -920,7 +1016,7 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
         "branch":  "session-52917-opus",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -967,8 +1063,26 @@
     },
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "closeout/20261210-pre-secret-scrub-feature-ambient-chat-card",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "closeout/20261210-pre-secret-scrub-session-37418-rollback-backup",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "closeout/20261210-pre-secret-scrub-session-52917-opus",
+        "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
         "branch":  "feature/ambient-chat-card",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -1040,7 +1154,7 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
         "branch":  "session-37418-rollback-backup",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -1058,7 +1172,7 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
         "branch":  "session-52917-opus",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -1178,7 +1292,7 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\Collider_source_v8.4\\v9",
         "branch":  "qa/e2e-fixes",
-        "state":  "pushed-in-sync",
+        "state":  "pushed-remote-ahead",
         "detail":  "origin/qa/e2e-fixes"
     },
     {
@@ -1291,6 +1405,12 @@
     },
     {
         "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "closeout/20261210-memo-pre-secret-scrub-2",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
         "branch":  "closeout/20261210-ocuments-collider-source-builds-gh-v920n",
         "state":  "pushed-in-sync",
         "detail":  "origin/closeout/20261210-ocuments-collider-source-builds-gh-v920n"
@@ -1336,6 +1456,12 @@
         "branch":  "main",
         "state":  "pushed-remote-ahead",
         "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\gauntlet",
+        "branch":  "master",
+        "state":  "no-upstream",
+        "detail":  ""
     },
     {
         "repo":  "C:\\Users\\D\\Documents\\GitHub\\collider-flutter-claude",
@@ -1526,7 +1652,7 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\The_Seer",
         "branch":  "feature/mavis-memex-dropin-the-seer-gpt6",
-        "state":  "no-upstream",
+        "state":  "local-branch-exists-on-remote",
         "detail":  ""
     },
     {
@@ -1551,6 +1677,12 @@
         "repo":  "C:\\Users\\D\\Documents\\The_Seer",
         "branch":  "session-8240-gpt6-wallpaper",
         "state":  "local-branch-exists-on-remote",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\The_Seer",
+        "branch":  "the-seer-gpt6/main",
+        "state":  "no-upstream",
         "detail":  ""
     },
     {
@@ -1621,8 +1753,14 @@
     },
     {
         "repo":  "C:\\Users\\D\\mavis-outlier",
+        "branch":  "closeout/20261210-mavis-outlier-pre-secret-scrub",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\mavis-outlier",
         "branch":  "feature/flow-collider-themes-batch1",
-        "state":  "pushed-remote-ahead",
+        "state":  "pushed-in-sync",
         "detail":  "origin/feature/flow-collider-themes-batch1"
     },
     {
@@ -1646,7 +1784,7 @@
     {
         "repo":  "C:\\Users\\D\\mavis-outlier",
         "branch":  "main",
-        "state":  "pushed-remote-ahead",
+        "state":  "pushed-in-sync",
         "detail":  "origin/main"
     }
 ]
