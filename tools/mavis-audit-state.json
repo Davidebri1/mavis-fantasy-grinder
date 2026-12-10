@@ -565,6 +565,12 @@
     },
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "closeout/20261210-pre-credential-scrub-feature-mavis-memex-dropin",
+        "state":  "no-upstream",
+        "detail":  ""
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
         "branch":  "closeout/20261210-pre-secret-scrub-feature-mavis-memex-dropin",
         "state":  "no-upstream",
         "detail":  ""
@@ -616,6 +622,12 @@
         "branch":  "main",
         "state":  "pushed-in-sync",
         "detail":  "origin/main"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "mavis-collider-6420/hydrogen-6426",
+        "state":  "no-upstream",
+        "detail":  ""
     },
     {
         "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
@@ -1520,7 +1532,7 @@
     {
         "repo":  "C:\\Users\\D\\Documents\\glm533flash-collider",
         "branch":  "main",
-        "state":  "pushed-remote-ahead",
+        "state":  "pushed-in-sync",
         "detail":  "origin/main"
     },
     {

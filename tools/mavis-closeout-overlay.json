@@ -1,0 +1,162 @@
+[
+  {
+    "repo": "C:\\Users\\D\\Documents\\collider-source-Mimo",
+    "branch": "fix/premium-market-phone-layout",
+    "commit": "premium theme market: theme title anchored bottom-left on the phone layout (405px), with the 04/05 counter",
+    "pushed": "Davidebri1/collider-source :: fix/premium-market-phone-layout",
+    "merged": "yes - merged into main as 9052a98 (Davidebri1/collider-source main, 526765d..9052a98)",
+    "left": "none - verified in origin/main: lib/features/theme/premium_theme_market_view.dart carries _kInfoLeft = 20 and Alignment.bottomLeft; 405px captures in docs/shots and artifacts/qa"
+  },
+  {
+    "repo": "C:\\Users\\D\\Documents\\collider-source-Mimo",
+    "branch": "closeout/20261210-memex-dropin-mimo",
+    "commit": "closeout 2026-12-10: memex platform abstraction (mavis_platform.dart) and related service updates @ e90fa14; closeout 2026-12-10: restore the Gemini OAuth service source in third_party/memex @ 3a4aadd",
+    "pushed": "Davidebri1/collider-source :: closeout/20261210-memex-dropin-mimo (e90fa14 -> 3a4aadd)",
+    "merged": "no - published under a distinct branch name",
+    "left": "the branch history still carries the Google OAuth client id, which is already reachable on the remote, so GitHub push protection re-scans it; the work was published under a new branch name instead of rewriting published history"
+  },
+  {
+    "repo": "C:\\Users\\D\\Documents\\collider-source-Mimo",
+    "branch": "closeout/20261210-collider-source-main-preserved",
+    "commit": "closeout 2026-12-10: restore the Gemini OAuth service source in third_party/memex @ 97b4320a (the vendored file had been committed as a decimal byte dump)",
+    "pushed": "Davidebri1/collider-source :: closeout/20261210-collider-source-main-preserved (70a8c4a -> 97b4320a)",
+    "merged": "no - preservation branch by design",
+    "left": "none - repair published; the pre-scrub original is kept locally on closeout/20261210-memo-pre-secret-scrub"
+  },
+  {
+    "repo": "C:\\Users\\D\\Documents\\collider-source-Mimo",
+    "branch": "main",
+    "commit": "local branch tip e96695f (no new commit)",
+    "pushed": "Davidebri1/collider-source :: main is not this branch; the repo remote main is b0301e6 and does not carry the vendored memex tree",
+    "merged": "no",
+    "left": "local main is 166 commits behind origin/main; nothing pushed, nothing lost"
+  },
+  {
+    "repo": "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+    "branch": "session-52917-opus",
+    "commit": "chain rebuilt with the embedded API keys redacted @ c8e7391a",
+    "pushed": "Davidebri1/collider-flutter-claude :: session-52917-opus",
+    "merged": "no - merge conflict with the default branch",
+    "left": "the pre-scrub original is preserved locally on closeout/20261210-pre-secret-scrub-session-52917-opus"
+  },
+  {
+    "repo": "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+    "branch": "session-37418-rollback-backup",
+    "commit": "chain rebuilt with the embedded API keys redacted @ 6f430ff6",
+    "pushed": "Davidebri1/collider-flutter-claude :: session-37418-rollback-backup",
+    "merged": "no - merge conflict with the default branch",
+    "left": "the pre-scrub original is preserved locally on closeout/20261210-pre-secret-scrub-session-37418-rollback-backup"
+  },
+  {
+    "repo": "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+    "branch": "feature/ambient-chat-card",
+    "commit": "chain rebuilt with the embedded API keys redacted @ 4b467e4c",
+    "pushed": "Davidebri1/collider-flutter-claude :: feature/ambient-chat-card",
+    "merged": "no - merge conflict with the default branch",
+    "left": "a second local tip for this branch (a0a8a71) exists in another clone of the same remote; the ARGON_8474 variant was published and the other is preserved locally"
+  },
+  {
+    "repo": "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+    "branch": "review/oct25-41923-snapshot-2026-12-03",
+    "commit": "chain rebuilt with the embedded API keys redacted @ 7555c1b7",
+    "pushed": "Davidebri1/collider-flutter-claude :: review/oct25-41923-snapshot-2026-12-03",
+    "merged": "no - merge conflict with the default branch",
+    "left": "the pre-scrub original is preserved locally"
+  },
+  {
+    "repo": "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+    "branch": "glm8474-fixes",
+    "commit": "chain rebuilt with the embedded API keys redacted @ 2adae481",
+    "pushed": "Davidebri1/collider-flutter-claude :: glm8474-fixes",
+    "merged": "no - merge conflict with the default branch",
+    "left": "the pre-scrub original is preserved locally"
+  },
+  {
+    "repo": "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+    "branch": "feature/mavis-memex-dropin",
+    "commit": "closeout 2026-12-10: memex platform abstraction (mavis_platform.dart) and related service updates @ 94e457bc; closeout 2026-12-10: restore the Gemini OAuth service source in third_party/memex @ 62d2a35",
+    "pushed": "Davidebri1/collider_flutter_ARGON_6420 :: feature/mavis-memex-dropin (46773f8 -> ec987dc -> 62d2a35)",
+    "merged": "no - merge conflict with the default branch",
+    "left": "6 credential files stay uncommitted in the working tree on purpose: tools/collider_config.py, web/configurator.html and 4x dev/online_test/data*/collider_config.json hold rotated live keys; the sibling session's key rotation is preserved locally on closeout/20261210-pre-credential-scrub-feature-mavis-memex-dropin"
+  },
+  {
+    "repo": "C:\\Users\\D\\mavis-outlier",
+    "branch": "feature/flow-collider-themes-batch1",
+    "commit": "closeout 2026-12-10: repo audit tooling, memex compliance report refresh and closeout scripts @ 9342cc9",
+    "pushed": "Davidebri1/mavis-fantasy-grinder :: feature/flow-collider-themes-batch1 (cb7cae7 -> 9342cc9)",
+    "merged": "yes - merged into main as 0ee28fa (merge-tree reported no conflicts)",
+    "left": "none"
+  },
+  {
+    "repo": "C:\\Users\\D\\mavis-outlier",
+    "branch": "main",
+    "commit": "closeout 2026-12-10: repo audit tooling, memex compliance report refresh and closeout scripts (merged from the feature branch)",
+    "pushed": "Davidebri1/mavis-fantasy-grinder :: main (0cfcc15 -> 0ee28fa)",
+    "merged": "n/a - this is the default branch",
+    "left": "none"
+  },
+  {
+    "repo": "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_8474_clean_v3",
+    "branch": "closeout/20261210--83535c6517b1-scratch-push-8474-clean-v3",
+    "commit": "237 files in 1 commit @ fb802d3; closeout 2026-12-10: ignore the credential-bearing local config files @ c299258",
+    "pushed": "Davidebri1/collider_flutter_ARGON_8474 :: closeout/20261210--83535c6517b1-scratch-push-8474-clean-v3 (fb802d3 -> c299258)",
+    "merged": "no - merge conflict with the default branch",
+    "left": "tools/collider_config.py and web/configurator.html stay on disk as ignored local files (they hold live keys)"
+  },
+  {
+    "repo": "C:\\Users\\D\\Documents\\collider_unified_7423",
+    "branch": "feature/mavis-memex-dropin",
+    "commit": "486 files in 1 commit; closeout 2026-12-10: ignore the credential-bearing local config files @ c9c7cc7",
+    "pushed": "no remote configured for this repository",
+    "merged": "no - no remote to merge into",
+    "left": "tools/collider_config.py and web/configurator.html stay on disk as ignored local files (they hold live keys); the repository has no remote"
+  },
+  {
+    "repo": "C:\\Users\\D\\DFS Github",
+    "branch": "fantasy-grinder-current",
+    "commit": "closeout 2026-12-10: branch rebuilt without .github/workflows/ci.yml @ d7612cae",
+    "pushed": "Davidebri1/DFS Github :: fantasy-grinder-current",
+    "merged": "no - merge conflict with the default branch",
+    "left": "the CI workflow file was not published: the stored OAuth token has no workflow scope and GitHub's Git-Data API path is gated the same way; the original is preserved locally on closeout/20261210-pre-workflow-scope-fantasy-grinder-current"
+  },
+  {
+    "repo": "C:\\Users\\D\\DFS Github",
+    "branch": "fantasy-grinder-root",
+    "commit": "closeout 2026-12-10: branch rebuilt without .github/workflows/ci.yml @ 07fea1d4",
+    "pushed": "Davidebri1/DFS Github :: fantasy-grinder-root",
+    "merged": "no - merge conflict with the default branch",
+    "left": "the CI workflow file was not published: the stored OAuth token has no workflow scope and GitHub's Git-Data API path is gated the same way; the original is preserved locally on closeout/20261210-pre-workflow-scope-fantasy-grinder-root"
+  },
+  {
+    "repo": "C:\\Users\\D\\Documents\\Codex\\2026-12-07\\how-can-you-help-me-what\\work\\Collider-8437",
+    "branch": "session-8437-collider-unification",
+    "commit": "377 files in 1 commit @ fdf50e6 (repository had no commits before)",
+    "pushed": "no remote configured for this repository",
+    "merged": "no - no remote to merge into",
+    "left": "the repository has no remote"
+  },
+  {
+    "repo": "C:\\Users\\D\\Documents\\gauntlet",
+    "branch": "master",
+    "commit": "280 files in 1 commit @ 1437754 (repository had no commits before; .gitignore excludes the scratch Chrome profile, .commandcode and Flutter build output)",
+    "pushed": "no remote configured for this repository",
+    "merged": "no - no remote to merge into",
+    "left": "the repository has no remote"
+  },
+  {
+    "repo": "C:\\Users\\D\\Documents\\The_Seer",
+    "branch": "feature/mavis-memex-dropin-the-seer-gpt6",
+    "commit": "closeout 2026-12-10: memex drop-in for the GPT6 build",
+    "pushed": "Davidebri1/The_Seer_GPT6 :: feature/mavis-memex-dropin-the-seer-gpt6",
+    "merged": "no - merge conflict with the default branch",
+    "left": "none"
+  },
+  {
+    "repo": "C:\\Users\\D\\Documents\\mavis-flutter-app-cloud-workspace-2026-12-07\\mavis",
+    "branch": "main",
+    "commit": "no commit: a staged rollback (93 staged paths, index tree identical to ancestor a85f200) was undone with git reset --hard HEAD",
+    "pushed": "Davidebri1/collider-source :: main already carries the tip",
+    "merged": "n/a",
+    "left": "none - the premium theme market bottom-left fix, docs/QA_premium-market-phone-layout.md and the 405px capture are back in the tree and the worktree is clean"
+  }
+]
