@@ -1,0 +1,204 @@
+﻿[
+    {
+        "repo":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_8474_clean_v3",
+        "branch":  "closeout/20261210--83535c6517b1-scratch-push-8474-clean-v3",
+        "remote":  "origin",
+        "ok":  true,
+        "exit":  0,
+        "detail":  "remote: ~ remote: Create a pull request for \u0027closeout/20261210--83535c6517b1-scratch-push-8474-clean-v3\u0027 on GitHub by visiting: ~ remote:      https://github.com/Davidebri1/collider_flutter_ARGON_8474/pull/new/closeout/20261210--83535c6517b1-scratch-push-8474-clean-v3 ~ remote: ~ To https://github.com/Davidebri1/collider_flutter_ARGON_8474.git ~ * [new branch]      closeout/20261210--83535c6517b1-scratch-push-8474-clean-v3 -\u003e closeout/20261210--83535c6517b1-scratch-push-8474-clean-v3"
+    },
+    {
+        "repo":  "C:\\Users\\D\\.gemini\\antigravity\\scratch\\ssd-diagnostics-4812",
+        "branch":  "session-4812-argon",
+        "ok":  false,
+        "detail":  "no remote configured"
+    },
+    {
+        "repo":  "C:\\Users\\D\\.gemini\\antigravity\\scratch\\ssd-diagnostics-4812",
+        "branch":  "session-4813-hydrogen",
+        "ok":  false,
+        "detail":  "no remote configured"
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "fantasy-grinder-current",
+        "remote":  "origin",
+        "ok":  false,
+        "exit":  1,
+        "detail":  "To https://github.com/Davidebri1/dfs-optimizer.git ~ ! [remote rejected] fantasy-grinder-current -\u003e fantasy-grinder-current (refusing to allow an OAuth App to create or update workflow `.github/workflows/ci.yml` without `workflow` scope) ~ error: failed to push some refs to \u0027https://github.com/Davidebri1/dfs-optimizer.git\u0027"
+    },
+    {
+        "repo":  "C:\\Users\\D\\DFS Github",
+        "branch":  "fantasy-grinder-root",
+        "remote":  "origin",
+        "ok":  false,
+        "exit":  1,
+        "detail":  "To https://github.com/Davidebri1/dfs-optimizer.git ~ ! [remote rejected] fantasy-grinder-root -\u003e fantasy-grinder-root (refusing to allow an OAuth App to create or update workflow `.github/workflows/ci.yml` without `workflow` scope) ~ error: failed to push some refs to \u0027https://github.com/Davidebri1/dfs-optimizer.git\u0027"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "feature/ambient-chat-card",
+        "remote":  "github_8474",
+        "ok":  false,
+        "exit":  1,
+        "detail":  "remote: error: GH013: Repository rule violations found for refs/heads/feature/ambient-chat-card. ~ remote: ~ remote: - GITHUB PUSH PROTECTION ~ remote:   ————————————————————————————————————————— ~ remote:     Resolve the following violations before pushing again ~ remote: ~ remote:     - Push cannot contain secrets ~ remote: ~ remote: ~ remote:      (?) Learn how to resolve a blocked push ~ remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push ~ remote: ~ remote: ~ remote:       —— Groq API Key —————————————————————————————————————— ~ remote:        locations: ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~ remote:            path: web/configurator.html:596 ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "session-37418-rollback-backup",
+        "remote":  "github_8474",
+        "ok":  false,
+        "exit":  1,
+        "detail":  "remote: error: GH013: Repository rule violations found for refs/heads/session-37418-rollback-backup. ~ remote: ~ remote: - GITHUB PUSH PROTECTION ~ remote:   ————————————————————————————————————————— ~ remote:     Resolve the following violations before pushing again ~ remote: ~ remote:     - Push cannot contain secrets ~ remote: ~ remote: ~ remote:      (?) Learn how to resolve a blocked push ~ remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push ~ remote: ~ remote: ~ remote:       —— Groq API Key —————————————————————————————————————— ~ remote:        locations: ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~ remote:            path: web/configurator.html:596 ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a3"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "branch":  "session-52917-opus",
+        "remote":  "github_8474",
+        "ok":  false,
+        "exit":  1,
+        "detail":  "remote: error: GH013: Repository rule violations found for refs/heads/session-52917-opus. ~ remote: ~ remote: - GITHUB PUSH PROTECTION ~ remote:   ————————————————————————————————————————— ~ remote:     Resolve the following violations before pushing again ~ remote: ~ remote:     - Push cannot contain secrets ~ remote: ~ remote: ~ remote:      (?) Learn how to resolve a blocked push ~ remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push ~ remote: ~ remote: ~ remote:       —— Groq API Key —————————————————————————————————————— ~ remote:        locations: ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~ remote:            path: web/configurator.html:596 ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~ remote"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "closeout/2026-12-10-mavis-collider-6420",
+        "remote":  "origin",
+        "ok":  true,
+        "exit":  0,
+        "detail":  "remote: ~ remote: Create a pull request for \u0027closeout/2026-12-10-mavis-collider-6420\u0027 on GitHub by visiting: ~ remote:      https://github.com/Davidebri1/collider_flutter_ARGON_6420/pull/new/closeout/2026-12-10-mavis-collider-6420 ~ remote: ~ To https://github.com/Davidebri1/collider_flutter_ARGON_6420.git ~ * [new branch]      closeout/2026-12-10-mavis-collider-6420 -\u003e closeout/2026-12-10-mavis-collider-6420"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "closeout/2026-12-10-mavis-collider-6420-artifacts",
+        "remote":  "origin",
+        "ok":  true,
+        "exit":  0,
+        "detail":  "remote: ~ remote: Create a pull request for \u0027closeout/2026-12-10-mavis-collider-6420-artifacts\u0027 on GitHub by visiting: ~ remote:      https://github.com/Davidebri1/collider_flutter_ARGON_6420/pull/new/closeout/2026-12-10-mavis-collider-6420-artifacts ~ remote: ~ To https://github.com/Davidebri1/collider_flutter_ARGON_6420.git ~ * [new branch]      closeout/2026-12-10-mavis-collider-6420-artifacts -\u003e closeout/2026-12-10-mavis-collider-6420-artifacts"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "feature/mavis-memex-dropin",
+        "remote":  "origin",
+        "ok":  false,
+        "exit":  1,
+        "detail":  "remote: error: GH013: Repository rule violations found for refs/heads/feature/mavis-memex-dropin. ~ remote: ~ remote: - GITHUB PUSH PROTECTION ~ remote:   ————————————————————————————————————————— ~ remote:     Resolve the following violations before pushing again ~ remote: ~ remote:     - Push cannot contain secrets ~ remote: ~ remote: ~ remote:      (?) Learn how to resolve a blocked push ~ remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push ~ remote: ~ remote: ~ remote:       —— Google OAuth Client ID ———————————————————————————— ~ remote:        locations: ~ remote:          - commit: d6c389fd57e1259f38426f82e9e92f2510ef5a95 ~ remote:            path: third_party/memex/lib/data/services/gemini_auth_service.dart:16 ~ remote: ~ remote:        (?) T"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "branch":  "feature/mavis-memex-dropin-mavis-collider-6420",
+        "remote":  "origin",
+        "ok":  true,
+        "exit":  0,
+        "detail":  "remote: ~ remote: Create a pull request for \u0027feature/mavis-memex-dropin-mavis-collider-6420\u0027 on GitHub by visiting: ~ remote:      https://github.com/Davidebri1/collider_flutter_ARGON_6420/pull/new/feature/mavis-memex-dropin-mavis-collider-6420 ~ remote: ~ To https://github.com/Davidebri1/collider_flutter_ARGON_6420.git ~ * [new branch]      feature/mavis-memex-dropin-mavis-collider-6420 -\u003e feature/mavis-memex-dropin-mavis-collider-6420"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "feature/ambient-chat-card",
+        "remote":  "github_8474",
+        "ok":  false,
+        "exit":  1,
+        "detail":  "remote: error: GH013: Repository rule violations found for refs/heads/feature/ambient-chat-card. ~ remote: ~ remote: - GITHUB PUSH PROTECTION ~ remote:   ————————————————————————————————————————— ~ remote:     Resolve the following violations before pushing again ~ remote: ~ remote:     - Push cannot contain secrets ~ remote: ~ remote: ~ remote:      (?) Learn how to resolve a blocked push ~ remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push ~ remote: ~ remote: ~ remote:       —— Groq API Key —————————————————————————————————————— ~ remote:        locations: ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~ remote:            path: web/configurator.html:596 ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "glm8474-fixes",
+        "remote":  "github_8474",
+        "ok":  false,
+        "exit":  1,
+        "detail":  "remote: error: GH013: Repository rule violations found for refs/heads/glm8474-fixes. ~ remote: ~ remote: - GITHUB PUSH PROTECTION ~ remote:   ————————————————————————————————————————— ~ remote:     Resolve the following violations before pushing again ~ remote: ~ remote:     - Push cannot contain secrets ~ remote: ~ remote: ~ remote:      (?) Learn how to resolve a blocked push ~ remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push ~ remote: ~ remote: ~ remote:       —— Groq API Key —————————————————————————————————————— ~ remote:        locations: ~ remote:          - commit: 5d8e0784ae8ed26603a8567c1dd119283e79776b ~ remote:            path: tools/cloudflare_worker.js:73 ~ remote:          - commit: e8b19c75fa9c9c71273f98fab900621d7faea716 ~ remote:"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "review/oct25-41923-snapshot-2026-12-03",
+        "remote":  "github_8474",
+        "ok":  false,
+        "exit":  1,
+        "detail":  "remote: error: GH013: Repository rule violations found for refs/heads/review/oct25-41923-snapshot-2026-12-03. ~ remote: ~ remote: - GITHUB PUSH PROTECTION ~ remote:   ————————————————————————————————————————— ~ remote:     Resolve the following violations before pushing again ~ remote: ~ remote:     - Push cannot contain secrets ~ remote: ~ remote: ~ remote:      (?) Learn how to resolve a blocked push ~ remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push ~ remote: ~ remote: ~ remote:       —— Groq API Key —————————————————————————————————————— ~ remote:        locations: ~ remote:          - commit: 5d8e0784ae8ed26603a8567c1dd119283e79776b ~ remote:            path: tools/cloudflare_worker.js:73 ~ remote:          - commit: f46e64dc8bb7fca941e4869c1"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "session-37418-rollback-backup",
+        "remote":  "github_8474",
+        "ok":  false,
+        "exit":  1,
+        "detail":  "remote: error: GH013: Repository rule violations found for refs/heads/session-37418-rollback-backup. ~ remote: ~ remote: - GITHUB PUSH PROTECTION ~ remote:   ————————————————————————————————————————— ~ remote:     Resolve the following violations before pushing again ~ remote: ~ remote:     - Push cannot contain secrets ~ remote: ~ remote: ~ remote:      (?) Learn how to resolve a blocked push ~ remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push ~ remote: ~ remote: ~ remote:       —— Groq API Key —————————————————————————————————————— ~ remote:        locations: ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~ remote:            path: web/configurator.html:596 ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a3"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "branch":  "session-52917-opus",
+        "remote":  "github_8474",
+        "ok":  false,
+        "exit":  1,
+        "detail":  "remote: error: GH013: Repository rule violations found for refs/heads/session-52917-opus. ~ remote: ~ remote: - GITHUB PUSH PROTECTION ~ remote:   ————————————————————————————————————————— ~ remote:     Resolve the following violations before pushing again ~ remote: ~ remote:     - Push cannot contain secrets ~ remote: ~ remote: ~ remote:      (?) Learn how to resolve a blocked push ~ remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push ~ remote: ~ remote: ~ remote:       —— Groq API Key —————————————————————————————————————— ~ remote:        locations: ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~ remote:            path: web/configurator.html:596 ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~ remote"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "feature/ambient-chat-card",
+        "remote":  "github_8474",
+        "ok":  false,
+        "exit":  1,
+        "detail":  "remote: error: GH013: Repository rule violations found for refs/heads/feature/ambient-chat-card. ~ remote: ~ remote: - GITHUB PUSH PROTECTION ~ remote:   ————————————————————————————————————————— ~ remote:     Resolve the following violations before pushing again ~ remote: ~ remote:     - Push cannot contain secrets ~ remote: ~ remote: ~ remote:      (?) Learn how to resolve a blocked push ~ remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push ~ remote: ~ remote: ~ remote:       —— Groq API Key —————————————————————————————————————— ~ remote:        locations: ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~ remote:            path: web/configurator.html:596 ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "session-37418-rollback-backup",
+        "remote":  "github_8474",
+        "ok":  false,
+        "exit":  1,
+        "detail":  "remote: error: GH013: Repository rule violations found for refs/heads/session-37418-rollback-backup. ~ remote: ~ remote: - GITHUB PUSH PROTECTION ~ remote:   ————————————————————————————————————————— ~ remote:     Resolve the following violations before pushing again ~ remote: ~ remote:     - Push cannot contain secrets ~ remote: ~ remote: ~ remote:      (?) Learn how to resolve a blocked push ~ remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push ~ remote: ~ remote: ~ remote:       —— Groq API Key —————————————————————————————————————— ~ remote:        locations: ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~ remote:            path: web/configurator.html:596 ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a3"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "branch":  "session-52917-opus",
+        "remote":  "github_8474",
+        "ok":  false,
+        "exit":  1,
+        "detail":  "remote: error: GH013: Repository rule violations found for refs/heads/session-52917-opus. ~ remote: ~ remote: - GITHUB PUSH PROTECTION ~ remote:   ————————————————————————————————————————— ~ remote:     Resolve the following violations before pushing again ~ remote: ~ remote:     - Push cannot contain secrets ~ remote: ~ remote: ~ remote:      (?) Learn how to resolve a blocked push ~ remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push ~ remote: ~ remote: ~ remote:       —— Groq API Key —————————————————————————————————————— ~ remote:        locations: ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~ remote:            path: web/configurator.html:596 ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~ remote"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "feature/ambient-chat-card",
+        "remote":  "github_8474",
+        "ok":  false,
+        "exit":  1,
+        "detail":  "remote: error: GH013: Repository rule violations found for refs/heads/feature/ambient-chat-card. ~ remote: ~ remote: - GITHUB PUSH PROTECTION ~ remote:   ————————————————————————————————————————— ~ remote:     Resolve the following violations before pushing again ~ remote: ~ remote:     - Push cannot contain secrets ~ remote: ~ remote: ~ remote:      (?) Learn how to resolve a blocked push ~ remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push ~ remote: ~ remote: ~ remote:       —— Groq API Key —————————————————————————————————————— ~ remote:        locations: ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~ remote:            path: web/configurator.html:596 ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "session-37418-rollback-backup",
+        "remote":  "github_8474",
+        "ok":  false,
+        "exit":  1,
+        "detail":  "remote: error: GH013: Repository rule violations found for refs/heads/session-37418-rollback-backup. ~ remote: ~ remote: - GITHUB PUSH PROTECTION ~ remote:   ————————————————————————————————————————— ~ remote:     Resolve the following violations before pushing again ~ remote: ~ remote:     - Push cannot contain secrets ~ remote: ~ remote: ~ remote:      (?) Learn how to resolve a blocked push ~ remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push ~ remote: ~ remote: ~ remote:       —— Groq API Key —————————————————————————————————————— ~ remote:        locations: ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~ remote:            path: web/configurator.html:596 ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a3"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "branch":  "session-52917-opus",
+        "remote":  "github_8474",
+        "ok":  false,
+        "exit":  1,
+        "detail":  "remote: error: GH013: Repository rule violations found for refs/heads/session-52917-opus. ~ remote: ~ remote: - GITHUB PUSH PROTECTION ~ remote:   ————————————————————————————————————————— ~ remote:     Resolve the following violations before pushing again ~ remote: ~ remote:     - Push cannot contain secrets ~ remote: ~ remote: ~ remote:      (?) Learn how to resolve a blocked push ~ remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push ~ remote: ~ remote: ~ remote:       —— Groq API Key —————————————————————————————————————— ~ remote:        locations: ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~ remote:            path: web/configurator.html:596 ~ remote:          - commit: f46e64dc8bb7fca941e4869c13913eddfd31a316 ~ remote"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider_unified_7423",
+        "branch":  "feature/mavis-memex-dropin",
+        "ok":  false,
+        "detail":  "no remote configured"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "branch":  "closeout/20261210-memo-pre-secret-scrub",
+        "remote":  "origin",
+        "ok":  false,
+        "exit":  1,
+        "detail":  "remote: error: GH013: Repository rule violations found for refs/heads/closeout/20261210-memo-pre-secret-scrub. ~ remote: ~ remote: - GITHUB PUSH PROTECTION ~ remote:   ————————————————————————————————————————— ~ remote:     Resolve the following violations before pushing again ~ remote: ~ remote:     - Push cannot contain secrets ~ remote: ~ remote: ~ remote:      (?) Learn how to resolve a blocked push ~ remote:      https://docs.github.com/code-security/secret-scanning/working-with-secret-scanning-and-push-protection/working-with-push-protection-from-the-command-line#resolving-a-blocked-push ~ remote: ~ remote:      (?) This repository does not have Secret Scanning enabled, but is eligible. Enable Secret Scanning to view and manage detected secrets. ~ remote:      Visit the repository settings page, https://github.com/Davidebri1/collider-source/settings/security_analysis ~ remote: ~ re"
+    },
+    {
+        "repo":  "C:\\Users\\D\\Documents\\The_Seer",
+        "branch":  "feature/mavis-memex-dropin-the-seer-gpt6",
+        "remote":  "github",
+        "ok":  true,
+        "exit":  0,
+        "detail":  "remote: ~ remote: Create a pull request for \u0027feature/mavis-memex-dropin-the-seer-gpt6\u0027 on GitHub by visiting: ~ remote:      https://github.com/Davidebri1/mavis-the-seer/pull/new/feature/mavis-memex-dropin-the-seer-gpt6 ~ remote: ~ To https://github.com/Davidebri1/mavis-the-seer.git ~ * [new branch]      feature/mavis-memex-dropin-the-seer-gpt6 -\u003e feature/mavis-memex-dropin-the-seer-gpt6"
+    }
+]
