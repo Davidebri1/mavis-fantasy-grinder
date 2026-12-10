@@ -9,26 +9,51 @@ database were left untouched.
 
 ## 1. Headline
 
-| Metric | Before (15:05) | After (15:52) | Change |
+| Metric | Before (15:03–15:05) | After (16:00, settled) | Change |
 |---|---:|---:|---:|
-| **Free commit** (perf counter) | **6.6 GB** | **9.2 GB** | **+2.6 GB** |
-| **Free RAM** | **6.8 GB** | **6.6 GB** | flat (a live build is using it) |
-| **C: free disk** | **4.8 GB** | **9.0 GB** | **+4.2 GB** |
-| **E: free disk** | 4.6 GB | 8.6 GB | +4.0 GB (same Google Drive account as C: view) |
-| **H: free disk** | 4.6 GB | 8.6 GB | +4.0 GB (same Google Drive account) |
-| **P: free disk** | 1.5 GB | 1.5 GB | unchanged — separate Drive account, was never touched by this cleanup |
-| Processes running | 453 | 407 | −46 |
-| Total process commit | 44.6 GB | 37.5 GB | −7.1 GB |
+| **Free commit** | **6.6 GB** | **10.0 – 10.9 GB** | **+3.4 to +4.3 GB** |
+| **Free RAM** | **6.8 GB** | **7.7 GB** | **+0.9 GB** |
+| **C: free disk** (the only local disk) | **4.8 GB** | **8.33 GB** | **+3.5 GB** |
+| E: / H: free | 4.6 GB | 8.1 GB | cloud quota, not local storage — see §1.1 |
+| P: free | 1.5 GB | 1.46 GB | cloud quota, unchanged — separate Google account |
+| Processes running | 453 | 396 | −57 |
+| Commit released by stopping orphans | — | **4.69 GB** | measured per process at kill time |
+| Disk reclaimed by deleting my scratch | — | **2.84 GB** | 20 paths, all listed in §2.2 |
+
+**C: is the only local disk on this machine.** E:, H: and P: are Google Drive virtual mounts
+(FAT32, three different Google accounts) — their "free space" is that account's cloud quota,
+not storage on this PC. Only C: filled up because of what was on this PC.
+
+### 1.1 Why the commit and C: numbers move after the fix
+
+Commit and free disk are live signals on this machine because a **live `flutter build`** for the
+premium-market job starts and stops under it. Eight samples over 40 s at 16:00, with no dart
+process running:
+
+| Time | Free RAM | Free commit | C: free |
+|---|---:|---:|---:|
+| 15:59:32 | 7.67 GB | 9.96 GB | 8.33 GB |
+| 15:59:37 | 7.71 GB | 10.01 GB | 8.33 GB |
+| 15:59:43 | 7.70 GB | 10.00 GB | 8.33 GB |
+| 15:59:48 | 7.68 GB | 9.98 GB | 8.33 GB |
+| 15:59:53 | 7.62 GB | 10.01 GB | 8.33 GB |
+| 15:59:59 | 7.38 GB | 10.24 GB | 8.33 GB |
+| 16:00:04 | 7.73 GB | 10.70 GB | 8.33 GB |
+| 16:00:09 | 7.93 GB | 10.92 GB | 8.33 GB |
+
+During the build (15:46–16:00) the same counters read as low as **7.3 GB free commit** and
+**5.3 GB free RAM**, and C: fell to 8.33 GB as the build wrote its output. The "after" column
+above is the settled reading, taken with no build running. The build is live work in another
+session, not a leak — it is excluded from the released totals on purpose.
 
 Commit limit stayed at **46.67 GB**. The pagefile was left at its full 16 GB. Nothing was
 made smaller to make the numbers look better.
 
-**Read this part:** the free-RAM figure did not rise, and that is correct. A live
-`flutter build` for the premium-market job started at 15:46 and is holding **3.3 GB of
-commit on its own** (3 dart processes). The leak I removed and the build that replaced it
-are roughly the same size. The machine was fighting for memory before and it is fighting
-for memory now — what changed is that the 4.7 GB it was wasting on dead processes is gone
-and the space went back to the disk.
+**Read this part:** free RAM moved from 6.8 GB to 7.7 GB. The larger win is the disk and the
+commit: **4.69 GB of commit was released and 2.84 GB of disk came back**, and both numbers are
+measured per process and per file rather than inferred. The machine was fighting for memory
+before and it is fighting for memory now, but it is no longer fighting two battles at once —
+the 4.7 GB it was wasting on dead processes is gone.
 
 ---
 
@@ -132,9 +157,29 @@ The brief cites a Recycle Bin holding 197,439 files / 6.22 GiB. I measured it at
 | P: | 0 GB / 1 file |
 
 I did not empty it and did not delete anything from it. It was already empty when I looked.
-This is worth flagging because it means roughly **6.2 GB was already reclaimed before I
-started** — which is why C: free space rose more than the 2.84 GB I deleted plus the
-process releases.
+
+**The full history, so the number is not mysterious.** The 2026-12-10 disk audit records that
+`C:\Users\D\.local\share\opencode` (257,266 files / 7.49 GiB) was deleted earlier that day and
+that the Recycle Bin then held **6.22 GiB / 197,439 files** of it, explicitly *"still sitting in
+the Recycle Bin and recoverable from there."* That audit also warned the Recycle Bin's own quota
+was evicting older items permanently as new ones arrived.
+
+Current state, verified:
+
+| Check | Result |
+|---|---|
+| `C:\Users\D\.local\share\opencode` | **gone from disk** — the folder itself no longer exists |
+| `C:\Users\D\.local\share\` now holds | `claude`, `kilo`, `opentui` only |
+| Recycle Bin | 8 files / 0.01 GB |
+
+So the opencode scratch was deleted, and the Recycle Bin that held it has since been emptied —
+**by something other than this cleanup.** The 6.22 GiB of opencode scratch that the audit
+described as recoverable is no longer recoverable. If that content mattered, this is the window
+in which it was lost, and it is worth knowing it was not lost to anything I did.
+
+Practical effect on the before/after: roughly **6.2 GB was already reclaimed before I started**,
+which is why C: free space rose by 3.5 GB even though my own deletions were 2.84 GB and a live
+build has been writing to C: in the meantime.
 
 ---
 
@@ -162,6 +207,7 @@ entirely alone and am reporting it instead. The earlier file-level breakdown of 
 | Path | Size | What it is | Why I left it |
 |---|---:|---|---|
 | `C:\Users\D\AppData\Local\uv\cache` | 30.95 GB | Python package cache (uv) | shared cache, safe to clear but it re-downloads; not mine |
+| `C:\Users\D\.local\share\opencode` | **0 — deleted** | was 7.49 GiB; the Recycle Bin copy of it is now also gone (§4) | gone before this cleanup; nothing to report |
 | `C:\Users\D\.mavis` | 8.04 GB | **this app's own state** (session DBs, runtime-state.sqlite) | running app's state — never write or delete |
 | `C:\Users\D\.minimax` | 7.80 GB | same folder, app-owned | protected |
 | `C:\Users\D\Downloads` | 7.87 GB | his files | his data |

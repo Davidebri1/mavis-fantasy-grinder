@@ -89,8 +89,8 @@
 </div></div>
 
 <div class="tiles">
-  <div class="tile"><div class="n">9.2 <small>GB</small></div><div class="l">Free commit &middot; was 6.6</div></div>
-  <div class="tile"><div class="n">+4.2 <small>GB</small></div><div class="l">C: free disk</div></div>
+  <div class="tile"><div class="n">10.0 <small>GB</small></div><div class="l">Free commit &middot; was 6.6</div></div>
+  <div class="tile"><div class="n">+3.5 <small>GB</small></div><div class="l">C: free disk</div></div>
   <div class="tile"><div class="n">4.69 <small>GB</small></div><div class="l">Commit released</div></div>
   <div class="tile"><div class="n">2.84 <small>GB</small></div><div class="l">Disk reclaimed</div></div>
   <div class="tile"><div class="n">28</div><div class="l">Processes stopped</div></div>
@@ -103,8 +103,8 @@
 <p class="sub">Commit limit was 46.67 GB throughout and the pagefile stayed at its full 16&nbsp;GB. Nothing was shrunk to flatter the numbers.</p>
 <div class="beforeafter">
   <div class="ba">
-    <h3>Before &mdash; 15:05</h3>
-    <div class="row"><span class="k">Free commit</span><span class="bar"><span style="width:14%"></span></span><span class="v">6.6 GB</span></div>
+    <h3>Before &mdash; 15:03&ndash;15:05</h3>
+    <div class="row"><span class="k">Free commit</span><span class="bar"><span style="width:13%"></span></span><span class="v">6.6 GB</span></div>
     <div class="row"><span class="k">Free RAM</span><span class="bar"><span style="width:14%"></span></span><span class="v">6.8 GB</span></div>
     <div class="row"><span class="k">C: free disk</span><span class="bar"><span style="width:1%"></span></span><span class="v">4.8 GB</span></div>
     <div class="row"><span class="k">E: free disk</span><span class="bar"><span style="width:1%"></span></span><span class="v">4.6 GB</span></div>
@@ -113,22 +113,31 @@
     <div class="row"><span class="k">Process commit</span><span class="bar"><span style="width:96%"></span></span><span class="v">44.6 GB</span></div>
   </div>
   <div class="ba">
-    <h3>After &mdash; 15:52</h3>
-    <div class="row"><span class="k">Free commit</span><span class="bar ok"><span style="width:20%"></span></span><span class="v">9.2 GB</span></div>
-    <div class="row"><span class="k">Free RAM</span><span class="bar ok"><span style="width:14%"></span></span><span class="v">6.6 GB</span></div>
-    <div class="row"><span class="k">C: free disk</span><span class="bar ok"><span style="width:1.9%"></span></span><span class="v">9.0 GB</span></div>
-    <div class="row"><span class="k">E: free disk</span><span class="bar ok"><span style="width:1.8%"></span></span><span class="v">8.6 GB</span></div>
-    <div class="row"><span class="k">P: free disk</span><span class="bar"><span style="width:0.3%"></span></span><span class="v">1.5 GB</span></div>
-    <div class="row"><span class="k">Processes</span><span class="bar ok"><span style="width:90%"></span></span><span class="v">407</span></div>
-    <div class="row"><span class="k">Process commit</span><span class="bar ok"><span style="width:80%"></span></span><span class="v">37.5 GB</span></div>
+    <h3>After &mdash; 16:00, settled</h3>
+    <div class="row"><span class="k">Free commit</span><span class="bar ok"><span style="width:20%"></span></span><span class="v">10.0&ndash;10.9 GB</span></div>
+    <div class="row"><span class="k">Free RAM</span><span class="bar ok"><span style="width:15%"></span></span><span class="v">7.7 GB</span></div>
+    <div class="row"><span class="k">C: free disk</span><span class="bar ok"><span style="width:1.7%"></span></span><span class="v">8.33 GB</span></div>
+    <div class="row"><span class="k">E: free disk</span><span class="bar ok"><span style="width:1.6%"></span></span><span class="v">8.1 GB</span></div>
+    <div class="row"><span class="k">P: free disk</span><span class="bar"><span style="width:0.3%"></span></span><span class="v">1.46 GB</span></div>
+    <div class="row"><span class="k">Processes</span><span class="bar ok"><span style="width:87%"></span></span><span class="v">396</span></div>
+    <div class="row"><span class="k">Process commit</span><span class="bar ok"><span style="width:76%"></span></span><span class="v">35.7 GB</span></div>
   </div>
+</div>
+<div class="note info">
+  <h3>C: is the only local disk on this machine</h3>
+  <p>E:, H: and P: are <strong>Google Drive virtual mounts</strong> (FAT32, three different Google accounts).
+     Their &ldquo;free space&rdquo; is that account&rsquo;s cloud quota, not storage on this PC. Only C: filled up
+     because of what was on this PC &mdash; and only C: was affected by this cleanup.</p>
 </div>
 
 <div class="note warn">
-  <h3>Why free RAM did not rise</h3>
-  <p>A live <code>flutter build</code> for the premium-market job started at 15:46 and holds <strong>3.3&nbsp;GB of commit on its own</strong> (3 dart processes).
-     The leak I removed and the build that replaced it are about the same size. The 4.7&nbsp;GB that was being wasted on dead processes is gone and went back to the disk &mdash;
-     the machine was fighting for memory before and it is fighting for memory now, but it is no longer fighting two battles at once.</p>
+  <h3>Why the after-numbers move</h3>
+  <p>Commit and free disk are live signals here because a <strong>live <code>flutter build</code></strong> for the premium-market job starts and stops under the machine.
+     Eight samples over 40&nbsp;s at 16:00 with no dart process running gave free commit
+     <strong>9.96 &rarr; 10.92&nbsp;GB</strong>, free RAM <strong>7.67 &rarr; 7.93&nbsp;GB</strong>, C: free flat at <strong>8.33&nbsp;GB</strong>.
+     During the build (15:46&ndash;16:00) the same counters read as low as <strong>7.3&nbsp;GB free commit</strong> and <strong>5.3&nbsp;GB free RAM</strong>,
+     and C: fell to 8.33&nbsp;GB as the build wrote its output. The &ldquo;after&rdquo; column is the settled reading with no build running.
+     The build is live work in another session, not a leak &mdash; it is deliberately excluded from the released totals.</p>
 </div>
 
 <h2>What leaked &mdash; and what I stopped</h2>
@@ -196,7 +205,9 @@
 <div class="note info">
   <h3>The 6.22&nbsp;GiB Recycle Bin was already empty &mdash; and not by me</h3>
   <p>The brief cites a Recycle Bin holding 197,439 files / 6.22&nbsp;GiB. I measured it at <strong>8 files / 0.01&nbsp;GB</strong> across C:, E:, H: and P:. I did not empty it and deleted nothing from it. It was already empty when I looked.</p>
-  <p>This matters for the before/after: roughly <strong>6.2&nbsp;GB was reclaimed before I started</strong>, which is why C: free space rose more than the 2.84&nbsp;GB I deleted plus the process releases.</p>
+  <p><strong>The full history, so the number is not mysterious.</strong> The 2026-12-10 disk audit records that <code>C:\Users\D\.local\share\opencode</code> (257,266 files / 7.49&nbsp;GiB) was deleted earlier that day, and that the Recycle Bin then held <strong>6.22&nbsp;GiB / 197,439 files</strong> of it &mdash; explicitly <em>&ldquo;still sitting in the Recycle Bin and recoverable from there&rdquo;</em>. That audit also warned the Recycle Bin&rsquo;s own quota was evicting older items permanently as new ones arrived.</p>
+  <p>Verified now: <code>opencode</code> is <strong>gone from disk</strong> (the folder itself no longer exists; <code>.local\share\</code> now holds only <code>claude</code>, <code>kilo</code>, <code>opentui</code>), and the Recycle Bin that held it has since been emptied &mdash; <strong>by something other than this cleanup</strong>. The 6.22&nbsp;GiB described as recoverable is no longer recoverable. If that content mattered, this is the window in which it was lost, and it was not lost to anything I did.</p>
+  <p>Practical effect on the before/after: roughly <strong>6.2&nbsp;GB was already reclaimed before I started</strong>, which is why C: free space rose by 3.5&nbsp;GB even though my own deletions were 2.84&nbsp;GB and a live build has been writing to C: in the meantime.</p>
 </div>
 
 <div class="note">
