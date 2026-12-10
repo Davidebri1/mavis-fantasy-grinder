@@ -1,0 +1,232 @@
+{
+  "built_from": "https://collider-themes.ebridavid.workers.dev/",
+  "at": "2026-12-10T21:43:32.115Z",
+  "entries": 14,
+  "failed": 0,
+  "checks": [
+    {
+      "slug": "alpenglow-mirror",
+      "ok": true,
+      "video": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-2/videos/alpenglow-mirror.mp4",
+        "status": 200,
+        "bytes": 16838447,
+        "type": "video/mp4",
+        "res": "1440p"
+      },
+      "poster": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-2/images/alpenglow-mirror.jpg",
+        "status": 200,
+        "bytes": 87887
+      }
+    },
+    {
+      "slug": "drifting-through-the-pine-valley",
+      "ok": true,
+      "video": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-2/videos/drifting-through-the-pine-valley.mp4",
+        "status": 200,
+        "bytes": 76476504,
+        "type": "video/mp4",
+        "res": "4K"
+      },
+      "poster": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-2/images/drifting-through-the-pine-valley.jpg",
+        "status": 200,
+        "bytes": 59208
+      }
+    },
+    {
+      "slug": "neon-megalopolis-dusk",
+      "ok": true,
+      "video": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-2/videos/neon-megalopolis-dusk.mp4",
+        "status": 200,
+        "bytes": 45087562,
+        "type": "video/mp4",
+        "res": "4K"
+      },
+      "poster": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-2/images/neon-megalopolis-dusk.jpg",
+        "status": 200,
+        "bytes": 139478
+      }
+    },
+    {
+      "slug": "gokus-ultra-instinct",
+      "ok": true,
+      "video": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-3/videos/gokus-ultra-instinct.mp4",
+        "status": 200,
+        "bytes": 66189047,
+        "type": "video/mp4",
+        "res": "4K"
+      },
+      "poster": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-3/images/gokus-ultra-instinct.jpg",
+        "status": 200,
+        "bytes": 134274
+      }
+    },
+    {
+      "slug": "nightfall-in-the-gorge",
+      "ok": true,
+      "video": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-3/videos/nightfall-in-the-gorge.mp4",
+        "status": 200,
+        "bytes": 78795426,
+        "type": "video/mp4",
+        "res": "4K"
+      },
+      "poster": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-3/images/nightfall-in-the-gorge.jpg",
+        "status": 200,
+        "bytes": 55413
+      }
+    },
+    {
+      "slug": "one-lit-window",
+      "ok": true,
+      "video": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-3/videos/one-lit-window.mp4",
+        "status": 200,
+        "bytes": 84061990,
+        "type": "video/mp4",
+        "res": "4K"
+      },
+      "poster": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-3/images/one-lit-window.jpg",
+        "status": 200,
+        "bytes": 57731
+      }
+    },
+    {
+      "slug": "sunbeams-through-the-pines",
+      "ok": true,
+      "video": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-3/videos/sunbeams-through-the-pines.mp4",
+        "status": 200,
+        "bytes": 78117860,
+        "type": "video/mp4",
+        "res": "4K"
+      },
+      "poster": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-3/images/sunbeams-through-the-pines.jpg",
+        "status": 200,
+        "bytes": 85008
+      }
+    },
+    {
+      "slug": "waiting-for-the-comet",
+      "ok": true,
+      "video": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-3/videos/waiting-for-the-comet.mp4",
+        "status": 200,
+        "bytes": 23100586,
+        "type": "video/mp4",
+        "res": "1440p"
+      },
+      "poster": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-3/images/waiting-for-the-comet.jpg",
+        "status": 200,
+        "bytes": 111779
+      }
+    },
+    {
+      "slug": "walking-through-the-bamboo",
+      "ok": true,
+      "video": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-3/videos/walking-through-the-bamboo.mp4",
+        "status": 200,
+        "bytes": 70119431,
+        "type": "video/mp4",
+        "res": "4K"
+      },
+      "poster": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-3/images/walking-through-the-bamboo.jpg",
+        "status": 200,
+        "bytes": 201734
+      }
+    },
+    {
+      "slug": "windows-on-a-winter-night",
+      "ok": true,
+      "video": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-3/videos/windows-on-a-winter-night.mp4",
+        "status": 200,
+        "bytes": 73299976,
+        "type": "video/mp4",
+        "res": "4K"
+      },
+      "poster": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-3/images/windows-on-a-winter-night.jpg",
+        "status": 200,
+        "bytes": 70200
+      }
+    },
+    {
+      "slug": "cat-on-the-windowsill",
+      "ok": true,
+      "video": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-4/videos/cat-on-the-windowsill.mp4",
+        "status": 200,
+        "bytes": 52709763,
+        "type": "video/mp4",
+        "res": "4K"
+      },
+      "poster": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-4/images/cat-on-the-windowsill.jpg",
+        "status": 200,
+        "bytes": 87983
+      }
+    },
+    {
+      "slug": "flaring-in-blue-flame",
+      "ok": true,
+      "video": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-4/videos/flaring-in-blue-flame.mp4",
+        "status": 200,
+        "bytes": 65153208,
+        "type": "video/mp4",
+        "res": "4K"
+      },
+      "poster": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-4/images/flaring-in-blue-flame.jpg",
+        "status": 200,
+        "bytes": 65667
+      }
+    },
+    {
+      "slug": "moonrise-over-the-milky-way",
+      "ok": true,
+      "video": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-4/videos/moonrise-over-the-milky-way.mp4",
+        "status": 200,
+        "bytes": 35859239,
+        "type": "video/mp4",
+        "res": "4K"
+      },
+      "poster": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-4/images/moonrise-over-the-milky-way.jpg",
+        "status": 200,
+        "bytes": 144008
+      }
+    },
+    {
+      "slug": "striding-down-the-red-alley",
+      "ok": true,
+      "video": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-4/videos/striding-down-the-red-alley.mp4",
+        "status": 200,
+        "bytes": 38772515,
+        "type": "video/mp4",
+        "res": "1440p"
+      },
+      "poster": {
+        "url": "https://collider-media.ebridavid.workers.dev/tier-4/images/striding-down-the-red-alley.jpg",
+        "status": 200,
+        "bytes": 77092
+      }
+    }
+  ]
+}

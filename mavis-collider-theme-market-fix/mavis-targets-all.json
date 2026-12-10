@@ -1,0 +1,86 @@
+[
+  {
+    "name": "before-mavis-cloud",
+    "url": "https://191db03e.collider-build-mavis-cloud.pages.dev",
+    "query": "?drawer=premium",
+    "wait": 22000
+  },
+  {
+    "name": "before-mavis-6420",
+    "url": "https://982ecc35.collider-build-mavis-6420.pages.dev",
+    "query": "?drawer=premium",
+    "wait": 22000
+  },
+  {
+    "name": "before-crouton-alpha",
+    "url": "https://0e16bc6d.collider-build-crouton-alpha.pages.dev",
+    "query": "?drawer=premium",
+    "wait": 22000
+  },
+  {
+    "name": "before-source-main",
+    "url": "https://2a82ef27.collider-build-source-main.pages.dev",
+    "query": "?drawer=premium",
+    "wait": 22000
+  },
+  {
+    "name": "before-unified-7423",
+    "url": "https://76011caa.collider-build-unified-7423.pages.dev",
+    "query": "?drawer=premium",
+    "wait": 22000
+  },
+  {
+    "name": "after-argon-6420",
+    "url": "https://collider-build-argon-6420.pages.dev",
+    "query": "?drawer=premium",
+    "wait": 22000
+  },
+  {
+    "name": "after-highlight-4193",
+    "url": "https://collider-build-highlight-4193.pages.dev",
+    "query": "?drawer=premium",
+    "wait": 22000
+  },
+  {
+    "name": "after-claude-20261020",
+    "url": "https://collider-build-claude-20261020.pages.dev",
+    "query": "?drawer=premium",
+    "wait": 22000
+  },
+  {
+    "name": "after-glm533",
+    "url": "https://collider-build-glm533.pages.dev",
+    "query": "?drawer=premium",
+    "wait": 22000
+  },
+  {
+    "name": "after-mavis-cloud",
+    "url": "https://collider-build-mavis-cloud.pages.dev",
+    "query": "?drawer=premium",
+    "wait": 22000
+  },
+  {
+    "name": "after-mavis-6420",
+    "url": "https://collider-build-mavis-6420.pages.dev",
+    "query": "?drawer=premium",
+    "wait": 22000
+  },
+  {
+    "name": "after-crouton-alpha",
+    "url": "https://collider-build-crouton-alpha.pages.dev",
+    "query": "?drawer=premium",
+    "wait": 22000
+  },
+  {
+    "name": "after-source-main",
+    "url": "https://collider-build-source-main.pages.dev",
+    "query": "?drawer=premium",
+    "wait": 22000
+  },
+  {
+    "name": "after-unified-7423",
+    "url": "https://collider-build-unified-7423.pages.dev",
+    "query": "?drawer=premium",
+    "wait": 22000
+  }
+]

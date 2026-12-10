@@ -1,0 +1,14 @@
+[
+  {
+    "name": "before-glm533",
+    "url": "https://35b8d4b3.collider-build-glm533.pages.dev",
+    "query": "?drawer=premium",
+    "wait": 22000
+  },
+  {
+    "name": "after-glm533",
+    "url": "https://collider-build-glm533.pages.dev",
+    "query": "?drawer=premium",
+    "wait": 26000
+  }
+]

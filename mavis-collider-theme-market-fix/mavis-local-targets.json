@@ -1,0 +1,8 @@
+[
+  {
+    "name": "local-glm533",
+    "url": "http://127.0.0.1:8787",
+    "query": "?drawer=premium",
+    "wait": 25000
+  }
+]
