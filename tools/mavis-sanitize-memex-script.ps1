@@ -3,17 +3,17 @@ $f='C:\Users\D\mavis-outlier\tools\mavis-fix-memex-secret.ps1'
 $t=[IO.File]::ReadAllText($f)
 $old = @'
 const _clientId =
-    'REDACTED_CLIENT_ID.apps.googleusercontent.com';
-const _clientSecret = 'REDACTED_CLIENT_SECRET';
+    'REDACTED';
+const _clientSecret = 'REDACTED';
 '@
 $new = @'
 const _clientId =
-    'REDACTED_CLIENT_ID.apps.googleusercontent.com';
-const _clientSecret = 'REDACTED_CLIENT_SECRET';
+    'REDACTED';
+const _clientSecret = 'REDACTED';
 '@
 if(-not $t.Contains($old)){ Write-Output 'PATTERN NOT FOUND'; exit 1 }
 $t = $t.Replace($old,$new)
-$t = $t.Replace('REDACTED_CLIENT_SECRET','REDACTED_CLIENT_SECRET')
+$t = $t.Replace('REDACTED','REDACTED')
 $t = $t.Replace('REDACTED_CLIENT_ID','REDACTED_CLIENT_ID')
 [IO.File]::WriteAllText($f,$t,(New-Object System.Text.UTF8Encoding($false)))
 Write-Output 'SANITIZED'
