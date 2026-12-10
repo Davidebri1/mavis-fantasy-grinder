@@ -5,49 +5,84 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Collider build comparison - mavis</title>
 <style>
-  :root { color-scheme: dark; }
+  :root {
+    color-scheme: dark;
+    /* The phone frame: iPhone 16 Pro logical size (390x852 screen on a
+       405x874 canvas). Every build is shown in this exact box. */
+    --frame-w: 405px;
+    --frame-h: 874px;
+  }
   * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
   body {
-    margin: 0; padding: 28px 24px 64px;
     background: #0b0c0f; color: #e8eaed;
     font: 14px/1.55 'Segoe UI', system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
   }
-  h1 { font-size: 20px; font-weight: 600; margin: 0 0 6px; }
-  .sub { color: #8b93a1; margin: 0 0 22px; max-width: 900px; }
+  .page { padding: 20px 0 56px; }
+  @media (min-width: 520px) { .page { padding: 28px 24px 64px; } }
+  h1 { font-size: 20px; font-weight: 600; margin: 0 0 6px; padding: 0 16px; }
+  @media (min-width: 520px) { h1, .sub { padding: 0; } }
+  .sub { color: #8b93a1; margin: 0 0 22px; padding: 0 16px; max-width: 900px; }
+  @media (min-width: 520px) { .sub { padding: 0; } }
   .sub code { background: #171a20; padding: 1px 5px; border-radius: 4px; color: #9fc2ff; }
   .grid {
-    display: grid; gap: 22px;
-    grid-template-columns: repeat(auto-fill, minmax(405px, 1fr));
+    display: grid; gap: 26px;
+    grid-template-columns: repeat(auto-fit, minmax(min(var(--frame-w), 100%), 1fr));
     justify-items: center;
   }
   .card {
-    width: 100%; max-width: 405px;
+    width: 100%; max-width: 460px;
     background: #121419; border: 1px solid #23262d; border-radius: 14px;
-    padding: 16px 16px 18px;
+    padding: 16px 0 18px;
   }
-  .card header { margin-bottom: 12px; }
+  @media (min-width: 520px) { .card { padding: 16px 16px 18px; } }
+  .card header { margin-bottom: 12px; padding: 0 16px; }
   .card h2 { font-size: 15px; font-weight: 600; margin: 0 0 4px; }
   .src { color: #6f7887; font-size: 11px; font-family: Consolas, monospace; margin: 0; word-break: break-all; }
+
+  /* The phone frame. The app inside gets the whole frame: the iframe is the
+     frame's inner box, so nothing is cropped and nothing is scaled. */
   .phone {
-    width: 405px; height: 780px; margin: 0 auto 12px;
-    border: 8px solid #1b1e24; border-radius: 34px;
+    position: relative;
+    width: 100%; max-width: var(--frame-w);
+    aspect-ratio: 405 / 874;
+    margin: 0 auto 12px;
     background: #0e1013; overflow: hidden;
   }
-  .phone iframe { width: 405px; height: 780px; border: 0; display: block; }
-  .note { color: #9099a8; font-size: 12px; margin: 0 0 9px; }
-  .live { display: inline-block; color: #7fb2ff; font-size: 12px; text-decoration: none; word-break: break-all; }
+  .phone iframe {
+    position: absolute; inset: 0;
+    width: 100%; height: 100%;
+    border: 0; display: block;
+  }
+
+  /* Builds that draw their own device body: the device_preview package's
+     iPhone 16 Pro preset - a 402x874 screen inside a 436x908 body with a 17px
+     bezel, drawn at 1:1 once the host box is at least 460x932 (the package
+     never upscales past 1.0). The host box here is 470x940, so the app
+     renders at its own resolution and the frame crops the body away: the
+     phone screen itself fills the frame. Nothing is scaled or blurred. */
+  .phone.native-device iframe {
+    inset: auto;
+    width: 470px; height: 940px;
+    left: calc((100% - 402px) / 2 - 34px);
+    top: calc((100% - 874px) / 2 - 33px);
+  }
+
+  .note { color: #9099a8; font-size: 12px; margin: 0 0 9px; padding: 0 16px; }
+  .live { display: inline-block; color: #7fb2ff; font-size: 12px; text-decoration: none; word-break: break-all; padding: 0 16px; }
   .live:hover { border-bottom: 1px solid #7fb2ff; }
-  .status { color: #7f8794; font-size: 11px; margin-top: 6px; }
+  .status { color: #7f8794; font-size: 11px; margin-top: 6px; padding: 0 16px; }
   .ok { color: #6fbf8b; }
-  @media (max-width: 460px) {
-    body { padding: 20px 14px 48px; }
-    .grid { grid-template-columns: 1fr; }
+  @media (max-width: 519px) {
+    .card { border-radius: 0; border-left: 0; border-right: 0; }
   }
 </style>
 </head>
 <body>
+  <div class="page">
   <h1>Collider builds, side by side</h1>
-  <p class="sub">Every build is live on Cloudflare Pages. Each frame below is the real app in a 405px phone viewport - Collider is a phone app, so no desktop framing is shown. Open a build directly at its hosted URL if you want it full screen.</p>
+  <p class="sub">Every build is live on Cloudflare Pages and every frame below is the real app filling a 405&nbsp;&times;&nbsp;874 phone screen at 1:1 - nothing is scaled, cropped or blurred. Open a build directly at its hosted URL if you want it full screen.</p>
   <div class="grid">
       <section class="card">
         <header>
@@ -65,10 +100,10 @@
           <h2>mavis 6420</h2>
           <p class="src">mavis-collider-6420</p>
         </header>
-        <div class="phone">
+        <div class="phone native-device">
           <iframe src="https://collider-build-mavis-6420.pages.dev/" title="mavis 6420 - live phone view" loading="lazy" scrolling="no"></iframe>
         </div>
-        <p class="note">Branch hydrogen-6426, snapshot 12-03. No baked theme catalog - falls back to the Cloudflare worker.</p>
+        <p class="note">Branch hydrogen-6426, snapshot 12-03. This build draws its own iPhone body, so the frame shows that phone screen at native size. Its market has no theme catalog: <code>/api/themes</code> returns the site index, so the market reports the load failure.</p>
         <a class="live" href="https://collider-build-mavis-6420.pages.dev/" target="_blank" rel="noopener">Open https://collider-build-mavis-6420.pages.dev/</a>
       </section>
       <section class="card">
@@ -76,7 +111,7 @@
           <h2>6420 - agent-mangled</h2>
           <p class="src">collider_flutter_ARGON_6420</p>
         </header>
-        <div class="phone">
+        <div class="phone native-device">
           <iframe src="https://collider-build-argon-6420.pages.dev/" title="6420 - agent-mangled - live phone view" loading="lazy" scrolling="no"></iframe>
         </div>
         <p class="note">Newest of the two 6420 trees (12-07 03:34 vs 12-03 15:29), 14 changed files. Premium theme market verified working.</p>
@@ -148,6 +183,7 @@
         <p class="note">Only unified candidate with a web build; collider-unified-build is React/Expo, collider consolidated has no web output.</p>
         <a class="live" href="https://collider-build-unified-7423.pages.dev/" target="_blank" rel="noopener">Open https://collider-build-unified-7423.pages.dev/</a>
       </section>
+  </div>
   </div>
 </body>
 </html>
