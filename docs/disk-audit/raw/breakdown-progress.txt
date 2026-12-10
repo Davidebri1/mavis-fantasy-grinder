@@ -1,0 +1,53 @@
+﻿Diablo IV :: 166537.5 MB :: 1296 files :: 0.6s
+Antigravity IDE :: 19870.3 MB :: 181388 files :: 124.3s
+Diablo IV :: 166537.5 MB :: 1296 files :: 0.7s
+Antigravity IDE :: 19870.3 MB :: 181388 files :: 164.1s
+uv cache :: 31692.7 MB :: 1988306 files :: 1354s
+Claude VM bundles :: 9315.4 MB :: 17 files :: 0s
+Google (Chrome+DriveFS+Gemini) :: 11744.2 MB :: 94019 files :: 120.8s
+opencode scratch :: 7666.9 MB :: 257266 files :: 121s
+Unsloth weights :: 7856.4 MB :: 72780 files :: 25.4s
+Installed programs :: 8567.5 MB :: 59183 files :: 27.9s
+Microsoft (VSCode/Edge) :: 4757.1 MB :: 50688 files :: 20.9s
+LM Studio :: 6345.3 MB :: 4427 files :: 1s
+Downloads :: 8055.5 MB :: 9623 files :: 4.9s
+AppData Roaming :: 11013.4 MB :: 199854 files :: 73.8s
+Documents (all trees) :: 54314.9 MB :: 582755 files :: 284.7s
+collider-bg-pipeline :: 3611.8 MB :: 1222 files :: 0.9s
+Pictures :: 3318 MB :: 1358 files :: 0.6s
+dartServer cache :: 2026.3 MB :: 130025 files :: 30.7s
+Temp :: 3714.3 MB :: 21021 files :: 12.9s
+Packages (UWP) :: 2806.1 MB :: 28382 files :: 15.7s
+hermes runtime :: 2948.9 MB :: 144080 files :: 52.9s
+Pub cache :: 1398 MB :: 52507 files :: 48.5s
+npm cache :: 1318.9 MB :: 40261 files :: 25.9s
+CapCut :: 1567.9 MB :: 5921 files :: 4.2s
+Figma Local :: 904.1 MB :: 170 files :: 0.1s
+Figma Roaming :: 431.4 MB :: 1463 files :: 0.3s
+JetBrains :: 827.4 MB :: 2435 files :: 1.7s
+Movies (Figma fig) :: 3171.2 MB :: 49345 files :: 29.3s
+Desktop :: 2508.1 MB :: 49680 files :: 25.4s
+flutter SDK :: 2383.4 MB :: 19831 files :: 9.4s
+Google Drive Streaming mirror :: 3264.6 MB :: 13446 files :: 57.2s
+openchamber speech models :: 630.9 MB :: 6 files :: 0s
+kiro :: 1175.6 MB :: 34458 files :: 15.6s
+cognee-plugin :: 966.1 MB :: 23295 files :: 8.4s
+agent-browser :: 854.1 MB :: 753 files :: 0.2s
+mavis-outlier workspace :: 866.3 MB :: 8318 files :: 2.6s
+codex :: 704 MB :: 17860 files :: 11.1s
+vscode :: 475.5 MB :: 10443 files :: 6.7s
+stray node_modules :: 432.7 MB :: 45826 files :: 15.5s
+Recycle Bin :: 20.9 MB :: 135 files :: 0s
+Windows :: 34458.4 MB :: 178123 files :: 101.5s
+Program Files :: 10158.6 MB :: 42928 files :: 10.3s
+ProgramData :: 3100.9 MB :: 7335 files :: 2.6s
+uv cache :: 31692.7 MB :: 1988306 files :: 1208.5s
+Claude VM bundles :: 9315.4 MB :: 17 files :: 0s
+Google (Chrome+DriveFS+Gemini) :: 11747.5 MB :: 94021 files :: 28.3s
+opencode scratch :: 6081.2 MB :: 193535 files :: 61.5s
+Unsloth weights :: 7856.4 MB :: 72780 files :: 21.1s
+Installed programs :: 8567.5 MB :: 59183 files :: 21.5s
+Microsoft (VSCode/Edge) :: 4756.9 MB :: 50682 files :: 16.5s
+LM Studio :: 6345.3 MB :: 4427 files :: 1.2s
+Downloads :: 8055.5 MB :: 9623 files :: 4.4s
+AppData Roaming :: 11013.5 MB :: 199855 files :: 87.4s

@@ -1,0 +1,342 @@
+{
+ "db_count": 647,
+ "db_total_bytes": 7258701824,
+ "wal_files": 148,
+ "wal_bytes": 332773592,
+ "shm_bytes": 2228224,
+ "bak_bytes": 64544768,
+ "largest_db": {
+  "name": "48726d87-9089-43fe-8885-361194f29c8e.db",
+  "bytes": 993034240,
+  "tables": [
+   {
+    "table": "battle_mode_infos",
+    "rows": 0,
+    "cols": [
+     [
+      "idx",
+      "INTEGER"
+     ],
+     [
+      "data",
+      "BLOB"
+     ]
+    ]
+   },
+   {
+    "table": "executor_metadata",
+    "rows": 260,
+    "cols": [
+     [
+      "idx",
+      "INTEGER"
+     ],
+     [
+      "data",
+      "BLOB"
+     ]
+    ]
+   },
+   {
+    "table": "gen_metadata",
+    "rows": 821,
+    "cols": [
+     [
+      "idx",
+      "INTEGER"
+     ],
+     [
+      "data",
+      "BLOB"
+     ],
+     [
+      "size",
+      "INTEGER"
+     ]
+    ]
+   },
+   {
+    "table": "parent_references",
+    "rows": 0,
+    "cols": [
+     [
+      "idx",
+      "INTEGER"
+     ],
+     [
+      "data",
+      "BLOB"
+     ]
+    ]
+   },
+   {
+    "table": "steps",
+    "rows": 1660,
+    "cols": [
+     [
+      "idx",
+      "INTEGER"
+     ],
+     [
+      "step_type",
+      "INTEGER"
+     ],
+     [
+      "status",
+      "INTEGER"
+     ],
+     [
+      "has_subtrajectory",
+      "numeric"
+     ],
+     [
+      "metadata",
+      "BLOB"
+     ],
+     [
+      "error_details",
+      "BLOB"
+     ],
+     [
+      "permissions",
+      "BLOB"
+     ],
+     [
+      "task_details",
+      "BLOB"
+     ],
+     [
+      "render_info",
+      "BLOB"
+     ],
+     [
+      "step_payload",
+      "BLOB"
+     ],
+     [
+      "step_format",
+      "INTEGER"
+     ]
+    ]
+   },
+   {
+    "table": "trajectory_meta",
+    "rows": 1,
+    "cols": [
+     [
+      "trajectory_id",
+      "TEXT"
+     ],
+     [
+      "cascade_id",
+      "TEXT"
+     ],
+     [
+      "trajectory_type",
+      "INTEGER"
+     ],
+     [
+      "source",
+      "INTEGER"
+     ]
+    ]
+   },
+   {
+    "table": "trajectory_metadata_blob",
+    "rows": 1,
+    "cols": [
+     [
+      "id",
+      "TEXT"
+     ],
+     [
+      "data",
+      "BLOB"
+     ]
+    ]
+   }
+  ],
+  "sample_rows": {
+   "executor_metadata": [
+    {
+     "col": "idx",
+     "type": "int",
+     "len": 1,
+     "preview": "0"
+    },
+    {
+     "col": "data",
+     "type": "bytes",
+     "len": 3934875,
+     "preview": "b'\\x08\\x04\\x10\\x07\\x18\\x0eJ$01514194-74d0-4a17-97da-fdc4ae99312bR\\xfe\\x8b\\xe2\\x01\\n\\x9a\\xf7\\xdf\\x01\\x08\\xaa\\n0\\x80\\x80\\x048\\x01j\\xa3\\n\\x12\\xe0\\x03\\n\\x06.ipynb\\x"
+    }
+   ],
+   "gen_metadata": [
+    {
+     "col": "idx",
+     "type": "int",
+     "len": 1,
+     "preview": "0"
+    },
+    {
+     "col": "data",
+     "type": "bytes",
+     "len": 2383,
+     "preview": "b'\\x12\\x03\\x01\\x02\\x03\"$01514194-74d0-4a17-97da-fdc4ae99312bB\\xd3\\x02\\xcc\\xd0h\\x83\\xff\\xbc2\\xcd\\xd1\\xbd2\\xcf\\xd1\\xbd2\\xc3\\xec\\xbe2\\x8b\\xbd\\xc42\\xa0\\xbd\\xc42\\xa1"
+    },
+    {
+     "col": "size",
+     "type": "int",
+     "len": 4,
+     "preview": "1189"
+    }
+   ],
+   "steps": [
+    {
+     "col": "idx",
+     "type": "int",
+     "len": 1,
+     "preview": "0"
+    },
+    {
+     "col": "step_type",
+     "type": "int",
+     "len": 3,
+     "preview": "101"
+    },
+    {
+     "col": "status",
+     "type": "int",
+     "len": 1,
+     "preview": "3"
+    },
+    {
+     "col": "has_subtrajectory",
+     "type": "int",
+     "len": 1,
+     "preview": "0"
+    },
+    {
+     "col": "metadata",
+     "type": "bytes",
+     "len": 425,
+     "preview": "b'\\n\\x0c\\x08\\xab\\x9a\\xb9\\xd7\\x06\\x10\\xb0\\xe5\\xf9\\xfc\\x02\\x18\\x05B\\x0c\\x08\\xab\\x9a\\xb9\\xd7\\x06\\x10\\x90\\xd8\\xbe\\xfd\\x02b$01514194-74d0-4a17-97da-fdc4ae99312b\\xa2\\"
+    },
+    {
+     "col": "error_details",
+     "type": "NoneType",
+     "len": 4,
+     "preview": "None"
+    },
+    {
+     "col": "permissions",
+     "type": "NoneType",
+     "len": 4,
+     "preview": "None"
+    },
+    {
+     "col": "task_details",
+     "type": "NoneType",
+     "len": 4,
+     "preview": "None"
+    },
+    {
+     "col": "render_info",
+     "type": "NoneType",
+     "len": 4,
+     "preview": "None"
+    },
+    {
+     "col": "step_payload",
+     "type": "bytes",
+     "len": 32495,
+     "preview": "b'\\x08e \\x03*\\xda\\x01\\n\\x0c\\x08\\xab\\x9a\\xb9\\xd7\\x06\\x10\\xb0\\xe5\\xf9\\xfc\\x02\\x18\\x05B\\x0c\\x08\\xab\\x9a\\xb9\\xd7\\x06\\x10\\x90\\xd8\\xbe\\xfd\\x02b$01514194-74d0-4a17-97d"
+    },
+    {
+     "col": "step_format",
+     "type": "int",
+     "len": 1,
+     "preview": "0"
+    }
+   ],
+   "trajectory_meta": [
+    {
+     "col": "trajectory_id",
+     "type": "str",
+     "len": 36,
+     "preview": "fca0cec2-acbd-4def-a911-92cd3dc8b9f7"
+    },
+    {
+     "col": "cascade_id",
+     "type": "str",
+     "len": 36,
+     "preview": "48726d87-9089-43fe-8885-361194f29c8e"
+    },
+    {
+     "col": "trajectory_type",
+     "type": "int",
+     "len": 1,
+     "preview": "4"
+    },
+    {
+     "col": "source",
+     "type": "int",
+     "len": 1,
+     "preview": "1"
+    }
+   ],
+   "trajectory_metadata_blob": [
+    {
+     "col": "id",
+     "type": "str",
+     "len": 4,
+     "preview": "main"
+    },
+    {
+     "col": "data",
+     "type": "bytes",
+     "len": 3975165,
+     "preview": "b'\\x12\\x0c\\x08\\xab\\x9a\\xb9\\xd7\\x06\\x10\\xa4\\xd2\\xac\\xb7\\x02\\x1a$fd510a09-5402-4f79-9fbc-c52c300c49c5\"\\x8c\\xd7r\\n\\x08teamworkB\\xc3\\x02Sentinel with task routing. "
+    }
+   ]
+  }
+ },
+ "aggregate_tables": {
+  "steps": {
+   "dbs": 644,
+   "rows": 127730,
+   "bytes": 0
+  },
+  "gen_metadata": {
+   "dbs": 644,
+   "rows": 50899,
+   "bytes": 0
+  },
+  "executor_metadata": {
+   "dbs": 644,
+   "rows": 3102,
+   "bytes": 0
+  },
+  "trajectory_meta": {
+   "dbs": 644,
+   "rows": 644,
+   "bytes": 0
+  },
+  "trajectory_metadata_blob": {
+   "dbs": 644,
+   "rows": 644,
+   "bytes": 0
+  },
+  "parent_references": {
+   "dbs": 644,
+   "rows": 14,
+   "bytes": 0
+  },
+  "battle_mode_infos": {
+   "dbs": 644,
+   "rows": 0,
+   "bytes": 0
+  }
+ },
+ "scanned_dbs": 647
+}

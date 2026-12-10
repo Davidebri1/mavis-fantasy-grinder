@@ -1,0 +1,18 @@
+﻿06:22:15  before: exists=True Cfree=0.969
+06:22:53  trash: [1210/062217.779:ERROR:third_party\crashpad\crashpad\util\win\registration_protocol_win.cc:108] CreateFile: The system cannot find the file specified. (0x2)
+06:22:53  trash: mavis-trash: failed to trash 'C:\Users\D\.local\share\opencode': #< CLIXML
+06:22:53  trash exit=1 sec=38.1
+06:22:53  after: exists=True Cfree=1.014
+06:24:24  remaining files=257266 bytes=8039338866
+06:24:24  DELETE_DONE
+06:26:58  BATCHED DELETE START exists=True
+06:29:23  round 1: dirs=47732 files=256426
+06:29:37  round 1: candidates=2609 files_in_batch=256155
+06:30:00    batch 1/50 paths=4 moved=4 failed=0
+06:30:54    batch 2/50 paths=5 moved=5 failed=0
+06:31:55    batch 3/50 paths=5 moved=5 failed=0
+06:32:31    batch 4/50 paths=6 moved=6 failed=0
+06:33:12    batch 5/50 paths=8 moved=7 failed=1
+06:33:12      still there: C:\Users\D\.local\share\opencode\worktree\c105e5fa0c05ccd77deee8aee0db82f35cd05998
+06:34:36    batch 6/50 paths=12 moved=12 failed=0
+06:36:35    batch 7/50 paths=21 moved=21 failed=0

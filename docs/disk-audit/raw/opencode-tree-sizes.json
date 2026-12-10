@@ -1,0 +1,172 @@
+{
+ "columns": [
+  "MB",
+  "Bytes",
+  "FullName",
+  "LastWriteTime"
+ ],
+ "worktree": [
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\7096effdddea9fada5d3cca9be6b6e84fbe49327\\brave-falcon",
+   "mb": 0.0,
+   "files": 251
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\221c160e7278031e2c84b6fd6044b73153b3f471\\kimiclever-gopher",
+   "mb": 0.0,
+   "files": 270
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\221c160e7278031e2c84b73153b3f471\\g7-gauntlet-opencode-go-qwen3-8-flash-2",
+   "mb": 0.0,
+   "files": 1
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\7096effdddea9fada5d3cca9be6b6e84fbe49327\\lucid-falcon",
+   "mb": 0.0,
+   "files": 250
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\221c160e7278031e2c84b6fd6044b73153b3f471\\g7-gauntlet-opencode-go-qwen3-8-flash-2",
+   "mb": 0.0,
+   "files": 13498
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\7096effdddea9fada5d3cca9be6b6e84fbe49327\\sharp-raccoon",
+   "mb": 0.0,
+   "files": 41114
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\221c160e7278031e2c84b6fd6044b73153b3f471\\g6-gauntlet-opencode-go-glm-5-3-flash-2",
+   "mb": 0.0,
+   "files": 22416
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\221c160e7278031e2c84b6fd6044b73153b3f471\\g6-gauntlet-opencode-go-glm-5-3-flash-1",
+   "mb": 0.0,
+   "files": 5445
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\221c160e7278031e2c84b6fd6044b73153b3f471\\g7-gauntlet-opencode-go-qwen3-8-flash-1",
+   "mb": 0.0,
+   "files": 5188
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\85fbd8c4e9ae6df7e3c54ec7c138580fd91c50ac\\parallel-openrouter-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning-fre",
+   "mb": 0.0,
+   "files": 41576
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\c105e5fa0c05ccd77deee8aee0db82f35cd05998\\glm533flash-closeout",
+   "mb": 0.0,
+   "files": 2209
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\c105e5fa0c05ccd77deee8aee0db82f35cd05998\\worktree-a778e66",
+   "mb": 0.0,
+   "files": 380
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\85fbd8c4e9ae6df7e3c54ec7c138580fd91c50ac\\parallel-opencode-go-deepseek-v4-flash",
+   "mb": 0.0,
+   "files": 3
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\85fbd8c4e9ae6df7e3c54ec7c138580fd91c50ac\\parallel-opencode-go-glm-5-3",
+   "mb": 0.0,
+   "files": 1
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\221c160e7278031e2c84b6fd6044b73153b3f471\\g3-gauntlet-opencode-nemotron-3-ultra-free-2",
+   "mb": 0.0,
+   "files": 20726
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\221c160e7278031e2c84b6fd6044b73153b3f471\\g3-gauntlet-opencode-nemotron-3-ultra-free-1",
+   "mb": 0.0,
+   "files": 19694
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\221c160e7278031e2c84b6fd6044b73153b3f471\\g4-gauntlet-opencode-go-deepseek-v4-flash-vision-exp-1",
+   "mb": 0.0,
+   "files": 17491
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\221c160e7278031e2c84b6fd6044b73153b3f471\\g1-gauntlet-nvidia-google-gemma-4-31b-it-1",
+   "mb": 0.0,
+   "files": 15278
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\221c160e7278031e2c84b6fd6044b73153b3f471\\backend",
+   "mb": 0.0,
+   "files": 1
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\221c160e7278031e2c84b6fd6044b73153b3f471\\g2-gauntlet-nvidia-meta-muse-glimmer-30b-1",
+   "mb": 0.0,
+   "files": 270
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\221c160e7278031e2c84b6fd6044b73153b3f471\\g2-gauntlet-nvidia-meta-muse-glimmer-30b-2",
+   "mb": 0.0,
+   "files": 3016
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\221c160e7278031e2c84b6fd6044b73153b3f471\\g1-gauntlet-nvidia-google-gemma-4-31b-it-2",
+   "mb": 0.0,
+   "files": 270
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\221c160e7278031e2c84b6fd6044b73153b3f471\\g5-gauntlet-opencode-go-minimax-m3-1",
+   "mb": 0.0,
+   "files": 12384
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\221c160e7278031e2c84b6fd6044b73153b3f471\\g5-gauntlet-opencode-go-minimax-m3-2",
+   "mb": 0.0,
+   "files": 14359
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\worktree\\221c160e7278031e2c84b6fd6044b73153b3f471\\g4-gauntlet-opencode-go-deepseek-v4-flash-vision-exp-2",
+   "mb": 0.0,
+   "files": 18135
+  }
+ ],
+ "snapshot": [
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\snapshot\\be3c20c8270de9b25fd63159fc89a0dd74af033e",
+   "mb": 0.0,
+   "files": 1103
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\snapshot\\global",
+   "mb": 0.0,
+   "files": 30
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\snapshot\\221c160e7278031e2c84b6fd6044b73153b3f471",
+   "mb": 0.0,
+   "files": 506
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\snapshot\\7096effdddea9fada5d3cca9be6b6e84fbe49327",
+   "mb": 0.0,
+   "files": 211
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\snapshot\\3c10fe485eddcbed7b25c5bed2504b575859feda",
+   "mb": 0.0,
+   "files": 30
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\snapshot\\b0452c62c1ed3d730ad25c83450d09c6914353c7",
+   "mb": 0.0,
+   "files": 687
+  },
+  {
+   "path": "C:\\Users\\D\\.local\\share\\opencode\\snapshot\\85fbd8c4e9ae6df7e3c54ec7c138580fd91c50ac",
+   "mb": 0.0,
+   "files": 142
+  }
+ ]
+}
