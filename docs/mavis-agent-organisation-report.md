@@ -135,6 +135,21 @@ tried to open the tracker, was blocked, and learned the schema from the builder 
 
 The three failed runs are kept in `runs/` with their transcripts. They are the audit trail.
 
+## The certification is on an unchanged exam
+
+The recruiter was examined on run `2026-12-10T11-49-59-398Z`. After that run the builder was run
+again, and the three packet files were compared against the copy the candidate actually received:
+
+| Packet file | Compared with | Result |
+|---|---|---|
+| role.md | roles/recruiter.md | identical |
+| rules.md | exams/recruiter.rules.md | identical |
+| questions.md | exams/recruiter.questions.md | identical, except the "How to submit" section the runner appends when it stages the packet |
+
+Two role descriptions were reworded after that run, `trainer` and `continuous-improvement-lead`,
+because their job line was one word long. Neither is certified, so no certification moved. No exam
+item, no fact and no answer key was touched.
+
 ## What is not done, stated plainly
 
 1. **23 of the 25 roles have no holder.** Their exams are written, validated and generated, but not
