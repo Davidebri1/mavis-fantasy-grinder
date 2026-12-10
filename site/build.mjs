@@ -12,7 +12,7 @@ const DIST = path.join(HERE, 'dist');
    (mailto link, visible address, canonical url, og:url) follows.
 --------------------------------------------------------------------------- */
 const CONFIG = {
-  DOMAIN: 'dreamtop.dpdns.org',
+  DOMAIN: 'dreamtop.cc.cd',
   EMAIL_LOCAL: 'davidebri',
 };
 CONFIG.EMAIL = CONFIG.EMAIL_LOCAL + '@' + CONFIG.DOMAIN;
