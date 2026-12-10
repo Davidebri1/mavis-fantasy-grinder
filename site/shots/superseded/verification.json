@@ -1,0 +1,1488 @@
+{
+  "label": "v9-final-contrast",
+  "url": "http://127.0.0.1:8787/",
+  "shots": [
+    {
+      "file": "mobile-405.png",
+      "viewport": {
+        "width": 405,
+        "height": 844,
+        "dsf": 2,
+        "mobile": true
+      },
+      "stats": {
+        "width": 810,
+        "height": 1688,
+        "pixelHash": "d680be50",
+        "uniqueColors": 348,
+        "meanLuma": 43.87,
+        "brightPixelPct": 0.393,
+        "brightBox": {
+          "x0": 70,
+          "y0": 26,
+          "x1": 762,
+          "y1": 856
+        }
+      },
+      "contrast": {
+        "mark@38.4px": {
+          "size": "38.4px",
+          "color": "rgb(237, 238, 246)",
+          "textL": 0.8581,
+          "bgL": 0.0331,
+          "ratio": 10.93,
+          "samples": 48640
+        },
+        "status@12.48px": {
+          "size": "12.48px",
+          "color": "rgb(178, 187, 223)",
+          "textL": 0.4003,
+          "bgL": 0.0357,
+          "ratio": 5.26,
+          "samples": 24320
+        }
+      },
+      "geometry": {
+        "viewport": "405x844",
+        "scrollWidth": 405,
+        "overflowX": false,
+        "scrollHeight": 5250,
+        "texts": [
+          {
+            "sel": "mark",
+            "vx": 42,
+            "vy": 339,
+            "w": 320,
+            "h": 38,
+            "size": "38.4px",
+            "color": "rgb(237, 238, 246)"
+          },
+          {
+            "sel": "status",
+            "vx": 42,
+            "vy": 401,
+            "w": 320,
+            "h": 19,
+            "size": "12.48px",
+            "color": "rgb(178, 187, 223)"
+          },
+          {
+            "sel": "voice",
+            "vx": 87,
+            "vy": 1194,
+            "w": 230,
+            "h": 61,
+            "size": "22.72px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 87,
+            "vy": 1936,
+            "w": 230,
+            "h": 30,
+            "size": "22.72px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 87,
+            "vy": 2646,
+            "w": 230,
+            "h": 61,
+            "size": "22.72px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 87,
+            "vy": 3387,
+            "w": 230,
+            "h": 30,
+            "size": "22.72px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 87,
+            "vy": 4098,
+            "w": 230,
+            "h": 61,
+            "size": "22.72px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "creed",
+            "vx": 42,
+            "vy": 4810,
+            "w": 320,
+            "h": 30,
+            "size": "20px",
+            "color": "rgba(208, 216, 246, 0.95)"
+          },
+          {
+            "sel": "contact",
+            "vx": 82,
+            "vy": 4922,
+            "w": 241,
+            "h": 26,
+            "size": "12.48px",
+            "color": "rgba(237, 238, 246, 0.82)"
+          }
+        ],
+        "marks": [
+          {
+            "sel": ".mark",
+            "x": 42,
+            "y": 339,
+            "vx": 42,
+            "vy": 339,
+            "w": 320,
+            "h": 38,
+            "font": "\"Space Grotesk\"",
+            "size": "38.4px",
+            "weight": "300",
+            "style": "normal",
+            "color": "rgb(237, 238, 246)",
+            "track": "10.752px",
+            "opacity": "1"
+          },
+          {
+            "sel": ".status",
+            "x": 42,
+            "y": 401,
+            "vx": 42,
+            "vy": 401,
+            "w": 320,
+            "h": 19,
+            "font": "\"Space Grotesk\"",
+            "size": "12.48px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgb(178, 187, 223)",
+            "track": "3.9936px",
+            "opacity": "1"
+          },
+          {
+            "sel": ".voice",
+            "x": 87,
+            "y": 1194,
+            "vx": 87,
+            "vy": 1194,
+            "w": 230,
+            "h": 61,
+            "font": "\"Instrument Serif\"",
+            "size": "22.72px",
+            "weight": "400",
+            "style": "italic",
+            "color": "rgba(237, 238, 246, 0.94)",
+            "track": "normal",
+            "opacity": "0"
+          },
+          {
+            "sel": ".creed",
+            "x": 42,
+            "y": 4810,
+            "vx": 42,
+            "vy": 4810,
+            "w": 320,
+            "h": 30,
+            "font": "\"Instrument Serif\"",
+            "size": "20px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgba(208, 216, 246, 0.95)",
+            "track": "1.2px",
+            "opacity": "0"
+          },
+          {
+            "sel": ".contact",
+            "x": 82,
+            "y": 4922,
+            "vx": 82,
+            "vy": 4922,
+            "w": 241,
+            "h": 26,
+            "font": "\"Space Grotesk\"",
+            "size": "12.48px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgba(237, 238, 246, 0.82)",
+            "track": "1.7472px",
+            "opacity": "0"
+          },
+          {
+            "sel": ".hint",
+            "x": 202,
+            "y": 487,
+            "vx": 202,
+            "vy": 487,
+            "w": 1,
+            "h": 52,
+            "font": "\"Space Grotesk\"",
+            "size": "16px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgb(237, 238, 246)",
+            "track": "normal",
+            "opacity": "1"
+          },
+          {
+            "sel": ".frame__col",
+            "x": 18,
+            "y": 0,
+            "vx": 18,
+            "vy": 0,
+            "w": 369,
+            "h": 844,
+            "font": "\"Space Grotesk\"",
+            "size": "16px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgb(237, 238, 246)",
+            "track": "normal",
+            "opacity": "1"
+          }
+        ],
+        "textW": {
+          "mark": 268,
+          "status": 80,
+          "voice": 226,
+          "contact": 241
+        }
+      }
+    },
+    {
+      "file": "desktop-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dsf": 1
+      },
+      "stats": {
+        "width": 1440,
+        "height": 900,
+        "pixelHash": "96942bd7",
+        "uniqueColors": 315,
+        "meanLuma": 44.67,
+        "brightPixelPct": 0.516,
+        "brightBox": {
+          "x0": 426,
+          "y0": 15,
+          "x1": 1011,
+          "y1": 465
+        }
+      },
+      "contrast": {
+        "mark@89.6px": {
+          "size": "89.6px",
+          "color": "rgb(237, 238, 246)",
+          "textL": 0.8581,
+          "bgL": 0.034,
+          "ratio": 10.8,
+          "samples": 87840
+        },
+        "status@12.48px": {
+          "size": "12.48px",
+          "color": "rgb(178, 187, 223)",
+          "textL": 0.1092,
+          "bgL": 0.0392,
+          "ratio": 1.78,
+          "samples": 18544
+        }
+      },
+      "geometry": {
+        "viewport": "1440x900",
+        "scrollWidth": 1440,
+        "overflowX": false,
+        "scrollHeight": 5598,
+        "texts": [
+          {
+            "sel": "mark",
+            "vx": 232,
+            "vy": 343,
+            "w": 976,
+            "h": 90,
+            "size": "89.6px",
+            "color": "rgb(237, 238, 246)"
+          },
+          {
+            "sel": "status",
+            "vx": 232,
+            "vy": 455,
+            "w": 976,
+            "h": 19,
+            "size": "12.48px",
+            "color": "rgb(178, 187, 223)"
+          },
+          {
+            "sel": "voice",
+            "vx": 546,
+            "vy": 1259,
+            "w": 349,
+            "h": 92,
+            "size": "34.4px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 546,
+            "vy": 2056,
+            "w": 349,
+            "h": 46,
+            "size": "34.4px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 546,
+            "vy": 2807,
+            "w": 349,
+            "h": 92,
+            "size": "34.4px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 546,
+            "vy": 3604,
+            "w": 349,
+            "h": 46,
+            "size": "34.4px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 546,
+            "vy": 4355,
+            "w": 349,
+            "h": 92,
+            "size": "34.4px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "creed",
+            "vx": 232,
+            "vy": 5129,
+            "w": 976,
+            "h": 38,
+            "size": "25.6px",
+            "color": "rgba(208, 216, 246, 0.95)"
+          },
+          {
+            "sel": "contact",
+            "vx": 599,
+            "vy": 5249,
+            "w": 241,
+            "h": 26,
+            "size": "12.48px",
+            "color": "rgba(237, 238, 246, 0.82)"
+          }
+        ],
+        "marks": [
+          {
+            "sel": ".mark",
+            "x": 232,
+            "y": 343,
+            "vx": 232,
+            "vy": 343,
+            "w": 976,
+            "h": 90,
+            "font": "\"Space Grotesk\"",
+            "size": "89.6px",
+            "weight": "300",
+            "style": "normal",
+            "color": "rgb(237, 238, 246)",
+            "track": "25.088px",
+            "opacity": "1"
+          },
+          {
+            "sel": ".status",
+            "x": 232,
+            "y": 455,
+            "vx": 232,
+            "vy": 455,
+            "w": 976,
+            "h": 19,
+            "font": "\"Space Grotesk\"",
+            "size": "12.48px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgb(178, 187, 223)",
+            "track": "3.9936px",
+            "opacity": "1"
+          },
+          {
+            "sel": ".voice",
+            "x": 546,
+            "y": 1259,
+            "vx": 546,
+            "vy": 1259,
+            "w": 349,
+            "h": 92,
+            "font": "\"Instrument Serif\"",
+            "size": "34.4px",
+            "weight": "400",
+            "style": "italic",
+            "color": "rgba(237, 238, 246, 0.94)",
+            "track": "normal",
+            "opacity": "0"
+          },
+          {
+            "sel": ".creed",
+            "x": 232,
+            "y": 5129,
+            "vx": 232,
+            "vy": 5129,
+            "w": 976,
+            "h": 38,
+            "font": "\"Instrument Serif\"",
+            "size": "25.6px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgba(208, 216, 246, 0.95)",
+            "track": "1.536px",
+            "opacity": "0"
+          },
+          {
+            "sel": ".contact",
+            "x": 599,
+            "y": 5249,
+            "vx": 599,
+            "vy": 5249,
+            "w": 241,
+            "h": 26,
+            "font": "\"Space Grotesk\"",
+            "size": "12.48px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgba(237, 238, 246, 0.82)",
+            "track": "1.7472px",
+            "opacity": "0"
+          },
+          {
+            "sel": ".hint",
+            "x": 720,
+            "y": 541,
+            "vx": 720,
+            "vy": 541,
+            "w": 1,
+            "h": 52,
+            "font": "\"Space Grotesk\"",
+            "size": "16px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgb(237, 238, 246)",
+            "track": "normal",
+            "opacity": "1"
+          },
+          {
+            "sel": ".frame__col",
+            "x": 160,
+            "y": 0,
+            "vx": 160,
+            "vy": 0,
+            "w": 1120,
+            "h": 900,
+            "font": "\"Space Grotesk\"",
+            "size": "16px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgb(237, 238, 246)",
+            "track": "normal",
+            "opacity": "1"
+          }
+        ],
+        "textW": {
+          "mark": 624,
+          "status": 80,
+          "voice": 342,
+          "contact": 241
+        }
+      }
+    },
+    {
+      "file": "mobile-405-voice.png",
+      "viewport": {
+        "width": 405,
+        "height": 844,
+        "dsf": 2,
+        "mobile": true
+      },
+      "stats": {
+        "width": 810,
+        "height": 1688,
+        "pixelHash": "93394221",
+        "uniqueColors": 328,
+        "meanLuma": 39.62,
+        "brightPixelPct": 0.358,
+        "brightBox": {
+          "x0": 70,
+          "y0": 62,
+          "x1": 762,
+          "y1": 892
+        }
+      },
+      "contrast": {
+        "voice@22.72px": {
+          "size": "22.72px",
+          "color": "rgba(237, 238, 246, 0.94)",
+          "textL": 0.7882,
+          "bgL": 0.091,
+          "ratio": 5.94,
+          "samples": 56120
+        }
+      },
+      "geometry": {
+        "viewport": "405x844",
+        "scrollWidth": 405,
+        "overflowX": false,
+        "scrollHeight": 5250,
+        "texts": [
+          {
+            "sel": "mark",
+            "vx": 42,
+            "vy": -1898,
+            "w": 320,
+            "h": 38,
+            "size": "38.4px",
+            "color": "rgb(237, 238, 246)"
+          },
+          {
+            "sel": "status",
+            "vx": 42,
+            "vy": -1836,
+            "w": 320,
+            "h": 19,
+            "size": "12.48px",
+            "color": "rgb(178, 187, 223)"
+          },
+          {
+            "sel": "voice",
+            "vx": 87,
+            "vy": -1043,
+            "w": 230,
+            "h": 61,
+            "size": "22.72px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 87,
+            "vy": -301,
+            "w": 230,
+            "h": 30,
+            "size": "22.72px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 87,
+            "vy": 391,
+            "w": 230,
+            "h": 61,
+            "size": "22.72px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 87,
+            "vy": 1150,
+            "w": 230,
+            "h": 30,
+            "size": "22.72px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 87,
+            "vy": 1861,
+            "w": 230,
+            "h": 61,
+            "size": "22.72px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "creed",
+            "vx": 42,
+            "vy": 2573,
+            "w": 320,
+            "h": 30,
+            "size": "20px",
+            "color": "rgba(208, 216, 246, 0.95)"
+          },
+          {
+            "sel": "contact",
+            "vx": 82,
+            "vy": 2685,
+            "w": 241,
+            "h": 26,
+            "size": "12.48px",
+            "color": "rgba(237, 238, 246, 0.82)"
+          }
+        ],
+        "marks": [
+          {
+            "sel": ".mark",
+            "x": 42,
+            "y": 339,
+            "vx": 42,
+            "vy": -1898,
+            "w": 320,
+            "h": 38,
+            "font": "\"Space Grotesk\"",
+            "size": "38.4px",
+            "weight": "300",
+            "style": "normal",
+            "color": "rgb(237, 238, 246)",
+            "track": "10.752px",
+            "opacity": "1"
+          },
+          {
+            "sel": ".status",
+            "x": 42,
+            "y": 401,
+            "vx": 42,
+            "vy": -1836,
+            "w": 320,
+            "h": 19,
+            "font": "\"Space Grotesk\"",
+            "size": "12.48px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgb(178, 187, 223)",
+            "track": "3.9936px",
+            "opacity": "1"
+          },
+          {
+            "sel": ".voice",
+            "x": 87,
+            "y": 1194,
+            "vx": 87,
+            "vy": -1043,
+            "w": 230,
+            "h": 61,
+            "font": "\"Instrument Serif\"",
+            "size": "22.72px",
+            "weight": "400",
+            "style": "italic",
+            "color": "rgba(237, 238, 246, 0.94)",
+            "track": "normal",
+            "opacity": "0"
+          },
+          {
+            "sel": ".creed",
+            "x": 42,
+            "y": 4810,
+            "vx": 42,
+            "vy": 2573,
+            "w": 320,
+            "h": 30,
+            "font": "\"Instrument Serif\"",
+            "size": "20px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgba(208, 216, 246, 0.95)",
+            "track": "1.2px",
+            "opacity": "0"
+          },
+          {
+            "sel": ".contact",
+            "x": 82,
+            "y": 4922,
+            "vx": 82,
+            "vy": 2685,
+            "w": 241,
+            "h": 26,
+            "font": "\"Space Grotesk\"",
+            "size": "12.48px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgba(237, 238, 246, 0.82)",
+            "track": "1.7472px",
+            "opacity": "0"
+          },
+          {
+            "sel": ".hint",
+            "x": 202,
+            "y": 487,
+            "vx": 202,
+            "vy": -1750,
+            "w": 1,
+            "h": 52,
+            "font": "\"Space Grotesk\"",
+            "size": "16px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgb(237, 238, 246)",
+            "track": "normal",
+            "opacity": "1"
+          },
+          {
+            "sel": ".frame__col",
+            "x": 18,
+            "y": 2237,
+            "vx": 18,
+            "vy": 0,
+            "w": 369,
+            "h": 844,
+            "font": "\"Space Grotesk\"",
+            "size": "16px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgb(237, 238, 246)",
+            "track": "normal",
+            "opacity": "1"
+          }
+        ],
+        "textW": {
+          "mark": 268,
+          "status": 80,
+          "voice": 226,
+          "contact": 241
+        }
+      }
+    },
+    {
+      "file": "desktop-1440-voice.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dsf": 1
+      },
+      "stats": {
+        "width": 1440,
+        "height": 900,
+        "pixelHash": "716f89c7",
+        "uniqueColors": 285,
+        "meanLuma": 40.32,
+        "brightPixelPct": 0.267,
+        "brightBox": {
+          "x0": 474,
+          "y0": 33,
+          "x1": 909,
+          "y1": 483
+        }
+      },
+      "contrast": {
+        "voice@34.4px": {
+          "size": "34.4px",
+          "color": "rgba(237, 238, 246, 0.94)",
+          "textL": 0.7882,
+          "bgL": 0.1103,
+          "ratio": 5.23,
+          "samples": 32108
+        }
+      },
+      "geometry": {
+        "viewport": "1440x900",
+        "scrollWidth": 1440,
+        "overflowX": false,
+        "scrollHeight": 5598,
+        "texts": [
+          {
+            "sel": "mark",
+            "vx": 232,
+            "vy": -2042,
+            "w": 976,
+            "h": 90,
+            "size": "89.6px",
+            "color": "rgb(237, 238, 246)"
+          },
+          {
+            "sel": "status",
+            "vx": 232,
+            "vy": -1930,
+            "w": 976,
+            "h": 19,
+            "size": "12.48px",
+            "color": "rgb(178, 187, 223)"
+          },
+          {
+            "sel": "voice",
+            "vx": 546,
+            "vy": -1126,
+            "w": 349,
+            "h": 92,
+            "size": "34.4px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 546,
+            "vy": -329,
+            "w": 349,
+            "h": 46,
+            "size": "34.4px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 546,
+            "vy": 404,
+            "w": 349,
+            "h": 92,
+            "size": "34.4px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 546,
+            "vy": 1219,
+            "w": 349,
+            "h": 46,
+            "size": "34.4px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 546,
+            "vy": 1970,
+            "w": 349,
+            "h": 92,
+            "size": "34.4px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "creed",
+            "vx": 232,
+            "vy": 2744,
+            "w": 976,
+            "h": 38,
+            "size": "25.6px",
+            "color": "rgba(208, 216, 246, 0.95)"
+          },
+          {
+            "sel": "contact",
+            "vx": 599,
+            "vy": 2864,
+            "w": 241,
+            "h": 26,
+            "size": "12.48px",
+            "color": "rgba(237, 238, 246, 0.82)"
+          }
+        ],
+        "marks": [
+          {
+            "sel": ".mark",
+            "x": 232,
+            "y": 343,
+            "vx": 232,
+            "vy": -2042,
+            "w": 976,
+            "h": 90,
+            "font": "\"Space Grotesk\"",
+            "size": "89.6px",
+            "weight": "300",
+            "style": "normal",
+            "color": "rgb(237, 238, 246)",
+            "track": "25.088px",
+            "opacity": "1"
+          },
+          {
+            "sel": ".status",
+            "x": 232,
+            "y": 455,
+            "vx": 232,
+            "vy": -1930,
+            "w": 976,
+            "h": 19,
+            "font": "\"Space Grotesk\"",
+            "size": "12.48px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgb(178, 187, 223)",
+            "track": "3.9936px",
+            "opacity": "1"
+          },
+          {
+            "sel": ".voice",
+            "x": 546,
+            "y": 1259,
+            "vx": 546,
+            "vy": -1126,
+            "w": 349,
+            "h": 92,
+            "font": "\"Instrument Serif\"",
+            "size": "34.4px",
+            "weight": "400",
+            "style": "italic",
+            "color": "rgba(237, 238, 246, 0.94)",
+            "track": "normal",
+            "opacity": "0"
+          },
+          {
+            "sel": ".creed",
+            "x": 232,
+            "y": 5129,
+            "vx": 232,
+            "vy": 2744,
+            "w": 976,
+            "h": 38,
+            "font": "\"Instrument Serif\"",
+            "size": "25.6px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgba(208, 216, 246, 0.95)",
+            "track": "1.536px",
+            "opacity": "0"
+          },
+          {
+            "sel": ".contact",
+            "x": 599,
+            "y": 5249,
+            "vx": 599,
+            "vy": 2864,
+            "w": 241,
+            "h": 26,
+            "font": "\"Space Grotesk\"",
+            "size": "12.48px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgba(237, 238, 246, 0.82)",
+            "track": "1.7472px",
+            "opacity": "0"
+          },
+          {
+            "sel": ".hint",
+            "x": 720,
+            "y": 541,
+            "vx": 720,
+            "vy": -1844,
+            "w": 1,
+            "h": 52,
+            "font": "\"Space Grotesk\"",
+            "size": "16px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgb(237, 238, 246)",
+            "track": "normal",
+            "opacity": "1"
+          },
+          {
+            "sel": ".frame__col",
+            "x": 160,
+            "y": 2385,
+            "vx": 160,
+            "vy": 0,
+            "w": 1120,
+            "h": 900,
+            "font": "\"Space Grotesk\"",
+            "size": "16px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgb(237, 238, 246)",
+            "track": "normal",
+            "opacity": "1"
+          }
+        ],
+        "textW": {
+          "mark": 624,
+          "status": 80,
+          "voice": 342,
+          "contact": 241
+        }
+      }
+    },
+    {
+      "file": "mobile-405-close.png",
+      "viewport": {
+        "width": 405,
+        "height": 844,
+        "dsf": 2,
+        "mobile": true
+      },
+      "stats": {
+        "width": 810,
+        "height": 1688,
+        "pixelHash": "ad237bf8",
+        "uniqueColors": 358,
+        "meanLuma": 39.72,
+        "brightPixelPct": 0.423,
+        "brightBox": {
+          "x0": 70,
+          "y0": 62,
+          "x1": 762,
+          "y1": 1026
+        }
+      },
+      "contrast": {
+        "creed@20px": {
+          "size": "20px",
+          "color": "rgba(208, 216, 246, 0.95)",
+          "textL": 0.6431,
+          "bgL": 0.0812,
+          "ratio": 5.28,
+          "samples": 38400
+        },
+        "contact@12.48px": {
+          "size": "12.48px",
+          "color": "rgba(237, 238, 246, 0.82)",
+          "textL": 0.6288,
+          "bgL": 0.0645,
+          "ratio": 5.93,
+          "samples": 25064
+        }
+      },
+      "geometry": {
+        "viewport": "405x844",
+        "scrollWidth": 405,
+        "overflowX": false,
+        "scrollHeight": 5250,
+        "texts": [
+          {
+            "sel": "mark",
+            "vx": 42,
+            "vy": -4067,
+            "w": 320,
+            "h": 38,
+            "size": "38.4px",
+            "color": "rgb(237, 238, 246)"
+          },
+          {
+            "sel": "status",
+            "vx": 42,
+            "vy": -4005,
+            "w": 320,
+            "h": 19,
+            "size": "12.48px",
+            "color": "rgb(178, 187, 223)"
+          },
+          {
+            "sel": "voice",
+            "vx": 87,
+            "vy": -3212,
+            "w": 230,
+            "h": 61,
+            "size": "22.72px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 87,
+            "vy": -2470,
+            "w": 230,
+            "h": 30,
+            "size": "22.72px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 87,
+            "vy": -1760,
+            "w": 230,
+            "h": 61,
+            "size": "22.72px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 87,
+            "vy": -1019,
+            "w": 230,
+            "h": 30,
+            "size": "22.72px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 87,
+            "vy": -308,
+            "w": 230,
+            "h": 61,
+            "size": "22.72px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "creed",
+            "vx": 42,
+            "vy": 386,
+            "w": 320,
+            "h": 30,
+            "size": "20px",
+            "color": "rgba(208, 216, 246, 0.95)"
+          },
+          {
+            "sel": "contact",
+            "vx": 82,
+            "vy": 498,
+            "w": 241,
+            "h": 26,
+            "size": "12.48px",
+            "color": "rgba(237, 238, 246, 0.82)"
+          }
+        ],
+        "marks": [
+          {
+            "sel": ".mark",
+            "x": 42,
+            "y": 339,
+            "vx": 42,
+            "vy": -4067,
+            "w": 320,
+            "h": 38,
+            "font": "\"Space Grotesk\"",
+            "size": "38.4px",
+            "weight": "300",
+            "style": "normal",
+            "color": "rgb(237, 238, 246)",
+            "track": "10.752px",
+            "opacity": "1"
+          },
+          {
+            "sel": ".status",
+            "x": 42,
+            "y": 401,
+            "vx": 42,
+            "vy": -4005,
+            "w": 320,
+            "h": 19,
+            "font": "\"Space Grotesk\"",
+            "size": "12.48px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgb(178, 187, 223)",
+            "track": "3.9936px",
+            "opacity": "1"
+          },
+          {
+            "sel": ".voice",
+            "x": 87,
+            "y": 1194,
+            "vx": 87,
+            "vy": -3212,
+            "w": 230,
+            "h": 61,
+            "font": "\"Instrument Serif\"",
+            "size": "22.72px",
+            "weight": "400",
+            "style": "italic",
+            "color": "rgba(237, 238, 246, 0.94)",
+            "track": "normal",
+            "opacity": "0"
+          },
+          {
+            "sel": ".creed",
+            "x": 42,
+            "y": 4792,
+            "vx": 42,
+            "vy": 386,
+            "w": 320,
+            "h": 30,
+            "font": "\"Instrument Serif\"",
+            "size": "20px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgba(208, 216, 246, 0.95)",
+            "track": "1.2px",
+            "opacity": "1"
+          },
+          {
+            "sel": ".contact",
+            "x": 82,
+            "y": 4904,
+            "vx": 82,
+            "vy": 498,
+            "w": 241,
+            "h": 26,
+            "font": "\"Space Grotesk\"",
+            "size": "12.48px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgba(237, 238, 246, 0.82)",
+            "track": "1.7472px",
+            "opacity": "0.999546"
+          },
+          {
+            "sel": ".hint",
+            "x": 202,
+            "y": 487,
+            "vx": 202,
+            "vy": -3919,
+            "w": 1,
+            "h": 52,
+            "font": "\"Space Grotesk\"",
+            "size": "16px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgb(237, 238, 246)",
+            "track": "normal",
+            "opacity": "1"
+          },
+          {
+            "sel": ".frame__col",
+            "x": 18,
+            "y": 4406,
+            "vx": 18,
+            "vy": 0,
+            "w": 369,
+            "h": 844,
+            "font": "\"Space Grotesk\"",
+            "size": "16px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgb(237, 238, 246)",
+            "track": "normal",
+            "opacity": "1"
+          }
+        ],
+        "textW": {
+          "mark": 268,
+          "status": 80,
+          "voice": 226,
+          "contact": 241
+        }
+      }
+    },
+    {
+      "file": "desktop-1440-close.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dsf": 1
+      },
+      "stats": {
+        "width": 1440,
+        "height": 900,
+        "pixelHash": "9c4c7fc9",
+        "uniqueColors": 295,
+        "meanLuma": 40.28,
+        "brightPixelPct": 0.213,
+        "brightBox": {
+          "x0": 474,
+          "y0": 33,
+          "x1": 909,
+          "y1": 546
+        }
+      },
+      "contrast": {
+        "creed@25.6px": {
+          "size": "25.6px",
+          "color": "rgba(208, 216, 246, 0.95)",
+          "textL": 0.6215,
+          "bgL": 0.0812,
+          "ratio": 5.12,
+          "samples": 37088
+        },
+        "contact@12.48px": {
+          "size": "12.48px",
+          "color": "rgba(237, 238, 246, 0.82)",
+          "textL": 0.5827,
+          "bgL": 0.0699,
+          "ratio": 5.28,
+          "samples": 6266
+        }
+      },
+      "geometry": {
+        "viewport": "1440x900",
+        "scrollWidth": 1440,
+        "overflowX": false,
+        "scrollHeight": 5598,
+        "texts": [
+          {
+            "sel": "mark",
+            "vx": 232,
+            "vy": -4355,
+            "w": 976,
+            "h": 90,
+            "size": "89.6px",
+            "color": "rgb(237, 238, 246)"
+          },
+          {
+            "sel": "status",
+            "vx": 232,
+            "vy": -4243,
+            "w": 976,
+            "h": 19,
+            "size": "12.48px",
+            "color": "rgb(178, 187, 223)"
+          },
+          {
+            "sel": "voice",
+            "vx": 546,
+            "vy": -3439,
+            "w": 349,
+            "h": 92,
+            "size": "34.4px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 546,
+            "vy": -2642,
+            "w": 349,
+            "h": 46,
+            "size": "34.4px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 546,
+            "vy": -1891,
+            "w": 349,
+            "h": 92,
+            "size": "34.4px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 546,
+            "vy": -1094,
+            "w": 349,
+            "h": 46,
+            "size": "34.4px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "voice",
+            "vx": 546,
+            "vy": -343,
+            "w": 349,
+            "h": 92,
+            "size": "34.4px",
+            "color": "rgba(237, 238, 246, 0.94)"
+          },
+          {
+            "sel": "creed",
+            "vx": 232,
+            "vy": 413,
+            "w": 976,
+            "h": 38,
+            "size": "25.6px",
+            "color": "rgba(208, 216, 246, 0.95)"
+          },
+          {
+            "sel": "contact",
+            "vx": 599,
+            "vy": 533,
+            "w": 241,
+            "h": 26,
+            "size": "12.48px",
+            "color": "rgba(237, 238, 246, 0.82)"
+          }
+        ],
+        "marks": [
+          {
+            "sel": ".mark",
+            "x": 232,
+            "y": 343,
+            "vx": 232,
+            "vy": -4355,
+            "w": 976,
+            "h": 90,
+            "font": "\"Space Grotesk\"",
+            "size": "89.6px",
+            "weight": "300",
+            "style": "normal",
+            "color": "rgb(237, 238, 246)",
+            "track": "25.088px",
+            "opacity": "1"
+          },
+          {
+            "sel": ".status",
+            "x": 232,
+            "y": 455,
+            "vx": 232,
+            "vy": -4243,
+            "w": 976,
+            "h": 19,
+            "font": "\"Space Grotesk\"",
+            "size": "12.48px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgb(178, 187, 223)",
+            "track": "3.9936px",
+            "opacity": "1"
+          },
+          {
+            "sel": ".voice",
+            "x": 546,
+            "y": 1259,
+            "vx": 546,
+            "vy": -3439,
+            "w": 349,
+            "h": 92,
+            "font": "\"Instrument Serif\"",
+            "size": "34.4px",
+            "weight": "400",
+            "style": "italic",
+            "color": "rgba(237, 238, 246, 0.94)",
+            "track": "normal",
+            "opacity": "0"
+          },
+          {
+            "sel": ".creed",
+            "x": 232,
+            "y": 5111,
+            "vx": 232,
+            "vy": 413,
+            "w": 976,
+            "h": 38,
+            "font": "\"Instrument Serif\"",
+            "size": "25.6px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgba(208, 216, 246, 0.95)",
+            "track": "1.536px",
+            "opacity": "0.999863"
+          },
+          {
+            "sel": ".contact",
+            "x": 599,
+            "y": 5231,
+            "vx": 599,
+            "vy": 533,
+            "w": 241,
+            "h": 26,
+            "font": "\"Space Grotesk\"",
+            "size": "12.48px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgba(237, 238, 246, 0.82)",
+            "track": "1.7472px",
+            "opacity": "0.9867"
+          },
+          {
+            "sel": ".hint",
+            "x": 720,
+            "y": 541,
+            "vx": 720,
+            "vy": -4157,
+            "w": 1,
+            "h": 52,
+            "font": "\"Space Grotesk\"",
+            "size": "16px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgb(237, 238, 246)",
+            "track": "normal",
+            "opacity": "1"
+          },
+          {
+            "sel": ".frame__col",
+            "x": 160,
+            "y": 4698,
+            "vx": 160,
+            "vy": 0,
+            "w": 1120,
+            "h": 900,
+            "font": "\"Space Grotesk\"",
+            "size": "16px",
+            "weight": "400",
+            "style": "normal",
+            "color": "rgb(237, 238, 246)",
+            "track": "normal",
+            "opacity": "1"
+          }
+        ],
+        "textW": {
+          "mark": 624,
+          "status": 80,
+          "voice": 342,
+          "contact": 241
+        }
+      }
+    }
+  ],
+  "consoleIssues": []
+}

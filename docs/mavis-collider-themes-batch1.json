@@ -1,0 +1,2063 @@
+{
+ "generatedAt": "2026-12-02T20:43:45.103998+00:00",
+ "project": "d2402eb2-b5dd-437f-b906-7fb64674421c",
+ "account": "minimaxtester1@gmail.com",
+ "bucket": "collider-themes",
+ "r2": {
+  "accountId": "2699adb1984283a8486bc169c8376a21",
+  "publicBase": "https://collider-media.ebridavid.workers.dev",
+  "publicBaseNote": "verified by HTTP fetch: images return image/jpeg with the expected byte length, videos return video/mp4 (range requests return 206). The bucket has no public r2.dev dev-subdomain URL; objects are fronted by the collider-media Worker.",
+  "objectCount": 17,
+  "totalBytes": 807863320,
+  "verifiedAt": "2026-12-02T20:38:39.549402+00:00",
+  "keys": [
+   "tier-2/images/cathedral-of-moss.jpg",
+   "tier-2/images/menorca-cove.jpg",
+   "tier-2/videos/alpenglow-mirror.mp4",
+   "tier-2/videos/drifting-through-the-pine-valley.mp4",
+   "tier-2/videos/neon-megalopolis-dusk.mp4",
+   "tier-3/images/milford-sound-in-rain.jpg",
+   "tier-3/videos/gokus-ultra-instinct.mp4",
+   "tier-3/videos/nightfall-in-the-gorge.mp4",
+   "tier-3/videos/one-lit-window.mp4",
+   "tier-3/videos/sunbeams-through-the-pines.mp4",
+   "tier-3/videos/waiting-for-the-comet.mp4",
+   "tier-3/videos/walking-through-the-bamboo.mp4",
+   "tier-3/videos/windows-on-a-winter-night.mp4",
+   "tier-4/videos/cat-on-the-windowsill.mp4",
+   "tier-4/videos/flaring-in-blue-flame.mp4",
+   "tier-4/videos/moonrise-over-the-milky-way.mp4",
+   "tier-4/videos/striding-down-the-red-alley.mp4"
+  ]
+ },
+ "themes": [
+  {
+   "slug": "alpenglow-mirror",
+   "name": "Alpenglow Mirror",
+   "nameStyle": "description",
+   "kind": "video",
+   "tags": [
+    "mountain lake",
+    "alpenglow",
+    "mirror reflection",
+    "calm"
+   ],
+   "score": 9.2,
+   "tier": 2,
+   "tierLabel": "Tier 2 - Great (9.0 - 9.4)",
+   "category": "Category - Nature & Landscapes",
+   "source": "20625752-uhd_2560_1440_60fps.mp4",
+   "previousName": "Alpenglow Mirror",
+   "previousSlug": "alpenglow-mirror",
+   "key": "tier-2/videos/alpenglow-mirror.mp4",
+   "bucket": "collider-themes",
+   "file": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\20625752-uhd_2560_1440_60fps.mp4",
+   "bytes": 16838447,
+   "r2Verified": true,
+   "width": 2560,
+   "height": 1440,
+   "fps": 59.94,
+   "duration": 12.33,
+   "shortSide": 1440,
+   "meetsWallpaperFloor": true,
+   "seamlessness": {
+    "status": "measured-seamless",
+    "measuredOn": "published bytes (out/20625752-uhd_2560_1440_60fps.mp4)",
+    "seamRatio": 0.38,
+    "seamRatioInterpretation": "last-frame vs first-frame difference divided by the clip's own visible change rate; < 1 means the loop point is quieter than ordinary motion",
+    "phaseScore": 0.9993,
+    "phaseShiftDx": 0,
+    "phaseShiftDy": 0,
+    "phaseInterpretation": "phase correlation of the last frame against the first; score ~1 with zero shift means the clip returns exactly to its own opening frame",
+    "motionMean": 0.405
+   },
+   "cyclicMotionRequirement": {
+    "status": "unmet-blocked",
+    "requirement": "the model must make the motion rhythmic/cyclic; every action inside the runtime must occur in multiple revolutions",
+    "why": "the Flow agent / Omni 1.2 Flash outputs were rejected on measurement (720p instead of the source 3840x2160/60fps, in-band spectral share 0.03-0.09 against the 0.10 bar, and two of three measured clips broke seamlessness at seam ratio 1.97 and 1.17 against source 0.38 and 0.07); the account then ran out of Google Flow credits, so no further model iteration was possible without spending the user's money",
+    "modelAttempts": [
+     {
+      "file": "Rewrite_this_clip_as_a_a14ffa84.mp4",
+      "w": 1280,
+      "h": 720,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.66,
+      "seamless": true,
+      "spectralRelPower": 0.0491,
+      "spectralDominance": 15.3
+     },
+     {
+      "file": "Alpenglow-Mirror.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 12.37,
+      "seamRatio": 1.97,
+      "seamless": false,
+      "spectralRelPower": 0.0401,
+      "spectralDominance": 4.16
+     },
+     {
+      "file": "Morning-Mist-Pine-Valley.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.07,
+      "seamless": true,
+      "spectralRelPower": 0.0655,
+      "spectralDominance": 26.55
+     },
+     {
+      "file": "Neon-Megalopolis-Dusk.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 9.19,
+      "seamRatio": 1.17,
+      "seamless": false,
+      "spectralRelPower": 0.0299,
+      "spectralDominance": 2.89
+     }
+    ],
+    "bandArgmaxCyclicFlag": {
+     "value": false,
+     "meaning": "noise-sensitive indicator only - the band argmax locks onto grain peaks, so it is NOT evidence that the motion is cyclic and is not used to claim the requirement is met"
+    },
+    "localAlternativeBuilt": {
+     "method": "uniform 2x speed-up (setpts=0.5*PTS) + 4x bit-exact tile (concat demuxer, -c copy)",
+     "builtSeamRatio": 0.33,
+     "builtTileAutocorr": 0.9761,
+     "builtTileDominance": 6.03,
+     "published": false,
+     "whyNotPublished": "it is not model-generated; the tile repeats the source's own seam error 4x per runtime instead of removing it; it doubles the camera pace; it inflates the payload 3-4x (up to 380 MB for one object). Kept on disk and available on request."
+    }
+   }
+  },
+  {
+   "slug": "cat-on-the-windowsill",
+   "name": "Cat on the Windowsill",
+   "nameStyle": "description",
+   "kind": "video",
+   "tags": [
+    "cat silhouette",
+    "night city",
+    "anime illustration",
+    "blue"
+   ],
+   "score": 8,
+   "tier": 4,
+   "tierLabel": "Tier 4 - Average (7.0 - 8.4)",
+   "category": "Category - Architecture & City",
+   "source": "black-cat-watching-the-moon-through-the-window-moewalls-com.mp4",
+   "previousName": "Cat on the Windowsill",
+   "previousSlug": "cat-on-the-windowsill",
+   "key": "tier-4/videos/cat-on-the-windowsill.mp4",
+   "bucket": "collider-themes",
+   "file": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\black-cat-watching-the-moon-through-the-window-moewalls-com.mp4",
+   "bytes": 52709763,
+   "r2Verified": true,
+   "width": 3840,
+   "height": 2160,
+   "fps": 60.0,
+   "duration": 17.55,
+   "shortSide": 2160,
+   "meetsWallpaperFloor": true,
+   "seamlessness": {
+    "status": "measured-seamless",
+    "measuredOn": "published bytes (out/black-cat-watching-the-moon-through-the-window-moewalls-com.mp4)",
+    "seamRatio": 0.13,
+    "seamRatioInterpretation": "last-frame vs first-frame difference divided by the clip's own visible change rate; < 1 means the loop point is quieter than ordinary motion",
+    "phaseScore": 0.9999,
+    "phaseShiftDx": 0,
+    "phaseShiftDy": 0,
+    "phaseInterpretation": "phase correlation of the last frame against the first; score ~1 with zero shift means the clip returns exactly to its own opening frame",
+    "motionMean": 0.185
+   },
+   "cyclicMotionRequirement": {
+    "status": "unmet-blocked",
+    "requirement": "the model must make the motion rhythmic/cyclic; every action inside the runtime must occur in multiple revolutions",
+    "why": "the Flow agent / Omni 1.2 Flash outputs were rejected on measurement (720p instead of the source 3840x2160/60fps, in-band spectral share 0.03-0.09 against the 0.10 bar, and two of three measured clips broke seamlessness at seam ratio 1.97 and 1.17 against source 0.38 and 0.07); the account then ran out of Google Flow credits, so no further model iteration was possible without spending the user's money",
+    "modelAttempts": [
+     {
+      "file": "Rewrite_this_clip_as_a_a14ffa84.mp4",
+      "w": 1280,
+      "h": 720,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.66,
+      "seamless": true,
+      "spectralRelPower": 0.0491,
+      "spectralDominance": 15.3
+     },
+     {
+      "file": "Alpenglow-Mirror.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 12.37,
+      "seamRatio": 1.97,
+      "seamless": false,
+      "spectralRelPower": 0.0401,
+      "spectralDominance": 4.16
+     },
+     {
+      "file": "Morning-Mist-Pine-Valley.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.07,
+      "seamless": true,
+      "spectralRelPower": 0.0655,
+      "spectralDominance": 26.55
+     },
+     {
+      "file": "Neon-Megalopolis-Dusk.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 9.19,
+      "seamRatio": 1.17,
+      "seamless": false,
+      "spectralRelPower": 0.0299,
+      "spectralDominance": 2.89
+     }
+    ],
+    "bandArgmaxCyclicFlag": {
+     "value": false,
+     "meaning": "noise-sensitive indicator only - the band argmax locks onto grain peaks, so it is NOT evidence that the motion is cyclic and is not used to claim the requirement is met"
+    },
+    "localAlternativeBuilt": {
+     "method": "uniform 2x speed-up (setpts=0.5*PTS) + 4x bit-exact tile (concat demuxer, -c copy)",
+     "builtSeamRatio": 0.1,
+     "builtTileAutocorr": 1.0,
+     "builtTileDominance": 8.77,
+     "published": false,
+     "whyNotPublished": "it is not model-generated; the tile repeats the source's own seam error 4x per runtime instead of removing it; it doubles the camera pace; it inflates the payload 3-4x (up to 380 MB for one object). Kept on disk and available on request."
+    }
+   }
+  },
+  {
+   "slug": "moonrise-over-the-milky-way",
+   "name": "Moonrise over the Milky Way",
+   "nameStyle": "proper noun",
+   "kind": "video",
+   "tags": [
+    "full moon",
+    "ocean",
+    "milky way",
+    "night"
+   ],
+   "score": 8.3,
+   "tier": 4,
+   "tierLabel": "Tier 4 - Average (7.0 - 8.4)",
+   "category": "Category - Space & Night Sky",
+   "source": "blue-moon-ocean-night-moewalls-com.mp4",
+   "previousName": "Moonrise Tide",
+   "previousSlug": "moonrise-tide",
+   "key": "tier-4/videos/moonrise-over-the-milky-way.mp4",
+   "bucket": "collider-themes",
+   "file": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\blue-moon-ocean-night-moewalls-com.mp4",
+   "bytes": 35859239,
+   "r2Verified": true,
+   "width": 3840,
+   "height": 2160,
+   "fps": 60.0,
+   "duration": 7.0,
+   "shortSide": 2160,
+   "meetsWallpaperFloor": true,
+   "seamlessness": {
+    "status": "measured-seamless",
+    "measuredOn": "published bytes (out/blue-moon-ocean-night-moewalls-com.mp4)",
+    "seamRatio": 0.16,
+    "seamRatioInterpretation": "last-frame vs first-frame difference divided by the clip's own visible change rate; < 1 means the loop point is quieter than ordinary motion",
+    "phaseScore": 0.9996,
+    "phaseShiftDx": 0,
+    "phaseShiftDy": 0,
+    "phaseInterpretation": "phase correlation of the last frame against the first; score ~1 with zero shift means the clip returns exactly to its own opening frame",
+    "motionMean": 0.364
+   },
+   "cyclicMotionRequirement": {
+    "status": "unmet-blocked",
+    "requirement": "the model must make the motion rhythmic/cyclic; every action inside the runtime must occur in multiple revolutions",
+    "why": "the Flow agent / Omni 1.2 Flash outputs were rejected on measurement (720p instead of the source 3840x2160/60fps, in-band spectral share 0.03-0.09 against the 0.10 bar, and two of three measured clips broke seamlessness at seam ratio 1.97 and 1.17 against source 0.38 and 0.07); the account then ran out of Google Flow credits, so no further model iteration was possible without spending the user's money",
+    "modelAttempts": [
+     {
+      "file": "Rewrite_this_clip_as_a_a14ffa84.mp4",
+      "w": 1280,
+      "h": 720,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.66,
+      "seamless": true,
+      "spectralRelPower": 0.0491,
+      "spectralDominance": 15.3
+     },
+     {
+      "file": "Alpenglow-Mirror.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 12.37,
+      "seamRatio": 1.97,
+      "seamless": false,
+      "spectralRelPower": 0.0401,
+      "spectralDominance": 4.16
+     },
+     {
+      "file": "Morning-Mist-Pine-Valley.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.07,
+      "seamless": true,
+      "spectralRelPower": 0.0655,
+      "spectralDominance": 26.55
+     },
+     {
+      "file": "Neon-Megalopolis-Dusk.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 9.19,
+      "seamRatio": 1.17,
+      "seamless": false,
+      "spectralRelPower": 0.0299,
+      "spectralDominance": 2.89
+     }
+    ],
+    "bandArgmaxCyclicFlag": {
+     "value": true,
+     "meaning": "noise-sensitive indicator only - the band argmax locks onto grain peaks, so it is NOT evidence that the motion is cyclic and is not used to claim the requirement is met"
+    },
+    "localAlternativeBuilt": {
+     "method": "uniform 2x speed-up (setpts=0.5*PTS) + 4x bit-exact tile (concat demuxer, -c copy)",
+     "builtSeamRatio": null,
+     "builtTileAutocorr": null,
+     "builtTileDominance": null,
+     "published": false,
+     "whyNotPublished": "it is not model-generated; the tile repeats the source's own seam error 4x per runtime instead of removing it; it doubles the camera pace; it inflates the payload 3-4x (up to 380 MB for one object). Kept on disk and available on request."
+    }
+   }
+  },
+  {
+   "slug": "one-lit-window",
+   "name": "One Lit Window",
+   "nameStyle": "description",
+   "kind": "video",
+   "tags": [
+    "rain",
+    "dark forest",
+    "lone light",
+    "moody"
+   ],
+   "score": 8.6,
+   "tier": 3,
+   "tierLabel": "Tier 3 - Good (8.5 - 8.9)",
+   "category": "Category - Nature & Landscapes",
+   "source": "dark-forest-shelter-alan-wake-2-moewalls-com.mp4",
+   "previousName": "One Lit Window",
+   "previousSlug": "one-lit-window",
+   "key": "tier-3/videos/one-lit-window.mp4",
+   "bucket": "collider-themes",
+   "file": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\dark-forest-shelter-alan-wake-2-moewalls-com.mp4",
+   "bytes": 84061990,
+   "r2Verified": true,
+   "width": 3840,
+   "height": 2160,
+   "fps": 60.0,
+   "duration": 16.72,
+   "shortSide": 2160,
+   "meetsWallpaperFloor": true,
+   "seamlessness": {
+    "status": "measured-seamless",
+    "measuredOn": "published bytes (out/dark-forest-shelter-alan-wake-2-moewalls-com.mp4)",
+    "seamRatio": 0.1,
+    "seamRatioInterpretation": "last-frame vs first-frame difference divided by the clip's own visible change rate; < 1 means the loop point is quieter than ordinary motion",
+    "phaseScore": 0.9919,
+    "phaseShiftDx": 0,
+    "phaseShiftDy": 0,
+    "phaseInterpretation": "phase correlation of the last frame against the first; score ~1 with zero shift means the clip returns exactly to its own opening frame",
+    "motionMean": 0.533
+   },
+   "cyclicMotionRequirement": {
+    "status": "unmet-blocked",
+    "requirement": "the model must make the motion rhythmic/cyclic; every action inside the runtime must occur in multiple revolutions",
+    "why": "the Flow agent / Omni 1.2 Flash outputs were rejected on measurement (720p instead of the source 3840x2160/60fps, in-band spectral share 0.03-0.09 against the 0.10 bar, and two of three measured clips broke seamlessness at seam ratio 1.97 and 1.17 against source 0.38 and 0.07); the account then ran out of Google Flow credits, so no further model iteration was possible without spending the user's money",
+    "modelAttempts": [
+     {
+      "file": "Rewrite_this_clip_as_a_a14ffa84.mp4",
+      "w": 1280,
+      "h": 720,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.66,
+      "seamless": true,
+      "spectralRelPower": 0.0491,
+      "spectralDominance": 15.3
+     },
+     {
+      "file": "Alpenglow-Mirror.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 12.37,
+      "seamRatio": 1.97,
+      "seamless": false,
+      "spectralRelPower": 0.0401,
+      "spectralDominance": 4.16
+     },
+     {
+      "file": "Morning-Mist-Pine-Valley.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.07,
+      "seamless": true,
+      "spectralRelPower": 0.0655,
+      "spectralDominance": 26.55
+     },
+     {
+      "file": "Neon-Megalopolis-Dusk.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 9.19,
+      "seamRatio": 1.17,
+      "seamless": false,
+      "spectralRelPower": 0.0299,
+      "spectralDominance": 2.89
+     }
+    ],
+    "bandArgmaxCyclicFlag": {
+     "value": false,
+     "meaning": "noise-sensitive indicator only - the band argmax locks onto grain peaks, so it is NOT evidence that the motion is cyclic and is not used to claim the requirement is met"
+    },
+    "localAlternativeBuilt": {
+     "method": "uniform 2x speed-up (setpts=0.5*PTS) + 4x bit-exact tile (concat demuxer, -c copy)",
+     "builtSeamRatio": 0.11,
+     "builtTileAutocorr": 0.9439,
+     "builtTileDominance": 69.43,
+     "published": false,
+     "whyNotPublished": "it is not model-generated; the tile repeats the source's own seam error 4x per runtime instead of removing it; it doubles the camera pace; it inflates the payload 3-4x (up to 380 MB for one object). Kept on disk and available on request."
+    }
+   }
+  },
+  {
+   "slug": "sunbeams-through-the-pines",
+   "name": "Sunbeams Through the Pines",
+   "nameStyle": "description",
+   "kind": "video",
+   "tags": [
+    "misty forest",
+    "god rays",
+    "autumn",
+    "serene"
+   ],
+   "score": 8.7,
+   "tier": 3,
+   "tierLabel": "Tier 3 - Good (8.5 - 8.9)",
+   "category": "Category - Nature & Landscapes",
+   "source": "forest-pines-moewalls-com.mp4",
+   "previousName": "Sunbeams Through the Pines",
+   "previousSlug": "sunbeams-through-the-pines",
+   "key": "tier-3/videos/sunbeams-through-the-pines.mp4",
+   "bucket": "collider-themes",
+   "file": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\forest-pines-moewalls-com.mp4",
+   "bytes": 78117860,
+   "r2Verified": true,
+   "width": 3840,
+   "height": 2160,
+   "fps": 60.0,
+   "duration": 15.65,
+   "shortSide": 2160,
+   "meetsWallpaperFloor": true,
+   "seamlessness": {
+    "status": "measured-seamless",
+    "measuredOn": "published bytes (out/forest-pines-moewalls-com.mp4)",
+    "seamRatio": 0.1,
+    "seamRatioInterpretation": "last-frame vs first-frame difference divided by the clip's own visible change rate; < 1 means the loop point is quieter than ordinary motion",
+    "phaseScore": 1.0,
+    "phaseShiftDx": 0,
+    "phaseShiftDy": 0,
+    "phaseInterpretation": "phase correlation of the last frame against the first; score ~1 with zero shift means the clip returns exactly to its own opening frame",
+    "motionMean": 0.297
+   },
+   "cyclicMotionRequirement": {
+    "status": "unmet-blocked",
+    "requirement": "the model must make the motion rhythmic/cyclic; every action inside the runtime must occur in multiple revolutions",
+    "why": "the Flow agent / Omni 1.2 Flash outputs were rejected on measurement (720p instead of the source 3840x2160/60fps, in-band spectral share 0.03-0.09 against the 0.10 bar, and two of three measured clips broke seamlessness at seam ratio 1.97 and 1.17 against source 0.38 and 0.07); the account then ran out of Google Flow credits, so no further model iteration was possible without spending the user's money",
+    "modelAttempts": [
+     {
+      "file": "Rewrite_this_clip_as_a_a14ffa84.mp4",
+      "w": 1280,
+      "h": 720,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.66,
+      "seamless": true,
+      "spectralRelPower": 0.0491,
+      "spectralDominance": 15.3
+     },
+     {
+      "file": "Alpenglow-Mirror.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 12.37,
+      "seamRatio": 1.97,
+      "seamless": false,
+      "spectralRelPower": 0.0401,
+      "spectralDominance": 4.16
+     },
+     {
+      "file": "Morning-Mist-Pine-Valley.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.07,
+      "seamless": true,
+      "spectralRelPower": 0.0655,
+      "spectralDominance": 26.55
+     },
+     {
+      "file": "Neon-Megalopolis-Dusk.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 9.19,
+      "seamRatio": 1.17,
+      "seamless": false,
+      "spectralRelPower": 0.0299,
+      "spectralDominance": 2.89
+     }
+    ],
+    "bandArgmaxCyclicFlag": {
+     "value": false,
+     "meaning": "noise-sensitive indicator only - the band argmax locks onto grain peaks, so it is NOT evidence that the motion is cyclic and is not used to claim the requirement is met"
+    },
+    "localAlternativeBuilt": {
+     "method": "uniform 2x speed-up (setpts=0.5*PTS) + 4x bit-exact tile (concat demuxer, -c copy)",
+     "builtSeamRatio": 0.1,
+     "builtTileAutocorr": 0.8737,
+     "builtTileDominance": 92.09,
+     "published": false,
+     "whyNotPublished": "it is not model-generated; the tile repeats the source's own seam error 4x per runtime instead of removing it; it doubles the camera pace; it inflates the payload 3-4x (up to 380 MB for one object). Kept on disk and available on request."
+    }
+   }
+  },
+  {
+   "slug": "neon-megalopolis-dusk",
+   "name": "Neon Megalopolis Dusk",
+   "nameStyle": "description",
+   "kind": "video",
+   "tags": [
+    "cyberpunk city",
+    "aerial view",
+    "magenta storm clouds",
+    "phone wallpaper"
+   ],
+   "score": 9.2,
+   "tier": 2,
+   "tierLabel": "Tier 2 - Great (9.0 - 9.4)",
+   "category": "Category - Architecture & City",
+   "source": "futuristic-megalopolis-aerial-cyberpunk-neo-view-moewalls-com.mp4",
+   "previousName": "Neon Megalopolis Dusk",
+   "previousSlug": "neon-megalopolis-dusk",
+   "key": "tier-2/videos/neon-megalopolis-dusk.mp4",
+   "bucket": "collider-themes",
+   "file": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\futuristic-megalopolis-aerial-cyberpunk-neo-view-moewalls-com.mp4",
+   "bytes": 45087562,
+   "r2Verified": true,
+   "width": 3840,
+   "height": 2160,
+   "fps": 60.0,
+   "duration": 9.07,
+   "shortSide": 2160,
+   "meetsWallpaperFloor": true,
+   "seamlessness": {
+    "status": "measured-seamless",
+    "measuredOn": "published bytes (out/futuristic-megalopolis-aerial-cyberpunk-neo-view-moewalls-com.mp4)",
+    "seamRatio": 0.07,
+    "seamRatioInterpretation": "last-frame vs first-frame difference divided by the clip's own visible change rate; < 1 means the loop point is quieter than ordinary motion",
+    "phaseScore": 0.9999,
+    "phaseShiftDx": 0,
+    "phaseShiftDy": 0,
+    "phaseInterpretation": "phase correlation of the last frame against the first; score ~1 with zero shift means the clip returns exactly to its own opening frame",
+    "motionMean": 0.367
+   },
+   "cyclicMotionRequirement": {
+    "status": "unmet-blocked",
+    "requirement": "the model must make the motion rhythmic/cyclic; every action inside the runtime must occur in multiple revolutions",
+    "why": "the Flow agent / Omni 1.2 Flash outputs were rejected on measurement (720p instead of the source 3840x2160/60fps, in-band spectral share 0.03-0.09 against the 0.10 bar, and two of three measured clips broke seamlessness at seam ratio 1.97 and 1.17 against source 0.38 and 0.07); the account then ran out of Google Flow credits, so no further model iteration was possible without spending the user's money",
+    "modelAttempts": [
+     {
+      "file": "Rewrite_this_clip_as_a_a14ffa84.mp4",
+      "w": 1280,
+      "h": 720,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.66,
+      "seamless": true,
+      "spectralRelPower": 0.0491,
+      "spectralDominance": 15.3
+     },
+     {
+      "file": "Alpenglow-Mirror.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 12.37,
+      "seamRatio": 1.97,
+      "seamless": false,
+      "spectralRelPower": 0.0401,
+      "spectralDominance": 4.16
+     },
+     {
+      "file": "Morning-Mist-Pine-Valley.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.07,
+      "seamless": true,
+      "spectralRelPower": 0.0655,
+      "spectralDominance": 26.55
+     },
+     {
+      "file": "Neon-Megalopolis-Dusk.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 9.19,
+      "seamRatio": 1.17,
+      "seamless": false,
+      "spectralRelPower": 0.0299,
+      "spectralDominance": 2.89
+     }
+    ],
+    "bandArgmaxCyclicFlag": {
+     "value": false,
+     "meaning": "noise-sensitive indicator only - the band argmax locks onto grain peaks, so it is NOT evidence that the motion is cyclic and is not used to claim the requirement is met"
+    },
+    "localAlternativeBuilt": {
+     "method": "uniform 2x speed-up (setpts=0.5*PTS) + 4x bit-exact tile (concat demuxer, -c copy)",
+     "builtSeamRatio": 0.07,
+     "builtTileAutocorr": 0.8268,
+     "builtTileDominance": 1.02,
+     "published": false,
+     "whyNotPublished": "it is not model-generated; the tile repeats the source's own seam error 4x per runtime instead of removing it; it doubles the camera pace; it inflates the payload 3-4x (up to 380 MB for one object). Kept on disk and available on request."
+    }
+   }
+  },
+  {
+   "slug": "gokus-ultra-instinct",
+   "name": "Goku's Ultra Instinct",
+   "nameStyle": "proper noun",
+   "kind": "video",
+   "tags": [
+    "anime warrior",
+    "blue aura",
+    "violet nebula",
+    "cosmic power"
+   ],
+   "score": 8.6,
+   "tier": 3,
+   "tierLabel": "Tier 3 - Good (8.5 - 8.9)",
+   "category": "Category - Space & Night Sky",
+   "source": "goku-ultra-instinct-galaxy-dragon-ball-super-moewalls-com.mp4",
+   "previousName": "Blue Flame Nebula",
+   "previousSlug": "blue-flame-nebula",
+   "key": "tier-3/videos/gokus-ultra-instinct.mp4",
+   "bucket": "collider-themes",
+   "file": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\goku-ultra-instinct-galaxy-dragon-ball-super-moewalls-com.mp4",
+   "bytes": 66189047,
+   "r2Verified": true,
+   "width": 3840,
+   "height": 2160,
+   "fps": 60.0,
+   "duration": 25.19,
+   "shortSide": 2160,
+   "meetsWallpaperFloor": true,
+   "seamlessness": {
+    "status": "measured-seamless",
+    "measuredOn": "published bytes (out/goku-ultra-instinct-galaxy-dragon-ball-super-moewalls-com.mp4)",
+    "seamRatio": 0.18,
+    "seamRatioInterpretation": "last-frame vs first-frame difference divided by the clip's own visible change rate; < 1 means the loop point is quieter than ordinary motion",
+    "phaseScore": 0.9999,
+    "phaseShiftDx": 0,
+    "phaseShiftDy": 0,
+    "phaseInterpretation": "phase correlation of the last frame against the first; score ~1 with zero shift means the clip returns exactly to its own opening frame",
+    "motionMean": 0.388
+   },
+   "cyclicMotionRequirement": {
+    "status": "unmet-blocked",
+    "requirement": "the model must make the motion rhythmic/cyclic; every action inside the runtime must occur in multiple revolutions",
+    "why": "the Flow agent / Omni 1.2 Flash outputs were rejected on measurement (720p instead of the source 3840x2160/60fps, in-band spectral share 0.03-0.09 against the 0.10 bar, and two of three measured clips broke seamlessness at seam ratio 1.97 and 1.17 against source 0.38 and 0.07); the account then ran out of Google Flow credits, so no further model iteration was possible without spending the user's money",
+    "modelAttempts": [
+     {
+      "file": "Rewrite_this_clip_as_a_a14ffa84.mp4",
+      "w": 1280,
+      "h": 720,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.66,
+      "seamless": true,
+      "spectralRelPower": 0.0491,
+      "spectralDominance": 15.3
+     },
+     {
+      "file": "Alpenglow-Mirror.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 12.37,
+      "seamRatio": 1.97,
+      "seamless": false,
+      "spectralRelPower": 0.0401,
+      "spectralDominance": 4.16
+     },
+     {
+      "file": "Morning-Mist-Pine-Valley.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.07,
+      "seamless": true,
+      "spectralRelPower": 0.0655,
+      "spectralDominance": 26.55
+     },
+     {
+      "file": "Neon-Megalopolis-Dusk.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 9.19,
+      "seamRatio": 1.17,
+      "seamless": false,
+      "spectralRelPower": 0.0299,
+      "spectralDominance": 2.89
+     }
+    ],
+    "bandArgmaxCyclicFlag": {
+     "value": false,
+     "meaning": "noise-sensitive indicator only - the band argmax locks onto grain peaks, so it is NOT evidence that the motion is cyclic and is not used to claim the requirement is met"
+    },
+    "localAlternativeBuilt": {
+     "method": "uniform 2x speed-up (setpts=0.5*PTS) + 4x bit-exact tile (concat demuxer, -c copy)",
+     "builtSeamRatio": 0.11,
+     "builtTileAutocorr": 0.9076,
+     "builtTileDominance": 0.25,
+     "published": false,
+     "whyNotPublished": "it is not model-generated; the tile repeats the source's own seam error 4x per runtime instead of removing it; it doubles the camera pace; it inflates the payload 3-4x (up to 380 MB for one object). Kept on disk and available on request."
+    }
+   }
+  },
+  {
+   "slug": "striding-down-the-red-alley",
+   "name": "Striding Down the Red Alley",
+   "nameStyle": "verb",
+   "kind": "video",
+   "tags": [
+    "night city",
+    "red neon",
+    "rain-slick alley",
+    "moody cyberpunk"
+   ],
+   "score": 8,
+   "tier": 4,
+   "tierLabel": "Tier 4 - Average (7.0 - 8.4)",
+   "category": "Category - Architecture & City",
+   "source": "kabuki-cyberpunk-2077-moewalls-com.mp4",
+   "previousName": "Amber Alley Nights",
+   "previousSlug": "amber-alley-nights",
+   "key": "tier-4/videos/striding-down-the-red-alley.mp4",
+   "bucket": "collider-themes",
+   "file": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\kabuki-cyberpunk-2077-moewalls-com.mp4",
+   "bytes": 38772515,
+   "r2Verified": true,
+   "width": 2560,
+   "height": 1440,
+   "fps": 60.0,
+   "duration": 15.55,
+   "shortSide": 1440,
+   "meetsWallpaperFloor": true,
+   "seamlessness": {
+    "status": "measured-seamless",
+    "measuredOn": "published bytes (out/kabuki-cyberpunk-2077-moewalls-com.mp4)",
+    "seamRatio": 0.08,
+    "seamRatioInterpretation": "last-frame vs first-frame difference divided by the clip's own visible change rate; < 1 means the loop point is quieter than ordinary motion",
+    "phaseScore": 0.9998,
+    "phaseShiftDx": 0,
+    "phaseShiftDy": 0,
+    "phaseInterpretation": "phase correlation of the last frame against the first; score ~1 with zero shift means the clip returns exactly to its own opening frame",
+    "motionMean": 0.144
+   },
+   "cyclicMotionRequirement": {
+    "status": "unmet-blocked",
+    "requirement": "the model must make the motion rhythmic/cyclic; every action inside the runtime must occur in multiple revolutions",
+    "why": "the Flow agent / Omni 1.2 Flash outputs were rejected on measurement (720p instead of the source 3840x2160/60fps, in-band spectral share 0.03-0.09 against the 0.10 bar, and two of three measured clips broke seamlessness at seam ratio 1.97 and 1.17 against source 0.38 and 0.07); the account then ran out of Google Flow credits, so no further model iteration was possible without spending the user's money",
+    "modelAttempts": [
+     {
+      "file": "Rewrite_this_clip_as_a_a14ffa84.mp4",
+      "w": 1280,
+      "h": 720,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.66,
+      "seamless": true,
+      "spectralRelPower": 0.0491,
+      "spectralDominance": 15.3
+     },
+     {
+      "file": "Alpenglow-Mirror.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 12.37,
+      "seamRatio": 1.97,
+      "seamless": false,
+      "spectralRelPower": 0.0401,
+      "spectralDominance": 4.16
+     },
+     {
+      "file": "Morning-Mist-Pine-Valley.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.07,
+      "seamless": true,
+      "spectralRelPower": 0.0655,
+      "spectralDominance": 26.55
+     },
+     {
+      "file": "Neon-Megalopolis-Dusk.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 9.19,
+      "seamRatio": 1.17,
+      "seamless": false,
+      "spectralRelPower": 0.0299,
+      "spectralDominance": 2.89
+     }
+    ],
+    "bandArgmaxCyclicFlag": {
+     "value": false,
+     "meaning": "noise-sensitive indicator only - the band argmax locks onto grain peaks, so it is NOT evidence that the motion is cyclic and is not used to claim the requirement is met"
+    },
+    "localAlternativeBuilt": {
+     "method": "uniform 2x speed-up (setpts=0.5*PTS) + 4x bit-exact tile (concat demuxer, -c copy)",
+     "builtSeamRatio": 0.14,
+     "builtTileAutocorr": 1.0,
+     "builtTileDominance": 1.01,
+     "published": false,
+     "whyNotPublished": "it is not model-generated; the tile repeats the source's own seam error 4x per runtime instead of removing it; it doubles the camera pace; it inflates the payload 3-4x (up to 380 MB for one object). Kept on disk and available on request."
+    }
+   }
+  },
+  {
+   "slug": "waiting-for-the-comet",
+   "name": "Waiting for the Comet",
+   "nameStyle": "verb",
+   "kind": "video",
+   "tags": [
+    "meadow",
+    "lone tree",
+    "starry night sky",
+    "serene"
+   ],
+   "score": 8.8,
+   "tier": 3,
+   "tierLabel": "Tier 3 - Good (8.5 - 8.9)",
+   "category": "Category - Nature & Landscapes",
+   "source": "peaceful-meadow-moewalls-com.mp4",
+   "previousName": "Comet Over the Meadow",
+   "previousSlug": "comet-over-the-meadow",
+   "key": "tier-3/videos/waiting-for-the-comet.mp4",
+   "bucket": "collider-themes",
+   "file": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\peaceful-meadow-moewalls-com.mp4",
+   "bytes": 23100586,
+   "r2Verified": true,
+   "width": 2560,
+   "height": 1440,
+   "fps": 60.0,
+   "duration": 15.13,
+   "shortSide": 1440,
+   "meetsWallpaperFloor": true,
+   "seamlessness": {
+    "status": "measured-seamless",
+    "measuredOn": "published bytes (out/peaceful-meadow-moewalls-com.mp4)",
+    "seamRatio": 0.19,
+    "seamRatioInterpretation": "last-frame vs first-frame difference divided by the clip's own visible change rate; < 1 means the loop point is quieter than ordinary motion",
+    "phaseScore": 0.9999,
+    "phaseShiftDx": 0,
+    "phaseShiftDy": 0,
+    "phaseInterpretation": "phase correlation of the last frame against the first; score ~1 with zero shift means the clip returns exactly to its own opening frame",
+    "motionMean": 0.118
+   },
+   "cyclicMotionRequirement": {
+    "status": "unmet-blocked",
+    "requirement": "the model must make the motion rhythmic/cyclic; every action inside the runtime must occur in multiple revolutions",
+    "why": "the Flow agent / Omni 1.2 Flash outputs were rejected on measurement (720p instead of the source 3840x2160/60fps, in-band spectral share 0.03-0.09 against the 0.10 bar, and two of three measured clips broke seamlessness at seam ratio 1.97 and 1.17 against source 0.38 and 0.07); the account then ran out of Google Flow credits, so no further model iteration was possible without spending the user's money",
+    "modelAttempts": [
+     {
+      "file": "Rewrite_this_clip_as_a_a14ffa84.mp4",
+      "w": 1280,
+      "h": 720,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.66,
+      "seamless": true,
+      "spectralRelPower": 0.0491,
+      "spectralDominance": 15.3
+     },
+     {
+      "file": "Alpenglow-Mirror.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 12.37,
+      "seamRatio": 1.97,
+      "seamless": false,
+      "spectralRelPower": 0.0401,
+      "spectralDominance": 4.16
+     },
+     {
+      "file": "Morning-Mist-Pine-Valley.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.07,
+      "seamless": true,
+      "spectralRelPower": 0.0655,
+      "spectralDominance": 26.55
+     },
+     {
+      "file": "Neon-Megalopolis-Dusk.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 9.19,
+      "seamRatio": 1.17,
+      "seamless": false,
+      "spectralRelPower": 0.0299,
+      "spectralDominance": 2.89
+     }
+    ],
+    "bandArgmaxCyclicFlag": {
+     "value": false,
+     "meaning": "noise-sensitive indicator only - the band argmax locks onto grain peaks, so it is NOT evidence that the motion is cyclic and is not used to claim the requirement is met"
+    },
+    "localAlternativeBuilt": {
+     "method": "uniform 2x speed-up (setpts=0.5*PTS) + 4x bit-exact tile (concat demuxer, -c copy)",
+     "builtSeamRatio": 0.16,
+     "builtTileAutocorr": 1.0,
+     "builtTileDominance": 8.25,
+     "published": false,
+     "whyNotPublished": "it is not model-generated; the tile repeats the source's own seam error 4x per runtime instead of removing it; it doubles the camera pace; it inflates the payload 3-4x (up to 380 MB for one object). Kept on disk and available on request."
+    }
+   }
+  },
+  {
+   "slug": "flaring-in-blue-flame",
+   "name": "Flaring in Blue Flame",
+   "nameStyle": "verb",
+   "kind": "video",
+   "tags": [
+    "anime figure",
+    "blue flame",
+    "black background",
+    "minimal"
+   ],
+   "score": 7.5,
+   "tier": 4,
+   "tierLabel": "Tier 4 - Average (7.0 - 8.4)",
+   "category": "NONE",
+   "source": "son-goku-ultra-instinct-sign-dragon-ball-super-moewalls-com.mp4",
+   "previousName": "Blue Flame Column",
+   "previousSlug": "blue-flame-column",
+   "key": "tier-4/videos/flaring-in-blue-flame.mp4",
+   "bucket": "collider-themes",
+   "file": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\son-goku-ultra-instinct-sign-dragon-ball-super-moewalls-com.mp4",
+   "bytes": 65153208,
+   "r2Verified": true,
+   "width": 3840,
+   "height": 2160,
+   "fps": 60.0,
+   "duration": 25.13,
+   "shortSide": 2160,
+   "meetsWallpaperFloor": true,
+   "seamlessness": {
+    "status": "measured-seamless",
+    "measuredOn": "published bytes (out/son-goku-ultra-instinct-sign-dragon-ball-super-moewalls-com.mp4)",
+    "seamRatio": 0.09,
+    "seamRatioInterpretation": "last-frame vs first-frame difference divided by the clip's own visible change rate; < 1 means the loop point is quieter than ordinary motion",
+    "phaseScore": 0.9999,
+    "phaseShiftDx": 0,
+    "phaseShiftDy": 0,
+    "phaseInterpretation": "phase correlation of the last frame against the first; score ~1 with zero shift means the clip returns exactly to its own opening frame",
+    "motionMean": 0.289
+   },
+   "cyclicMotionRequirement": {
+    "status": "unmet-blocked",
+    "requirement": "the model must make the motion rhythmic/cyclic; every action inside the runtime must occur in multiple revolutions",
+    "why": "the Flow agent / Omni 1.2 Flash outputs were rejected on measurement (720p instead of the source 3840x2160/60fps, in-band spectral share 0.03-0.09 against the 0.10 bar, and two of three measured clips broke seamlessness at seam ratio 1.97 and 1.17 against source 0.38 and 0.07); the account then ran out of Google Flow credits, so no further model iteration was possible without spending the user's money",
+    "modelAttempts": [
+     {
+      "file": "Rewrite_this_clip_as_a_a14ffa84.mp4",
+      "w": 1280,
+      "h": 720,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.66,
+      "seamless": true,
+      "spectralRelPower": 0.0491,
+      "spectralDominance": 15.3
+     },
+     {
+      "file": "Alpenglow-Mirror.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 12.37,
+      "seamRatio": 1.97,
+      "seamless": false,
+      "spectralRelPower": 0.0401,
+      "spectralDominance": 4.16
+     },
+     {
+      "file": "Morning-Mist-Pine-Valley.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.07,
+      "seamless": true,
+      "spectralRelPower": 0.0655,
+      "spectralDominance": 26.55
+     },
+     {
+      "file": "Neon-Megalopolis-Dusk.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 9.19,
+      "seamRatio": 1.17,
+      "seamless": false,
+      "spectralRelPower": 0.0299,
+      "spectralDominance": 2.89
+     }
+    ],
+    "bandArgmaxCyclicFlag": {
+     "value": true,
+     "meaning": "noise-sensitive indicator only - the band argmax locks onto grain peaks, so it is NOT evidence that the motion is cyclic and is not used to claim the requirement is met"
+    },
+    "localAlternativeBuilt": {
+     "method": "uniform 2x speed-up (setpts=0.5*PTS) + 4x bit-exact tile (concat demuxer, -c copy)",
+     "builtSeamRatio": null,
+     "builtTileAutocorr": null,
+     "builtTileDominance": null,
+     "published": false,
+     "whyNotPublished": "it is not model-generated; the tile repeats the source's own seam error 4x per runtime instead of removing it; it doubles the camera pace; it inflates the payload 3-4x (up to 380 MB for one object). Kept on disk and available on request."
+    }
+   }
+  },
+  {
+   "slug": "drifting-through-the-pine-valley",
+   "name": "Drifting Through the Pine Valley",
+   "nameStyle": "verb",
+   "kind": "video",
+   "tags": [
+    "mountain valley",
+    "mist",
+    "god rays",
+    "serene wallpaper"
+   ],
+   "score": 9.4,
+   "tier": 2,
+   "tierLabel": "Tier 2 - Great (9.0 - 9.4)",
+   "category": "Category - Nature & Landscapes",
+   "source": "the-misty-river-forest-moewalls-com.mp4",
+   "previousName": "Morning Mist, Pine Valley",
+   "previousSlug": "morning-mist-pine-valley",
+   "key": "tier-2/videos/drifting-through-the-pine-valley.mp4",
+   "bucket": "collider-themes",
+   "file": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\the-misty-river-forest-moewalls-com.mp4",
+   "bytes": 76476504,
+   "r2Verified": true,
+   "width": 3840,
+   "height": 2160,
+   "fps": 60.0,
+   "duration": 15.1,
+   "shortSide": 2160,
+   "meetsWallpaperFloor": true,
+   "seamlessness": {
+    "status": "measured-seamless",
+    "measuredOn": "published bytes (out/the-misty-river-forest-moewalls-com.mp4)",
+    "seamRatio": 0.11,
+    "seamRatioInterpretation": "last-frame vs first-frame difference divided by the clip's own visible change rate; < 1 means the loop point is quieter than ordinary motion",
+    "phaseScore": 0.9999,
+    "phaseShiftDx": 0,
+    "phaseShiftDy": 0,
+    "phaseInterpretation": "phase correlation of the last frame against the first; score ~1 with zero shift means the clip returns exactly to its own opening frame",
+    "motionMean": 0.357
+   },
+   "cyclicMotionRequirement": {
+    "status": "unmet-blocked",
+    "requirement": "the model must make the motion rhythmic/cyclic; every action inside the runtime must occur in multiple revolutions",
+    "why": "the Flow agent / Omni 1.2 Flash outputs were rejected on measurement (720p instead of the source 3840x2160/60fps, in-band spectral share 0.03-0.09 against the 0.10 bar, and two of three measured clips broke seamlessness at seam ratio 1.97 and 1.17 against source 0.38 and 0.07); the account then ran out of Google Flow credits, so no further model iteration was possible without spending the user's money",
+    "modelAttempts": [
+     {
+      "file": "Rewrite_this_clip_as_a_a14ffa84.mp4",
+      "w": 1280,
+      "h": 720,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.66,
+      "seamless": true,
+      "spectralRelPower": 0.0491,
+      "spectralDominance": 15.3
+     },
+     {
+      "file": "Alpenglow-Mirror.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 12.37,
+      "seamRatio": 1.97,
+      "seamless": false,
+      "spectralRelPower": 0.0401,
+      "spectralDominance": 4.16
+     },
+     {
+      "file": "Morning-Mist-Pine-Valley.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.07,
+      "seamless": true,
+      "spectralRelPower": 0.0655,
+      "spectralDominance": 26.55
+     },
+     {
+      "file": "Neon-Megalopolis-Dusk.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 9.19,
+      "seamRatio": 1.17,
+      "seamless": false,
+      "spectralRelPower": 0.0299,
+      "spectralDominance": 2.89
+     }
+    ],
+    "bandArgmaxCyclicFlag": {
+     "value": false,
+     "meaning": "noise-sensitive indicator only - the band argmax locks onto grain peaks, so it is NOT evidence that the motion is cyclic and is not used to claim the requirement is met"
+    },
+    "localAlternativeBuilt": {
+     "method": "uniform 2x speed-up (setpts=0.5*PTS) + 4x bit-exact tile (concat demuxer, -c copy)",
+     "builtSeamRatio": 0.1,
+     "builtTileAutocorr": 0.9185,
+     "builtTileDominance": 109.92,
+     "published": false,
+     "whyNotPublished": "it is not model-generated; the tile repeats the source's own seam error 4x per runtime instead of removing it; it doubles the camera pace; it inflates the payload 3-4x (up to 380 MB for one object). Kept on disk and available on request."
+    }
+   }
+  },
+  {
+   "slug": "walking-through-the-bamboo",
+   "name": "Walking Through the Bamboo",
+   "nameStyle": "verb",
+   "kind": "video",
+   "tags": [
+    "bamboo grove",
+    "lush green",
+    "forest path",
+    "vibrant wallpaper"
+   ],
+   "score": 8.9,
+   "tier": 3,
+   "tierLabel": "Tier 3 - Good (8.5 - 8.9)",
+   "category": "Category - Nature & Landscapes",
+   "source": "zen-bamboo-forest-moewalls-com.mp4",
+   "previousName": "Emerald Tunnel",
+   "previousSlug": "emerald-tunnel",
+   "key": "tier-3/videos/walking-through-the-bamboo.mp4",
+   "bucket": "collider-themes",
+   "file": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\zen-bamboo-forest-moewalls-com.mp4",
+   "bytes": 70119431,
+   "r2Verified": true,
+   "width": 3840,
+   "height": 2160,
+   "fps": 60.0,
+   "duration": 14.0,
+   "shortSide": 2160,
+   "meetsWallpaperFloor": true,
+   "seamlessness": {
+    "status": "measured-seamless",
+    "measuredOn": "published bytes (out/zen-bamboo-forest-moewalls-com.mp4)",
+    "seamRatio": 0.15,
+    "seamRatioInterpretation": "last-frame vs first-frame difference divided by the clip's own visible change rate; < 1 means the loop point is quieter than ordinary motion",
+    "phaseScore": 0.9977,
+    "phaseShiftDx": 0,
+    "phaseShiftDy": 0,
+    "phaseInterpretation": "phase correlation of the last frame against the first; score ~1 with zero shift means the clip returns exactly to its own opening frame",
+    "motionMean": 1.06
+   },
+   "cyclicMotionRequirement": {
+    "status": "unmet-blocked",
+    "requirement": "the model must make the motion rhythmic/cyclic; every action inside the runtime must occur in multiple revolutions",
+    "why": "the Flow agent / Omni 1.2 Flash outputs were rejected on measurement (720p instead of the source 3840x2160/60fps, in-band spectral share 0.03-0.09 against the 0.10 bar, and two of three measured clips broke seamlessness at seam ratio 1.97 and 1.17 against source 0.38 and 0.07); the account then ran out of Google Flow credits, so no further model iteration was possible without spending the user's money",
+    "modelAttempts": [
+     {
+      "file": "Rewrite_this_clip_as_a_a14ffa84.mp4",
+      "w": 1280,
+      "h": 720,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.66,
+      "seamless": true,
+      "spectralRelPower": 0.0491,
+      "spectralDominance": 15.3
+     },
+     {
+      "file": "Alpenglow-Mirror.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 12.37,
+      "seamRatio": 1.97,
+      "seamless": false,
+      "spectralRelPower": 0.0401,
+      "spectralDominance": 4.16
+     },
+     {
+      "file": "Morning-Mist-Pine-Valley.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.07,
+      "seamless": true,
+      "spectralRelPower": 0.0655,
+      "spectralDominance": 26.55
+     },
+     {
+      "file": "Neon-Megalopolis-Dusk.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 9.19,
+      "seamRatio": 1.17,
+      "seamless": false,
+      "spectralRelPower": 0.0299,
+      "spectralDominance": 2.89
+     }
+    ],
+    "bandArgmaxCyclicFlag": {
+     "value": false,
+     "meaning": "noise-sensitive indicator only - the band argmax locks onto grain peaks, so it is NOT evidence that the motion is cyclic and is not used to claim the requirement is met"
+    },
+    "localAlternativeBuilt": {
+     "method": "uniform 2x speed-up (setpts=0.5*PTS) + 4x bit-exact tile (concat demuxer, -c copy)",
+     "builtSeamRatio": 0.13,
+     "builtTileAutocorr": 0.6434,
+     "builtTileDominance": 2.06,
+     "published": false,
+     "whyNotPublished": "it is not model-generated; the tile repeats the source's own seam error 4x per runtime instead of removing it; it doubles the camera pace; it inflates the payload 3-4x (up to 380 MB for one object). Kept on disk and available on request."
+    }
+   }
+  },
+  {
+   "slug": "windows-on-a-winter-night",
+   "name": "Windows on a Winter Night",
+   "nameStyle": "description",
+   "kind": "video",
+   "tags": [
+    "gothic window",
+    "snowfall",
+    "winter night",
+    "atmospheric wallpaper"
+   ],
+   "score": 8.8,
+   "tier": 3,
+   "tierLabel": "Tier 3 - Good (8.5 - 8.9)",
+   "category": "Category - Architecture & City",
+   "source": "winter-night-gothic-castle-moewalls-com.mp4",
+   "previousName": "Windows on a Winter Night",
+   "previousSlug": "windows-on-a-winter-night",
+   "key": "tier-3/videos/windows-on-a-winter-night.mp4",
+   "bucket": "collider-themes",
+   "file": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\winter-night-gothic-castle-moewalls-com.mp4",
+   "bytes": 73299976,
+   "r2Verified": true,
+   "width": 3840,
+   "height": 2160,
+   "fps": 60.0,
+   "duration": 15.0,
+   "shortSide": 2160,
+   "meetsWallpaperFloor": true,
+   "seamlessness": {
+    "status": "measured-seamless",
+    "measuredOn": "published bytes (out/winter-night-gothic-castle-moewalls-com.mp4)",
+    "seamRatio": 0.12,
+    "seamRatioInterpretation": "last-frame vs first-frame difference divided by the clip's own visible change rate; < 1 means the loop point is quieter than ordinary motion",
+    "phaseScore": 0.9944,
+    "phaseShiftDx": 0,
+    "phaseShiftDy": 0,
+    "phaseInterpretation": "phase correlation of the last frame against the first; score ~1 with zero shift means the clip returns exactly to its own opening frame",
+    "motionMean": 0.762
+   },
+   "cyclicMotionRequirement": {
+    "status": "unmet-blocked",
+    "requirement": "the model must make the motion rhythmic/cyclic; every action inside the runtime must occur in multiple revolutions",
+    "why": "the Flow agent / Omni 1.2 Flash outputs were rejected on measurement (720p instead of the source 3840x2160/60fps, in-band spectral share 0.03-0.09 against the 0.10 bar, and two of three measured clips broke seamlessness at seam ratio 1.97 and 1.17 against source 0.38 and 0.07); the account then ran out of Google Flow credits, so no further model iteration was possible without spending the user's money",
+    "modelAttempts": [
+     {
+      "file": "Rewrite_this_clip_as_a_a14ffa84.mp4",
+      "w": 1280,
+      "h": 720,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.66,
+      "seamless": true,
+      "spectralRelPower": 0.0491,
+      "spectralDominance": 15.3
+     },
+     {
+      "file": "Alpenglow-Mirror.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 12.37,
+      "seamRatio": 1.97,
+      "seamless": false,
+      "spectralRelPower": 0.0401,
+      "spectralDominance": 4.16
+     },
+     {
+      "file": "Morning-Mist-Pine-Valley.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.07,
+      "seamless": true,
+      "spectralRelPower": 0.0655,
+      "spectralDominance": 26.55
+     },
+     {
+      "file": "Neon-Megalopolis-Dusk.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 9.19,
+      "seamRatio": 1.17,
+      "seamless": false,
+      "spectralRelPower": 0.0299,
+      "spectralDominance": 2.89
+     }
+    ],
+    "bandArgmaxCyclicFlag": {
+     "value": false,
+     "meaning": "noise-sensitive indicator only - the band argmax locks onto grain peaks, so it is NOT evidence that the motion is cyclic and is not used to claim the requirement is met"
+    },
+    "localAlternativeBuilt": {
+     "method": "uniform 2x speed-up (setpts=0.5*PTS) + 4x bit-exact tile (concat demuxer, -c copy)",
+     "builtSeamRatio": 0.12,
+     "builtTileAutocorr": 0.811,
+     "builtTileDominance": 1.83,
+     "published": false,
+     "whyNotPublished": "it is not model-generated; the tile repeats the source's own seam error 4x per runtime instead of removing it; it doubles the camera pace; it inflates the payload 3-4x (up to 380 MB for one object). Kept on disk and available on request."
+    }
+   }
+  },
+  {
+   "slug": "nightfall-in-the-gorge",
+   "name": "Nightfall in the Gorge",
+   "nameStyle": "description",
+   "kind": "video",
+   "tags": [
+    "stormy river",
+    "dark forest",
+    "night rain",
+    "moody wallpaper"
+   ],
+   "score": 8.5,
+   "tier": 3,
+   "tierLabel": "Tier 3 - Good (8.5 - 8.9)",
+   "category": "Category - Nature & Landscapes",
+   "source": "the-dark-river-forest-moewalls-com.mp4",
+   "previousName": "Nightfall in the Gorge",
+   "previousSlug": "nightfall-in-the-gorge",
+   "key": "tier-3/videos/nightfall-in-the-gorge.mp4",
+   "bucket": "collider-themes",
+   "file": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\the-dark-river-forest-moewalls-com.mp4",
+   "bytes": 78795426,
+   "r2Verified": true,
+   "width": 3840,
+   "height": 2160,
+   "fps": 60.0,
+   "duration": 15.72,
+   "shortSide": 2160,
+   "meetsWallpaperFloor": true,
+   "seamlessness": {
+    "status": "measured-seamless",
+    "measuredOn": "published bytes (out/the-dark-river-forest-moewalls-com.mp4)",
+    "seamRatio": 0.1,
+    "seamRatioInterpretation": "last-frame vs first-frame difference divided by the clip's own visible change rate; < 1 means the loop point is quieter than ordinary motion",
+    "phaseScore": 0.9997,
+    "phaseShiftDx": 0,
+    "phaseShiftDy": 0,
+    "phaseInterpretation": "phase correlation of the last frame against the first; score ~1 with zero shift means the clip returns exactly to its own opening frame",
+    "motionMean": 0.348
+   },
+   "cyclicMotionRequirement": {
+    "status": "unmet-blocked",
+    "requirement": "the model must make the motion rhythmic/cyclic; every action inside the runtime must occur in multiple revolutions",
+    "why": "the Flow agent / Omni 1.2 Flash outputs were rejected on measurement (720p instead of the source 3840x2160/60fps, in-band spectral share 0.03-0.09 against the 0.10 bar, and two of three measured clips broke seamlessness at seam ratio 1.97 and 1.17 against source 0.38 and 0.07); the account then ran out of Google Flow credits, so no further model iteration was possible without spending the user's money",
+    "modelAttempts": [
+     {
+      "file": "Rewrite_this_clip_as_a_a14ffa84.mp4",
+      "w": 1280,
+      "h": 720,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.66,
+      "seamless": true,
+      "spectralRelPower": 0.0491,
+      "spectralDominance": 15.3
+     },
+     {
+      "file": "Alpenglow-Mirror.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 12.37,
+      "seamRatio": 1.97,
+      "seamless": false,
+      "spectralRelPower": 0.0401,
+      "spectralDominance": 4.16
+     },
+     {
+      "file": "Morning-Mist-Pine-Valley.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 15.04,
+      "seamRatio": 0.07,
+      "seamless": true,
+      "spectralRelPower": 0.0655,
+      "spectralDominance": 26.55
+     },
+     {
+      "file": "Neon-Megalopolis-Dusk.mp4",
+      "w": 2560,
+      "h": 1440,
+      "fps": 24.0,
+      "dur": 9.19,
+      "seamRatio": 1.17,
+      "seamless": false,
+      "spectralRelPower": 0.0299,
+      "spectralDominance": 2.89
+     }
+    ],
+    "bandArgmaxCyclicFlag": {
+     "value": false,
+     "meaning": "noise-sensitive indicator only - the band argmax locks onto grain peaks, so it is NOT evidence that the motion is cyclic and is not used to claim the requirement is met"
+    },
+    "localAlternativeBuilt": {
+     "method": "uniform 2x speed-up (setpts=0.5*PTS) + 4x bit-exact tile (concat demuxer, -c copy)",
+     "builtSeamRatio": 0.09,
+     "builtTileAutocorr": 0.8377,
+     "builtTileDominance": 4.93,
+     "published": false,
+     "whyNotPublished": "it is not model-generated; the tile repeats the source's own seam error 4x per runtime instead of removing it; it doubles the camera pace; it inflates the payload 3-4x (up to 380 MB for one object). Kept on disk and available on request."
+    }
+   }
+  },
+  {
+   "slug": "cathedral-of-moss",
+   "name": "Cathedral of Moss",
+   "nameStyle": "description",
+   "kind": "image",
+   "tags": [
+    "old-growth forest",
+    "moss-draped trunks",
+    "god rays",
+    "verdant"
+   ],
+   "score": 9.3,
+   "tier": 2,
+   "tierLabel": "Tier 2 - Great (9.0 - 9.4)",
+   "category": "Category - Nature & Landscapes",
+   "source": "hoh_2K_1440x2560.png",
+   "previousName": "Cathedral of Moss",
+   "previousSlug": "cathedral-of-moss",
+   "key": "tier-2/images/cathedral-of-moss.jpg",
+   "bucket": "collider-themes",
+   "file": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\hoh_2K_1440x2560.jpg",
+   "bytes": 1242362,
+   "r2Verified": true,
+   "cleanup": "PNG -> JPEG q93 4:4:4, no subsampling; pixels otherwise identical to source (automatic spot repair was rejected on evidence: it masked real highlights and raised chroma noise)",
+   "cleanupNote": "the small bright dot near [630,1020] is a mist highlight inside a smooth gradient (grey ramps 108 -> 180 across ~10 px), not a dust speck; filling it would leave a dark dot, so it is left in place and documented rather than removed"
+  },
+  {
+   "slug": "menorca-cove",
+   "name": "Menorca Cove",
+   "nameStyle": "proper noun",
+   "kind": "image",
+   "tags": [
+    "turquoise cove",
+    "mediterranean",
+    "pine bough",
+    "clear water"
+   ],
+   "score": 9.1,
+   "tier": 2,
+   "tierLabel": "Tier 2 - Great (9.0 - 9.4)",
+   "category": "Category - Nature & Landscapes",
+   "source": "menorca_2K_1440x2560.png",
+   "previousName": "Menorca Cove",
+   "previousSlug": "menorca-cove",
+   "key": "tier-2/images/menorca-cove.jpg",
+   "bucket": "collider-themes",
+   "file": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\menorca_2K_1440x2560.jpg",
+   "bytes": 1403232,
+   "r2Verified": true,
+   "cleanup": "PNG -> JPEG q93 4:4:4, no subsampling; pixels otherwise identical to source (automatic spot repair was rejected on evidence: it masked real highlights and raised chroma noise)",
+   "cleanupNote": "the small bright dot near [630,1020] is a mist highlight inside a smooth gradient (grey ramps 108 -> 180 across ~10 px), not a dust speck; filling it would leave a dark dot, so it is left in place and documented rather than removed"
+  },
+  {
+   "slug": "milford-sound-in-rain",
+   "name": "Milford Sound in Rain",
+   "nameStyle": "proper noun",
+   "kind": "image",
+   "tags": [
+    "fiord",
+    "waterfalls",
+    "rain",
+    "moody"
+   ],
+   "score": 8.8,
+   "tier": 3,
+   "tierLabel": "Tier 3 - Good (8.5 - 8.9)",
+   "category": "Category - Nature & Landscapes",
+   "source": "milford_2K_1440x2560.png",
+   "previousName": "Rainfall in Milford",
+   "previousSlug": "rainfall-in-milford",
+   "key": "tier-3/images/milford-sound-in-rain.jpg",
+   "bucket": "collider-themes",
+   "file": "C:\\Users\\D\\mavis-outlier\\dev\\mavis-flow-curate\\out\\milford_2K_1440x2560.jpg",
+   "bytes": 636172,
+   "r2Verified": true,
+   "cleanup": "PNG -> JPEG q93 4:4:4, no subsampling; pixels otherwise identical to source (automatic spot repair was rejected on evidence: it masked real highlights and raised chroma noise)",
+   "cleanupNote": "the small bright dot near [630,1020] is a mist highlight inside a smooth gradient (grey ramps 108 -> 180 across ~10 px), not a dust speck; filling it would leave a dark dot, so it is left in place and documented rather than removed"
+  }
+ ],
+ "loopProvenance": {
+  "requirement": "videos must loop seamlessly with rhythmic/cyclic motion; every action inside the runtime must occur in multiple revolutions so looping is managed internally and then extended naturally",
+  "seamlessness": {
+   "status": "met-by-source",
+   "how": "measured on the exact published bytes for all 14 videos: seam_ratio 0.07-0.38, phase_score >= 0.9919, phase shift (0,0) - every clip returns to its own opening frame (phase score >= 0.9919, zero phase shift), i.e. each source is already a closed loop",
+   "verifiedBy": "loopmetrics2.py run over out/*.mp4 (the published bytes), not over raw/"
+  },
+  "cyclicMotion": {
+   "status": "unmet-blocked",
+   "modelRoute": {
+    "attempted": true,
+    "how": "Google Flow in-project agent, per-clip edit box (model family Omni 1.2 Flash), explicit cyclic + extension instructions per clip",
+    "result": "rejected on measurement",
+    "why": "the regenerated clips came back 720p/24fps instead of the source 3840x2160/60fps, did not measure cyclic (in-band spectral share 0.03-0.09 against the 0.10 bar), and two of the three measured broke seamlessness (seam ratio 1.97 and 1.17 against the source 0.38 and 0.07)",
+    "blocker": "the account then reported \"You're running low on Google Flow credits\", and every later generation failed with the send button replaced by an error badge, so no further model iteration was possible"
+   },
+   "localAlternative": {
+    "description": "each source clip uniformly sped up 2x (setpts=0.5*PTS) and tiled 4x bit-exactly (concat demuxer, -c copy)",
+    "published": false,
+    "why": "not model-generated; the tile repeats the source's own seam error 4x per runtime instead of removing it; doubles the camera pace; 3-4x the bytes. Built and verified, available on request, deliberately not published."
+   },
+   "explicitlyNotClaimed": "no published video is described as model-cyclic, and the noise-sensitive band-argmax 'cyclic' flag is not used as evidence"
+  }
+ },
+ "renaming": {
+  "method": "renamed inside Flow via the tile overflow menu -> Rename; the R2 slugs were re-derived from the final names and the 8 pre-rename keys were deleted after the new keys were REST-verified",
+  "styleVariety": {
+   "description": 8,
+   "verb": 5,
+   "properNoun": 4
+  },
+  "verifiedAgainstFinalScan": {
+   "curatedNamesExactlyOnce": true,
+   "curatedNamesPresentOnce": 17,
+   "curatedNamesTotal": 17,
+   "previousNamesAbsent": true,
+   "previousNameCounts": {
+    "Moonrise Tide": 0,
+    "Blue Flame Nebula": 0,
+    "Amber Alley Nights": 0,
+    "Comet Over the Meadow": 0,
+    "Blue Flame Column": 0,
+    "Morning Mist, Pine Valley": 0,
+    "Emerald Tunnel": 0,
+    "Rainfall in Milford": 0
+   },
+   "scannedAt": "2026-12-02T20:36:29.307Z"
+  }
+ },
+ "flowSideDivergences": [
+  {
+   "asset": "Sunbeams Through the Pines",
+   "note": "Flow's copy was trimmed 15.27s -> 15.04s in-project by the Trim automatically control, the only way Flow unlocks the per-clip edit box for a clip longer than 15s; the published R2 asset is the untrimmed source, so Flow and R2 differ by that trim"
+  }
+ ],
+ "imageCleanup": {
+  "decision": "no automatic spot repair shipped; every repair candidate was measured and rejected",
+  "reason": "v2 masked 11,246 px in hoh and 31,150 px in menorca that were legitimate moss highlights and sun glitter, and raised chroma noise 0.53 -> 1.34; v5 masked 0.8-1.6% of every frame; v7 removed 12 real specks in milford and filled them with the warm local median, leaving visible tan dots in a blue-grey sky",
+  "delivered": "PNG -> JPEG q93, 4:4:4, no subsampling; pixels otherwise identical to the source",
+  "finalStrictScan": {
+   "method": "isolated-outlier detector on the PNG sources, both polarities: candidate = >=22 grey levels from the median of its 8 neighbours, a local extremum in its 3x3, a connected component of <=8 px, and a flat surrounding neighbourhood (ring MAD <=6)",
+   "milford": {
+    "brightCandidates": 75,
+    "darkCandidates": 6,
+    "brightInFlat": 0,
+    "darkInFlat": 0
+   },
+   "hoh": {
+    "brightCandidates": 1710,
+    "darkCandidates": 328,
+    "brightInFlat": 3,
+    "darkInFlat": 0
+   },
+   "menorca": {
+    "brightCandidates": 4122,
+    "darkCandidates": 3783,
+    "brightInFlat": 2,
+    "darkInFlat": 1
+   },
+   "pixelsInFlatNeighbourhood": 6,
+   "conclusion": "6 single pixels sit in flat neighbourhoods (3 bright in hoh, 2 bright and 1 dark in menorca); inspected visually they are pixels inside moss and sand texture, i.e. real content rather than blemishes. No isolated compression speck in any of the three images qualifies for removal."
+  },
+  "videoCleanup": "faststart remux, stream copied, no re-encode; pixels untouched; no blemish removal attempted on the video sources"
+ },
+ "trash": {
+  "proposalFile": "docs/TRASH_PROPOSAL.md",
+  "method": "duplicate copies identified by identical Flow tile labels; every copy moved with the tile's own 'Move to trash' action (Flow Trash, recoverable - nothing was permanently deleted)",
+  "before": {
+   "tiles": 444,
+   "labels": 395,
+   "duplicateGroups": 48,
+   "duplicateTiles": 97,
+   "note": "baseline scan taken after one earlier validation removal (the original library scan showed 446 tiles)"
+  },
+  "after": {
+   "tiles": 395,
+   "labels": 395,
+   "duplicateGroups": 0,
+   "duplicateTiles": 0
+  },
+  "tilesRemoved": 49,
+  "duplicateGroupsRemaining": 0,
+  "labelsStillDuplicated": [],
+  "keepersMissing": [],
+  "allFormerlyDuplicatedLabelsSingleTile": true,
+  "allKeepersPresent": true,
+  "perGroup": [
+   {
+    "label": "Morning Mist, Pine Valley",
+    "before": 2,
+    "after": 0,
+    "expectedAfter": 0,
+    "keeperKept": true,
+    "keeper": null
+   },
+   {
+    "label": "ferrari-f40-night-drive-moewalls-com",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "12c07251"
+   },
+   {
+    "label": "ursa-major-ursa-minor-constellations.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "91660ce0"
+   },
+   {
+    "label": "spaceship-interior-with-view-planet-earth-3d-rendering.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "90003731"
+   },
+   {
+    "label": "milky-way.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "c0255b01"
+   },
+   {
+    "label": "sachin-khadka-TQO-r1-fdHc-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "3453490d"
+   },
+   {
+    "label": "puscas-adryan-OrSXmPEwqnc-unsplash.jpg",
+    "before": 3,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "907ffb84"
+   },
+   {
+    "label": "stunning-spiral-galaxy-vastness-space.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "727f99f0"
+   },
+   {
+    "label": "cosmic-nebula-space-background (2) - Copy - Copy.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "1958f8c8"
+   },
+   {
+    "label": "cosmic-nebula-space-background (1) - Copy - Copy.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "b2798178"
+   },
+   {
+    "label": "backdrop-stars-space-shiny-stars-may-be-seen-gradient-sky-night - Copy - Copy.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "dbf4660e"
+   },
+   {
+    "label": "a-chan_l-PCFSUVvrS6E-unsplash - Copy (2) - Copy.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "a337b7b8"
+   },
+   {
+    "label": "mak-WA9NI75iqlY-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "9c0a801c"
+   },
+   {
+    "label": "ashish-kumar-senapati-GnNYd0pfSoM-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "bb8ac294"
+   },
+   {
+    "label": "lu-ISv2fl07LyE-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "c26d70fd"
+   },
+   {
+    "label": "zhu-hongzhi-6HzJtgAbZgU-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "3605a11b"
+   },
+   {
+    "label": "tuna-ekici-0xySZZ8OK1o-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "c5b8d460"
+   },
+   {
+    "label": "sangam-sharma-cLJ0JngB4ts-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "414b630"
+   },
+   {
+    "label": "tim-oun-AakdaaDPLww-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "7218dcdc"
+   },
+   {
+    "label": "sangam-sharma-cLJ0JngB4ts-unsplash (1).jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "fea72860"
+   },
+   {
+    "label": "osman-icli-Mz5lK95oMHU-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "b333eafc"
+   },
+   {
+    "label": "sachin-khadka-TQO-r1-fdHc-unsplash (1).jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "72a5f260"
+   },
+   {
+    "label": "mario-canino-tMz6oeQ-X8Q-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "ee0d7c28"
+   },
+   {
+    "label": "sachin-khadka-7L2-sf19x78-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "6ba22038"
+   },
+   {
+    "label": "magnific_uploadreference_p8qtsE6ehw.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "d3322b4"
+   },
+   {
+    "label": "karsten-winegeart-_nVZCbYefrc-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "f72d4834"
+   },
+   {
+    "label": "queensland-australia-GicW29bfXYM-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "612b1318"
+   },
+   {
+    "label": "max-omen-R-CoXmMrWFk-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "17d9cd63"
+   },
+   {
+    "label": "mche-lee-gPGYhrbisXc-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "23811469"
+   },
+   {
+    "label": "the-metropolitan-museum-of-art-CZy5qMP6X7A-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "1f2ca7ac"
+   },
+   {
+    "label": "maciej-marko-z3d17lcC3Eo-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "8677bd0"
+   },
+   {
+    "label": "xy-yew-t8qOBhI198g-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "d2b8fa74"
+   },
+   {
+    "label": "valentin-lacoste-zclu21pUkQ4-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "892ca600"
+   },
+   {
+    "label": "kane-taylor-ex8adIIqwvM-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "5021fc3c"
+   },
+   {
+    "label": "rodrigo-kugnharski-V9UpOTGFOtA-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "47974daa"
+   },
+   {
+    "label": "GettyImages-1216668776",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "4e709851"
+   },
+   {
+    "label": "liam-pozz-yjmJBkKn26k-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "f48ad054"
+   },
+   {
+    "label": "spencer-watson-dEOC8M_lmxI-unsplash.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "c3b5eb94"
+   },
+   {
+    "label": "galaxy-night-landscape.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "84512c3c"
+   },
+   {
+    "label": "galaxy-deep-space-image-science-fiction-fantasy-high-resolution-ideal-wallpaper-print-elements-this-image-furnished-by-nasa - Copy.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "3a73eb8"
+   },
+   {
+    "label": "fatih-berat-orer-QXUmmF0rHWc-unsplash - Copy.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "b479cb33"
+   },
+   {
+    "label": "gatis-marcinkevics-a5uptAdUmjE-unsplash - Copy.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "542aedf8"
+   },
+   {
+    "label": "francesco-ungaro-1sW4bAPd2-A-unsplash - Copy.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "f95f2534"
+   },
+   {
+    "label": "cr-IG1yO9YDkqU-unsplash - Copy.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "3a7bc0e8"
+   },
+   {
+    "label": "francesco-ungaro-tKEyKVRxOwc-unsplash - Copy.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "ec1a43a0"
+   },
+   {
+    "label": "douglas-schneiders-LmOCyhsPMfg-unsplash - Copy.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "3c2b7670"
+   },
+   {
+    "label": "francesco-ungaro-kdBTa-E6RFU-unsplash - Copy.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "3031a724"
+   },
+   {
+    "label": "chuttersnap-Xl_aoOpoR9A-unsplash - Copy.jpg",
+    "before": 2,
+    "after": 1,
+    "expectedAfter": 1,
+    "keeperKept": true,
+    "keeper": "4cc86bd8"
+   }
+  ],
+  "note": "removal counts come from the before/after library scans, not from per-action flags"
+ }
+}

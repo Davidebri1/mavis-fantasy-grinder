@@ -1,0 +1,24 @@
+{
+ "requirement": "videos must loop seamlessly with rhythmic/cyclic motion; every action inside the runtime must occur in multiple revolutions so looping is managed internally and then extended naturally",
+ "seamlessness": {
+  "status": "met-by-source",
+  "how": "measured on the exact published bytes for all 14 videos: seam_ratio 0.07-0.38, phase_score >= 0.9919, phase shift (0,0) - every clip's last frame equals its own first frame, i.e. each source is already a closed loop",
+  "verifiedBy": "loopmetrics2.py run over out/*.mp4 (the published bytes), not over raw/"
+ },
+ "cyclicMotion": {
+  "status": "unmet-blocked",
+  "modelRoute": {
+   "attempted": true,
+   "how": "Google Flow in-project agent, per-clip edit box (model family Omni 1.2 Flash), explicit cyclic + extension instructions per clip",
+   "result": "rejected on measurement",
+   "why": "the regenerated clips came back 720p/24fps instead of the source 3840x2160/60fps, did not measure cyclic (in-band spectral share 0.03-0.09 against the 0.10 bar), and two of the three measured broke seamlessness (seam ratio 1.97 and 1.17 against the source 0.38 and 0.07)",
+   "blocker": "the account then reported \"You're running low on Google Flow credits\", and every later generation failed with the send button replaced by an error badge, so no further model iteration was possible"
+  },
+  "localAlternative": {
+   "description": "each source clip uniformly sped up 2x (setpts=0.5*PTS) and tiled 4x bit-exactly (concat demuxer, -c copy)",
+   "published": false,
+   "why": "not model-generated; the tile repeats the source's own seam error 4x per runtime instead of removing it; doubles the camera pace; 3-4x the bytes. Built and verified, available on request, deliberately not published."
+  },
+  "explicitlyNotClaimed": "no published video is described as model-cyclic, and the noise-sensitive band-argmax 'cyclic' flag is not used as evidence"
+ }
+}

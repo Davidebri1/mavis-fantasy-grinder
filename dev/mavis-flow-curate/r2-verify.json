@@ -1,0 +1,32 @@
+{
+ "verifiedAt": "2026-12-02T20:38:39.549402+00:00",
+ "bucket": "collider-themes",
+ "objectCount": 17,
+ "totalBytes": 807863320,
+ "byKey": {
+  "tier-2/images/cathedral-of-moss.jpg": 1242362,
+  "tier-2/images/menorca-cove.jpg": 1403232,
+  "tier-2/videos/alpenglow-mirror.mp4": 16838447,
+  "tier-2/videos/drifting-through-the-pine-valley.mp4": 76476504,
+  "tier-2/videos/neon-megalopolis-dusk.mp4": 45087562,
+  "tier-3/images/milford-sound-in-rain.jpg": 636172,
+  "tier-3/videos/gokus-ultra-instinct.mp4": 66189047,
+  "tier-3/videos/nightfall-in-the-gorge.mp4": 78795426,
+  "tier-3/videos/one-lit-window.mp4": 84061990,
+  "tier-3/videos/sunbeams-through-the-pines.mp4": 78117860,
+  "tier-3/videos/waiting-for-the-comet.mp4": 23100586,
+  "tier-3/videos/walking-through-the-bamboo.mp4": 70119431,
+  "tier-3/videos/windows-on-a-winter-night.mp4": 73299976,
+  "tier-4/videos/cat-on-the-windowsill.mp4": 52709763,
+  "tier-4/videos/flaring-in-blue-flame.mp4": 65153208,
+  "tier-4/videos/moonrise-over-the-milky-way.mp4": 35859239,
+  "tier-4/videos/striding-down-the-red-alley.mp4": 38772515
+ },
+ "expectedCount": 17,
+ "missing": [],
+ "unexpected": [],
+ "sizeMismatch": [],
+ "allExpectedPresent": true,
+ "noUnexpectedKeys": true,
+ "sizesMatch": true
+}

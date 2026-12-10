@@ -1,0 +1,452 @@
+[
+ {
+  "label": "Morning Mist, Pine Valley",
+  "h": "bfa8dba0",
+  "o": 1,
+  "keeper": null,
+  "grp": 2,
+  "idx": 17,
+  "reason": "stale-name copy of curated asset 'Drifting Through the Pine Valley'"
+ },
+ {
+  "label": "Morning Mist, Pine Valley",
+  "h": "c98757ac",
+  "o": 2,
+  "keeper": null,
+  "grp": 2,
+  "idx": 18,
+  "reason": "stale-name copy of curated asset 'Drifting Through the Pine Valley'"
+ },
+ {
+  "label": "ferrari-f40-night-drive-moewalls-com",
+  "h": "8d67a854",
+  "o": 2,
+  "keeper": "12c07251",
+  "grp": 2,
+  "idx": 32,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "ursa-major-ursa-minor-constellations.jpg",
+  "h": "f016e16",
+  "o": 2,
+  "keeper": "91660ce0",
+  "grp": 2,
+  "idx": 48,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "spaceship-interior-with-view-planet-earth-3d-rendering.jpg",
+  "h": "a2fc6372",
+  "o": 2,
+  "keeper": "90003731",
+  "grp": 2,
+  "idx": 76,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "milky-way.jpg",
+  "h": "7ab9154b",
+  "o": 2,
+  "keeper": "c0255b01",
+  "grp": 2,
+  "idx": 108,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "sachin-khadka-TQO-r1-fdHc-unsplash.jpg",
+  "h": "e918ad5c",
+  "o": 2,
+  "keeper": "3453490d",
+  "grp": 2,
+  "idx": 183,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "puscas-adryan-OrSXmPEwqnc-unsplash.jpg",
+  "h": "21b9b2bc",
+  "o": 2,
+  "keeper": "907ffb84",
+  "grp": 3,
+  "idx": 194,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "stunning-spiral-galaxy-vastness-space.jpg",
+  "h": "ea1c6fb",
+  "o": 2,
+  "keeper": "727f99f0",
+  "grp": 2,
+  "idx": 196,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "cosmic-nebula-space-background (2) - Copy - Copy.jpg",
+  "h": "88bd647c",
+  "o": 2,
+  "keeper": "1958f8c8",
+  "grp": 2,
+  "idx": 203,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "cosmic-nebula-space-background (1) - Copy - Copy.jpg",
+  "h": "54b63860",
+  "o": 2,
+  "keeper": "b2798178",
+  "grp": 2,
+  "idx": 205,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "backdrop-stars-space-shiny-stars-may-be-seen-gradient-sky-night - Copy - Copy.jpg",
+  "h": "d4503db0",
+  "o": 2,
+  "keeper": "dbf4660e",
+  "grp": 2,
+  "idx": 237,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "a-chan_l-PCFSUVvrS6E-unsplash - Copy (2) - Copy.jpg",
+  "h": "9abc5af1",
+  "o": 2,
+  "keeper": "a337b7b8",
+  "grp": 2,
+  "idx": 245,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "mak-WA9NI75iqlY-unsplash.jpg",
+  "h": "dc897cb8",
+  "o": 2,
+  "keeper": "9c0a801c",
+  "grp": 2,
+  "idx": 282,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "ashish-kumar-senapati-GnNYd0pfSoM-unsplash.jpg",
+  "h": "4aaac34f",
+  "o": 2,
+  "keeper": "bb8ac294",
+  "grp": 2,
+  "idx": 284,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "lu-ISv2fl07LyE-unsplash.jpg",
+  "h": "290e7a28",
+  "o": 2,
+  "keeper": "c26d70fd",
+  "grp": 2,
+  "idx": 290,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "zhu-hongzhi-6HzJtgAbZgU-unsplash.jpg",
+  "h": "1b9819d0",
+  "o": 2,
+  "keeper": "3605a11b",
+  "grp": 2,
+  "idx": 291,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "tuna-ekici-0xySZZ8OK1o-unsplash.jpg",
+  "h": "4edf4c3c",
+  "o": 2,
+  "keeper": "c5b8d460",
+  "grp": 2,
+  "idx": 292,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "sangam-sharma-cLJ0JngB4ts-unsplash.jpg",
+  "h": "61c3ce01",
+  "o": 2,
+  "keeper": "414b630",
+  "grp": 2,
+  "idx": 293,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "tim-oun-AakdaaDPLww-unsplash.jpg",
+  "h": "88e27f54",
+  "o": 2,
+  "keeper": "7218dcdc",
+  "grp": 2,
+  "idx": 294,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "sangam-sharma-cLJ0JngB4ts-unsplash (1).jpg",
+  "h": "e9a725ac",
+  "o": 2,
+  "keeper": "fea72860",
+  "grp": 2,
+  "idx": 295,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "osman-icli-Mz5lK95oMHU-unsplash.jpg",
+  "h": "13f63a1c",
+  "o": 2,
+  "keeper": "b333eafc",
+  "grp": 2,
+  "idx": 296,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "sachin-khadka-TQO-r1-fdHc-unsplash (1).jpg",
+  "h": "bfcf2680",
+  "o": 2,
+  "keeper": "72a5f260",
+  "grp": 2,
+  "idx": 297,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "mario-canino-tMz6oeQ-X8Q-unsplash.jpg",
+  "h": "24499450",
+  "o": 2,
+  "keeper": "ee0d7c28",
+  "grp": 2,
+  "idx": 299,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "puscas-adryan-OrSXmPEwqnc-unsplash.jpg",
+  "h": "e45ffbcc",
+  "o": 3,
+  "keeper": "907ffb84",
+  "grp": 3,
+  "idx": 300,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "sachin-khadka-7L2-sf19x78-unsplash.jpg",
+  "h": "dbc67f90",
+  "o": 2,
+  "keeper": "6ba22038",
+  "grp": 2,
+  "idx": 301,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "magnific_uploadreference_p8qtsE6ehw.jpg",
+  "h": "52b5d77e",
+  "o": 2,
+  "keeper": "d3322b4",
+  "grp": 2,
+  "idx": 305,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "karsten-winegeart-_nVZCbYefrc-unsplash.jpg",
+  "h": "24c7d63f",
+  "o": 2,
+  "keeper": "f72d4834",
+  "grp": 2,
+  "idx": 307,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "queensland-australia-GicW29bfXYM-unsplash.jpg",
+  "h": "5fcb47c7",
+  "o": 2,
+  "keeper": "612b1318",
+  "grp": 2,
+  "idx": 309,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "max-omen-R-CoXmMrWFk-unsplash.jpg",
+  "h": "75016e0",
+  "o": 2,
+  "keeper": "17d9cd63",
+  "grp": 2,
+  "idx": 310,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "mche-lee-gPGYhrbisXc-unsplash.jpg",
+  "h": "66670f48",
+  "o": 2,
+  "keeper": "23811469",
+  "grp": 2,
+  "idx": 313,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "the-metropolitan-museum-of-art-CZy5qMP6X7A-unsplash.jpg",
+  "h": "692c4d74",
+  "o": 2,
+  "keeper": "1f2ca7ac",
+  "grp": 2,
+  "idx": 314,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "maciej-marko-z3d17lcC3Eo-unsplash.jpg",
+  "h": "5a1e2c8e",
+  "o": 2,
+  "keeper": "8677bd0",
+  "grp": 2,
+  "idx": 316,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "xy-yew-t8qOBhI198g-unsplash.jpg",
+  "h": "a171363c",
+  "o": 2,
+  "keeper": "d2b8fa74",
+  "grp": 2,
+  "idx": 321,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "valentin-lacoste-zclu21pUkQ4-unsplash.jpg",
+  "h": "5a984304",
+  "o": 2,
+  "keeper": "892ca600",
+  "grp": 2,
+  "idx": 323,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "kane-taylor-ex8adIIqwvM-unsplash.jpg",
+  "h": "e6f2a0f0",
+  "o": 2,
+  "keeper": "5021fc3c",
+  "grp": 2,
+  "idx": 324,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "rodrigo-kugnharski-V9UpOTGFOtA-unsplash.jpg",
+  "h": "75c5b040",
+  "o": 2,
+  "keeper": "47974daa",
+  "grp": 2,
+  "idx": 329,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "GettyImages-1216668776",
+  "h": "44fa4f7f",
+  "o": 2,
+  "keeper": "4e709851",
+  "grp": 2,
+  "idx": 330,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "liam-pozz-yjmJBkKn26k-unsplash.jpg",
+  "h": "71e28da0",
+  "o": 2,
+  "keeper": "f48ad054",
+  "grp": 2,
+  "idx": 333,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "spencer-watson-dEOC8M_lmxI-unsplash.jpg",
+  "h": "946f3658",
+  "o": 2,
+  "keeper": "c3b5eb94",
+  "grp": 2,
+  "idx": 335,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "galaxy-night-landscape.jpg",
+  "h": "cbc1f48c",
+  "o": 2,
+  "keeper": "84512c3c",
+  "grp": 2,
+  "idx": 337,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "galaxy-deep-space-image-science-fiction-fantasy-high-resolution-ideal-wallpaper-print-elements-this-image-furnished-by-nasa - Copy.jpg",
+  "h": "db2cb3d8",
+  "o": 2,
+  "keeper": "3a73eb8",
+  "grp": 2,
+  "idx": 338,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "fatih-berat-orer-QXUmmF0rHWc-unsplash - Copy.jpg",
+  "h": "6126e688",
+  "o": 2,
+  "keeper": "b479cb33",
+  "grp": 2,
+  "idx": 341,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "gatis-marcinkevics-a5uptAdUmjE-unsplash - Copy.jpg",
+  "h": "efcdd878",
+  "o": 2,
+  "keeper": "542aedf8",
+  "grp": 2,
+  "idx": 342,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "francesco-ungaro-1sW4bAPd2-A-unsplash - Copy.jpg",
+  "h": "6fb1b154",
+  "o": 2,
+  "keeper": "f95f2534",
+  "grp": 2,
+  "idx": 345,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "cr-IG1yO9YDkqU-unsplash - Copy.jpg",
+  "h": "4fd69d88",
+  "o": 2,
+  "keeper": "3a7bc0e8",
+  "grp": 2,
+  "idx": 346,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "francesco-ungaro-tKEyKVRxOwc-unsplash - Copy.jpg",
+  "h": "e676a888",
+  "o": 2,
+  "keeper": "ec1a43a0",
+  "grp": 2,
+  "idx": 347,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "douglas-schneiders-LmOCyhsPMfg-unsplash - Copy.jpg",
+  "h": "a1df4a8d",
+  "o": 2,
+  "keeper": "3c2b7670",
+  "grp": 2,
+  "idx": 348,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "francesco-ungaro-kdBTa-E6RFU-unsplash - Copy.jpg",
+  "h": "982102d6",
+  "o": 2,
+  "keeper": "3031a724",
+  "grp": 2,
+  "idx": 349,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ },
+ {
+  "label": "chuttersnap-Xl_aoOpoR9A-unsplash - Copy.jpg",
+  "h": "ba03a890",
+  "o": 2,
+  "keeper": "4cc86bd8",
+  "grp": 2,
+  "idx": 354,
+  "reason": "duplicate copy of a same-named tile (occurrence 1 kept)"
+ }
+]
