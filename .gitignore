@@ -44,3 +44,5 @@ tmp/prd55_dump.txt
 # Scratch worktrees and one-off message files used during the closeout
 .tmp-wt-dfs/
 tools/_msg_*.txt
+# Staging copy of the published closeout report (build output)
+closeout-report/
