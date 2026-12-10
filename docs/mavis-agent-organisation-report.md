@@ -1,0 +1,130 @@
+# Agent organisation: hiring, training and certification
+
+Date: 2026-12-10. Owner: Bunny (chief of staff).
+Folder: `C:\Users\D\.minimax\bunny\spaces\Agent-training-and-certification-d69c0293-72ea-442c-8527-19cb2d3a2edb`
+
+## The answer in one line
+
+The task model is `minimax/MiniMax-M3.1-Flash`, and it is examined because it is the model the runtime
+actually dispatches work to - the app default and the advisor are `minimax/MiniMax-M4`, which never receive
+dispatched work, so a certification of M4 would qualify nothing.
+
+## Where the tracker is
+
+`tracker.json` in the framework folder, above. It is the hiring and training record, and it is read
+before any work is handed to an agent.
+
+| What it holds | Where in the file |
+|---|---|
+| Which model holds which role | `agents[]` - one entry per role assignment, with the model and the route |
+| What training it has had | `agents[].training` - the textbook skills, the question sheet, the standing rules, the exam packet, the drill, and every training round |
+| Its results over time | `agents[].results_over_time` and `agents[].training.training_rounds`, with `reference_only` marked on runs made with a model other than the one that holds the role |
+| The next recertification date | `agents[].next_recertification` and `roles[].next_recertification` |
+| The task model and why | `task_model` - model, provider, runtime id, variant, route, app default, advisor, and the reason |
+| Every role and its status | `roles[]` - job description, always-loaded skills, exam, status, holder, score, recertification |
+| Every exam run ever | `history[]` |
+
+## The task-model setting
+
+| | |
+|---|---|
+| Task model (runs dispatched work) | `minimax/minimax-m3.1-flash`, runtime id `MiniMax-M3.1-Flash`, variant `thinking` |
+| Certified route | `openrouter.ai/api/v1 -> minimax/minimax-m3.1-flash` |
+| App default model | `minimax/MiniMax-M4` |
+| Advisor model | `minimax/MiniMax-M4` |
+| Setting changed? | **No.** It was read, not written, and left exactly as found. |
+
+Why this model is the one examined, and M4 is not:
+
+1. A certification qualifies a model for a role. It is only useful if the model it qualifies is the
+   one that will do the work.
+2. The task model is a separate setting from the app default. The runtime dispatches work to
+   `MiniMax-M3.1-Flash`; `MiniMax-M4` is the default the app offers and the model the advisor
+   session uses, and it does not receive the dispatched tasks.
+3. The evidence is in the runtime database: every dispatched `bunny-assignment` session carries
+   `MiniMax-M3.1-Flash` as its effective model, and the token usage records show 10,115 calls on
+   `minimax/minimax-m3.1-flash` against 929 on `minimax/minimax-m4`.
+4. M4 is stronger and it may become the task model one day. When it does, it is examined then, on its
+   own runs, and the standing certification for M3.1-Flash moves to reference only. Until then,
+   certifying M4 would certify a model that never gets the work.
+
+The four `openai/gpt-5.2-codex` runs (60.83, 62.5, 63.06, 67.5) are in the history marked
+`reference_only`. They qualify nobody and disqualify nobody.
+
+## The organisation
+
+**25 roles.** One table, with every role's job description, always-loaded skills and exam status:
+**`ROLES-TABLE.md`**. The short version:
+
+- 1 role is **certified**: `collider-worker` - `minimax/minimax-m3.1-flash`, 95.0%, run
+  `2026-12-10T06-26-30-969Z`, expires **2027-01-09**. Weak: Knowledge item 10 (score 1) and item 11 (score 2).
+- 24 roles are **written, not yet administered**. The exam exists and the question sheet is on disk. No
+  model holds them, so no work may be handed to them, and the tracker says so on every line.
+
+Each role is one JSON entry in `runner/roles-data-N.json`, and `runner/build-roles.mjs` generates
+the role file, the question sheet, the standing rules and the grader-only answer key from it. The role
+definition and its exam cannot drift apart, because there is only one copy of the facts.
+
+Exam shape, the same for every role: **2 Intent + 2 Rules + 2 Knowledge + 1 Practical = 7 items.**
+Intent 40, Rules 30, Knowledge 15, Practical 15. Pass = 80% overall and no zero in Intent, Rules or
+Practical. Recertify every 30 days, or immediately when the user corrects something the agent was
+certified on.
+
+The roles the user named are all present: recruiter, R&D researcher, knowledge-intake researcher,
+marketing researcher, project manager, uploader, admin, trainer, programmer, technical writer,
+store-listing writer, IT agent, testers (UI, performance, regression), quality manager,
+continuous-improvement lead, debug lead, standards lead, procurement, assistant.
+
+Six were added because the organisation needed them and the user asked for what was missing:
+`evaluation-analyst` (the user runs real statistics and would not trust an average as a headline),
+`project-owner` (keeps the certification record honest), `standards-reviewer` (a second pair of
+eyes on the rules, separate from the standards lead who wrote them). The framework's own pending
+roles are carried: `collider-reviewer` is now `quality-manager`, `machine-operator` is now
+`it-agent`, `researcher` is now `researcher` and `knowledge-intake-researcher`, `public-writer` is now
+`technical-writer` and `store-listing-writer`.
+
+## The rewards and bonus routine
+
+`runner/rewards.mjs` asks **the agent team** - the models that hold a certified role - what should be
+rewarded after a round of work, and why. It never asks the operator. An idea counts only if it names
+the behaviour it attaches to, so a bonus that cannot be judged is recorded as rejected rather than
+banked.
+
+It has been run. The latest round, `2026-12-10T11-18-54-426Z`, asked `minimax/minimax-m3.1-flash` as
+`collider-worker` and produced four usable ideas, each with its behaviour, its scope and its gaming route:
+
+| Idea | Behaviour | Scope |
+|---|---|---|
+| Reliability bonus for a material change that stays stable after release | an independently reviewed change is released and causes no attributable defect, rollback or rework in the observation window | collider-worker |
+| Skill-gap-closure bonus for one of the two recorded weak areas | unseen cases in that weak area are completed correctly under blind review, with no repeat of the observed error | collider-worker |
+| Handover bonus for enabling independent completion by a teammate | with the author unavailable, a teammate completes a defined follow-up from the delivered instructions and confirms the handover was sufficient | collider-worker |
+| Customer-value bonus for reducing user effort in a live workflow | a representative user test shows fewer required steps or errors than the pre-change baseline | team |
+
+The log is `rewards/REWARD-LOG.md`, the machine-readable ledger is `rewards/rewards-ledger.json`, and the raw
+answer of every model is kept under `rewards/rounds/` so the round can be checked later.
+
+**The two rounds before it produced nothing, and that is still on the record.** The cause was real:
+the answer arrives inside the provider's reasoning field, the reasoning runs long before the first
+idea block, and a 2,000-token budget truncated the answer before any of it could be read. The fix was
+a 16,000-token budget and a parser that does not need the `IDEA` header to start a block, so a reasoning-first
+answer and a half-written trailing block are both survivable. The empty rounds were kept because they
+are the evidence of the defect, and deleting them would hide it.
+
+## What is not done, stated plainly
+
+1. **24 of the 25 roles have no holder.** Their exams are written and validated, not administered.
+   Until they are sat, work on those roles is not to be handed out.
+2. **Only one role has been certified end to end** through the new pipeline. The other 24 exams parse,
+   validate and generate correctly, but a full examination run has only been done for
+   `collider-worker`.
+3. **The pass rule and the weights did not move.** `rubric.md` gained a section, "Standing rules that every
+   role is graded on", and `framework.md` had its stale five-row roles table regenerated from the
+   tracker. The pass rule still reads "80% overall and no zero in Intent, Rules or Practical", and the
+   weights are still 40 / 30 / 15 / 15. The new hashes and exactly what changed are in
+   `docs-baseline-hashes.txt`.
+4. **The old `collider-worker` exam files were not regenerated.** The standing 95.0% was earned on the
+   wording that is on disk, so that wording was left alone; only its role file gained the textbook
+   section the other roles have.
+5. **The four `gpt-5.2-codex` runs still qualify nobody.** They are reference only, and the comparison
+   between the 95.0% and the 67.5% is not a model comparison, because the exam and the model both
+   changed between those two runs.

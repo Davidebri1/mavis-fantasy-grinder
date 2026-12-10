@@ -1,0 +1,12 @@
+﻿06:15:56  verify: waited 60s for chunks
+06:15:56  measuring expected source inventory
+06:17:49  01 tar_exit=0 entries=0 (expected 11763) bytes=0 (expected 226097364) match=False sec=3.2
+06:17:54  02 tar_exit=0 entries=0 (expected 772) bytes=0 (expected 141626744) match=False sec=5.1
+06:17:57  03 tar_exit=0 entries=0 (expected 2108) bytes=0 (expected 202750064) match=False sec=3.1
+06:18:10  04 tar_exit=0 entries=0 (expected 687) bytes=0 (expected 306940750) match=False sec=12.9
+06:18:13  05 tar_exit=0 entries=0 (expected 506) bytes=0 (expected 246042914) match=False sec=3.6
+06:18:16  06 tar_exit=0 entries=0 (expected 1516) bytes=0 (expected 235512441) match=False sec=3.2
+06:18:19  07 tar_exit=0 entries=0 (expected 331) bytes=0 (expected 354944403) match=False sec=2.8
+06:18:26  08 tar_exit=0 entries=0 (expected 736) bytes=0 (expected 86442466) match=False sec=6.9
+06:18:26  ALL CHUNKS MATCH = False
+06:18:26  VERIFY_DONE

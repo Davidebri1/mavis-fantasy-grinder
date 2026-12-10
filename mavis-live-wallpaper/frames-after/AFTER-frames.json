@@ -1,0 +1,107 @@
+{
+  "label": "AFTER",
+  "url": "http://127.0.0.1:8501",
+  "clip": {
+    "x": 0,
+    "y": 0,
+    "width": 405,
+    "height": 300
+  },
+  "whilePlaying": [
+    {
+      "file": "AFTER-running-0.png",
+      "md5": "0e3b98561147afbdca5b7aef4ec1b764",
+      "state": {
+        "paused": false,
+        "ct": 3.33,
+        "w": 2560,
+        "h": 1440
+      }
+    },
+    {
+      "file": "AFTER-running-1.png",
+      "md5": "9d473f7b235d3a14de847dce3cd7c5c7",
+      "state": {
+        "paused": false,
+        "ct": 6.09,
+        "w": 2560,
+        "h": 1440
+      }
+    },
+    {
+      "file": "AFTER-running-2.png",
+      "md5": "ad6709f941e063088dd09ead6084c0f1",
+      "state": {
+        "paused": false,
+        "ct": 8.79,
+        "w": 2560,
+        "h": 1440
+      }
+    },
+    {
+      "file": "AFTER-running-3.png",
+      "md5": "c579b0fb27a0f10ac2db55f3506ba7a9",
+      "state": {
+        "paused": false,
+        "ct": 11.49,
+        "w": 2560,
+        "h": 1440
+      }
+    }
+  ],
+  "afterBrowserPause": [
+    {
+      "file": "AFTER-afterpause-0.png",
+      "md5": "d851dec745ac649dfe7610d54592eec8",
+      "state": {
+        "paused": false,
+        "ct": 2.89,
+        "w": 2560,
+        "h": 1440
+      }
+    },
+    {
+      "file": "AFTER-afterpause-1.png",
+      "md5": "4ad5875cfd03e2b21dde28550a02f053",
+      "state": {
+        "paused": false,
+        "ct": 5.09,
+        "w": 2560,
+        "h": 1440
+      }
+    },
+    {
+      "file": "AFTER-afterpause-2.png",
+      "md5": "0ea2d173f323eb3a42ad0a4dd6fedfb7",
+      "state": {
+        "paused": false,
+        "ct": 7.34,
+        "w": 2560,
+        "h": 1440
+      }
+    },
+    {
+      "file": "AFTER-afterpause-3.png",
+      "md5": "25b22140eec8f793f6bc012e9d066789",
+      "state": {
+        "paused": false,
+        "ct": 9.54,
+        "w": 2560,
+        "h": 1440
+      }
+    },
+    {
+      "file": "AFTER-afterpause-4.png",
+      "md5": "5ae93a3ea6aaf79d1b3e9c5c40727f4e",
+      "state": {
+        "paused": false,
+        "ct": 11.8,
+        "w": 2560,
+        "h": 1440
+      }
+    }
+  ],
+  "distinctWhilePlaying": 4,
+  "distinctAfterPause": 5,
+  "verdict": "STILL MOVING after the browser paused it (5 distinct frames)"
+}

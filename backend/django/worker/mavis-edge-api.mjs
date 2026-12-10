@@ -23,7 +23,7 @@ export function buildCorsHeaders(request, env) {
   const origin = request.headers.get("Origin");
   const allowedRaw =
     env?.CORS_ALLOWED_ORIGINS ??
-    "https://mavis-fantasy-grinder.pages.dev,http://localhost:8088,http://127.0.0.1:8088,http://localhost:5173";
+    "https://outlier-dfs-optimizer.pages.dev,https://mavis-fantasy-grinder.pages.dev,http://localhost:8088,http://127.0.0.1:8088,http://localhost:5173";
   const allowed = allowedRaw
     .split(",")
     .map((s) => s.trim())
@@ -34,7 +34,7 @@ export function buildCorsHeaders(request, env) {
     if (
       allowed.includes("*") ||
       allowed.includes(origin) ||
-      origin.endsWith(".mavis-fantasy-grinder.pages.dev") ||
+      origin.endsWith(".pages.dev") ||
       origin.endsWith(".workers.dev")
     ) {
       allowOrigin = origin;
@@ -63,7 +63,7 @@ function jsonResponse(request, env, body, status = 200) {
 }
 
 // ───────────────────────────────────────────────────────────────────────────
-// Sample slates (matching apps/common/management/commands/load_sample_data.py)
+// Deterministic RNG — the optimizer's simulation strategies draw repeatably
 // ───────────────────────────────────────────────────────────────────────────
 function makeRng(seed) {
   let state = seed >>> 0;
@@ -76,81 +76,6 @@ function makeRng(seed) {
   };
 }
 
-function tomorrowIsoDate() {
-  const d = new Date(Date.now() + 86_400_000);
-  return d.toISOString().slice(0, 10);
-}
-
-const NBA_TEAMS = [
-  ["LAL", "GSW", 0, ["LeBron James", "Anthony Davis", "Austin Reaves", "D'Angelo Russell", "Rui Hachimura"]],
-  ["GSW", "LAL", 1, ["Stephen Curry", "Klay Thompson", "Andrew Wiggins", "Draymond Green", "Chris Paul"]],
-  ["BOS", "MIA", 2, ["Jayson Tatum", "Jaylen Brown", "Derrick White", "Jrue Holiday", "Kristaps Porzingis"]],
-  ["MIA", "BOS", 3, ["Jimmy Butler", "Bam Adebayo", "Tyler Herro", "Terry Rozier", "Caleb Martin"]],
-  ["NYK", "PHI", 4, ["Jalen Brunson", "Julius Randle", "OG Anunoby", "Josh Hart", "Donte DiVincenzo"]],
-  ["PHI", "NYK", 5, ["Joel Embiid", "Tyrese Maxey", "Tobias Harris", "Kelly Oubre Jr", "DeAnthony Melton"]],
-];
-const NBA_SALARY_BUCKETS = [3500, 4000, 4500, 5000, 5500, 6000, 7000, 8500, 10500];
-const NBA_POSITIONS = ["PG", "SG", "SF", "PF", "C"];
-
-const MMA_FIGHTERS = [
-  ["Jon Jones", "Stipe Miocic", "Heavyweight"],
-  ["Islam Makhachev", "Arman Tsarukyan", "Lightweight"],
-  ["Sean O'Malley", "Merab Dvalishvili", "Bantamweight"],
-  ["Alex Pereira", "Jiri Prochazka", "Light Heavyweight"],
-  ["Dustin Poirier", "Max Holloway", "Lightweight"],
-  ["Zhang Weili", "Tatiana Suarez", "Women's Strawweight"],
-];
-
-const GOLF_PLAYERS = [
-  "Scottie Scheffler",
-  "Rory McIlroy",
-  "Jon Rahm",
-  "Brooks Koepka",
-  "Xander Schauffele",
-  "Viktor Hovland",
-  "Justin Thomas",
-  "Collin Morikawa",
-  "Tommy Fleetwood",
-  "Wyndham Clark",
-  "Ludvig Aberg",
-  "Patrick Cantlay",
-];
-
-const NFL_SAMPLE_ROWS = [
-  ["Patrick Mahomes", "KC", "BUF", "KC@BUF 4:25pm ET", "QB", 7400, 23.6, 15.0],
-  ["Isiah Pacheco", "KC", "BUF", "KC@BUF 4:25pm ET", "RB", 5600, 15.8, 12.0],
-  ["Rashee Rice", "KC", "BUF", "KC@BUF 4:25pm ET", "WR", 6800, 18.9, 18.0],
-  ["Xavier Worthy", "KC", "BUF", "KC@BUF 4:25pm ET", "WR", 5300, 14.1, 10.0],
-  ["Travis Kelce", "KC", "BUF", "KC@BUF 4:25pm ET", "TE", 6100, 15.9, 14.0],
-  ["Chiefs DST", "KC", "BUF", "KC@BUF 4:25pm ET", "DST", 2900, 7.6, 7.0],
-  ["Josh Allen", "BUF", "KC", "KC@BUF 4:25pm ET", "QB", 8100, 25.4, 21.0],
-  ["James Cook", "BUF", "KC", "KC@BUF 4:25pm ET", "RB", 6600, 17.5, 16.0],
-  ["Khalil Shakir", "BUF", "KC", "KC@BUF 4:25pm ET", "WR", 5900, 15.2, 13.0],
-  ["Keon Coleman", "BUF", "KC", "KC@BUF 4:25pm ET", "WR", 4700, 12.6, 8.0],
-  ["Dalton Kincaid", "BUF", "KC", "KC@BUF 4:25pm ET", "TE", 4900, 12.8, 11.0],
-  ["Bills DST", "BUF", "KC", "KC@BUF 4:25pm ET", "DST", 2700, 7.1, 6.0],
-  ["Brock Purdy", "SF", "DAL", "SF@DAL 4:25pm ET", "QB", 6500, 20.1, 11.0],
-  ["Christian McCaffrey", "SF", "DAL", "SF@DAL 4:25pm ET", "RB", 8600, 23.2, 24.0],
-  ["Deebo Samuel", "SF", "DAL", "SF@DAL 4:25pm ET", "WR", 6300, 16.4, 14.0],
-  ["George Kittle", "SF", "DAL", "SF@DAL 4:25pm ET", "TE", 5700, 15.1, 13.0],
-  ["49ers DST", "SF", "DAL", "SF@DAL 4:25pm ET", "DST", 3300, 8.7, 9.0],
-  ["Dak Prescott", "DAL", "SF", "SF@DAL 4:25pm ET", "QB", 6700, 20.4, 12.0],
-  ["Rico Dowdle", "DAL", "SF", "SF@DAL 4:25pm ET", "RB", 5200, 13.8, 10.0],
-  ["CeeDee Lamb", "DAL", "SF", "SF@DAL 4:25pm ET", "WR", 8200, 21.8, 22.0],
-  ["Jake Ferguson", "DAL", "SF", "SF@DAL 4:25pm ET", "TE", 4300, 11.6, 9.0],
-  ["Cowboys DST", "DAL", "SF", "SF@DAL 4:25pm ET", "DST", 2500, 6.8, 5.0],
-  ["Jalen Hurts", "PHI", "DET", "PHI@DET 8:20pm ET", "QB", 7800, 24.1, 17.0],
-  ["Saquon Barkley", "PHI", "DET", "PHI@DET 8:20pm ET", "RB", 8300, 22.5, 23.0],
-  ["A.J. Brown", "PHI", "DET", "PHI@DET 8:20pm ET", "WR", 7700, 20.1, 19.0],
-  ["DeVonta Smith", "PHI", "DET", "PHI@DET 8:20pm ET", "WR", 6200, 16.2, 13.0],
-  ["Eagles DST", "PHI", "DET", "PHI@DET 8:20pm ET", "DST", 3100, 8.1, 8.0],
-  ["Jared Goff", "DET", "PHI", "PHI@DET 8:20pm ET", "QB", 6600, 20.8, 13.0],
-  ["Jahmyr Gibbs", "DET", "PHI", "PHI@DET 8:20pm ET", "RB", 7500, 20.3, 19.0],
-  ["Amon-Ra St. Brown", "DET", "PHI", "PHI@DET 8:20pm ET", "WR", 7900, 20.7, 20.0],
-  ["Sam LaPorta", "DET", "PHI", "PHI@DET 8:20pm ET", "TE", 5100, 13.4, 10.0],
-  ["Lions DST", "DET", "PHI", "PHI@DET 8:20pm ET", "DST", 2800, 7.4, 6.0],
-];
-
 function nbaRosterPositions(pos) {
   if (pos === "PG" || pos === "SG") return [pos, "G", "UTIL"];
   if (pos === "SF" || pos === "PF") return [pos, "F", "UTIL"];
@@ -160,171 +85,6 @@ function nbaRosterPositions(pos) {
 function nflRosterPositions(pos) {
   if (pos === "RB" || pos === "WR" || pos === "TE") return [pos, "FLEX"];
   return [pos];
-}
-
-function buildSampleDataset() {
-  const rand = makeRng(42);
-  const slateDate = tomorrowIsoDate();
-  const slateTime = "19:00:00";
-
-  const nbaPlayers = [];
-  for (const [teamA, teamB, idx, names] of NBA_TEAMS) {
-    names.forEach((name, offset) => {
-      const pos = NBA_POSITIONS[offset % NBA_POSITIONS.length];
-      nbaPlayers.push({
-        id: `nba-${idx}-${offset}`,
-        name,
-        sport: "nba",
-        salary: NBA_SALARY_BUCKETS[Math.floor(rand() * NBA_SALARY_BUCKETS.length)],
-        projection: Math.round((15 + rand() * 45) * 10) / 10,
-        user_projection: null,
-        team: offset < 5 ? teamA : teamB,
-        opponent: offset < 5 ? teamB : teamA,
-        game_info: `${teamA}@${teamB} 7:00pm ET`,
-        game_time: null,
-        positions: [pos],
-        roster_positions: nbaRosterPositions(pos),
-        correlation_group: `${teamA}@${teamB}`,
-        projected_ownership: Math.round((2 + rand() * 33) * 10) / 10,
-        max_ownership: 100.0,
-        min_exposure: 0.0,
-        max_exposure: 100.0,
-        stddev: null,
-        is_locked: false,
-        is_excluded: false,
-        is_liked: false,
-        injury_status: null,
-        injury_severity: null,
-      });
-    });
-  }
-
-  const mmaPlayers = [];
-  MMA_FIGHTERS.forEach(([a, b], i) => {
-    const salBuckets = [4500, 5500, 6500, 7500, 8500, 9500];
-    [a, b].forEach((name, j) => {
-      mmaPlayers.push({
-        id: `mma-${i}-${j}`,
-        name,
-        sport: "mma",
-        salary: salBuckets[Math.floor(rand() * salBuckets.length)],
-        projection: Math.round((40 + rand() * 50) * 10) / 10,
-        opponent_id: `mma-${i}-${1 - j}`,
-        bout: `${a} vs ${b}`,
-        projected_ownership: Math.round((5 + rand() * 35) * 10) / 10,
-        max_exposure: 100.0,
-        is_locked: false,
-        is_excluded: false,
-        is_liked: false,
-      });
-    });
-  });
-
-  const golfSalaries = [6500, 7000, 7500, 8000, 8500, 9000, 10000, 11000];
-  const golfPlayers = GOLF_PLAYERS.map((name, i) => ({
-    id: `golf-${i}`,
-    name,
-    sport: "golf",
-    salary: golfSalaries[Math.floor(rand() * golfSalaries.length)],
-    projection: Math.round((45 + rand() * 50) * 10) / 10,
-    tee_time: null,
-    projected_ownership: Math.round((2 + rand() * 28) * 10) / 10,
-    is_locked: false,
-    is_excluded: false,
-    is_liked: false,
-  }));
-
-  const nflPlayers = NFL_SAMPLE_ROWS.map(([name, team, opp, gameInfo, pos, salary, proj, own], idx) => ({
-    id: `nfl-${idx}`,
-    name,
-    sport: "nfl",
-    salary,
-    projection: proj,
-    user_projection: null,
-    team,
-    opponent: opp,
-    game_info: gameInfo,
-    game_time: null,
-    positions: [pos],
-    roster_positions: nflRosterPositions(pos),
-    correlation_group: gameInfo.split(" ")[0],
-    projected_ownership: own,
-    max_ownership: 100.0,
-    min_exposure: 0.0,
-    max_exposure: 100.0,
-    stddev: null,
-    is_locked: false,
-    is_excluded: false,
-    is_liked: false,
-    injury_status: null,
-    injury_severity: null,
-    photo_url: null,
-  }));
-
-  const slates = {
-    nba: {
-      id: "slate-nba-sample",
-      sport: "nba",
-      slate_date: slateDate,
-      slate_time: slateTime,
-      name: "[SAMPLE] NBA Main Slate",
-      file_name: "sample_nba.csv",
-      is_active: true,
-      created_at: `${slateDate}T00:00:00Z`,
-    },
-    nfl: {
-      id: "slate-nfl-sample",
-      sport: "nfl",
-      slate_date: slateDate,
-      slate_time: slateTime,
-      name: "[SAMPLE] NFL Main Slate",
-      file_name: "sample_nfl.csv",
-      is_active: true,
-      created_at: `${slateDate}T00:00:00Z`,
-    },
-    mma: {
-      id: "slate-mma-sample",
-      sport: "mma",
-      slate_date: slateDate,
-      slate_time: slateTime,
-      name: "[SAMPLE] MMA Main Card",
-      file_name: "sample_mma.csv",
-      is_active: true,
-      created_at: `${slateDate}T00:00:00Z`,
-    },
-    golf: {
-      id: "slate-golf-sample",
-      sport: "golf",
-      slate_date: slateDate,
-      slate_time: slateTime,
-      name: "[SAMPLE] PGA Main Field",
-      file_name: "sample_golf.csv",
-      is_active: true,
-      created_at: `${slateDate}T00:00:00Z`,
-    },
-  };
-
-  const playersBySport = {
-    nba: nbaPlayers,
-    nfl: nflPlayers,
-    mma: mmaPlayers,
-    golf: golfPlayers,
-  };
-
-  return { slates, playersBySport };
-}
-
-const SAMPLE_DATA = buildSampleDataset();
-
-// The sample rows carry invented prices and projections. They are labelled
-// as sample so no part of the app can pass them off as DraftKings own
-// published numbers, and they carry no ownership figure at all.
-for (const rows of Object.values(SAMPLE_DATA.playersBySport)) {
-  for (const row of rows) {
-    row.salary_source = "sample";
-    row.projection_source = "sample";
-    delete row.projected_ownership;
-  }
 }
 
 // ───────────────────────────────────────────────────────────────────────────
@@ -1931,7 +1691,7 @@ export async function handleEdgeApiRequest(request, env) {
   if (request.method === "GET" && (path === "/api/health/" || path === "/")) {
     return jsonResponse(request, env, {
       status: "ok",
-      service: "fantasy-grinder-api",
+      service: "outlier-edge-api",
       version: "1.0.0",
       db: "ok",
     });
@@ -1949,9 +1709,9 @@ export async function handleEdgeApiRequest(request, env) {
     }
     const notBefore = url.searchParams.get("not_before_date");
 
-    // The live DraftKings slate first. If DraftKings cannot be reached,
-    // or has no slate for this sport, the bundled sample is served and it
-    // says so. A sample is never dressed up as a DraftKings slate.
+    // The live DraftKings slate, or the reason it could not be read.
+    // This API never serves a substitute roster: what comes back from
+    // DraftKings is the roster, and nothing else is.
     try {
       const live = await fetchLiveDkSlate(sport);
       if (notBefore && live.slate.slate_date < notBefore) {
@@ -1960,19 +1720,18 @@ export async function handleEdgeApiRequest(request, env) {
       return jsonResponse(request, env, [live.slate]);
     } catch (err) {
       const reason = err instanceof Error ? err.message : String(err);
-      const baseSlate = SAMPLE_DATA.slates[sport];
-      const liveDate = tomorrowIsoDate();
-      const slate = {
-        ...baseSlate,
-        slate_date: liveDate,
-        created_at: `${liveDate}T00:00:00Z`,
-        data_source: "sample",
-        warnings: [`Live DraftKings slate unavailable: ${reason}`],
-      };
-      if (notBefore && slate.slate_date < notBefore) {
-        return jsonResponse(request, env, []);
-      }
-      return jsonResponse(request, env, [slate]);
+      // No fallback. There is no honest substitute for the live slate, so
+      // the reason travels back to the customer and the app shows it.
+      return jsonResponse(
+        request,
+        env,
+        {
+          code: "live_slate_unavailable",
+          message: reason,
+          sport,
+        },
+        503,
+      );
     }
   }
 
@@ -1993,17 +1752,12 @@ export async function handleEdgeApiRequest(request, env) {
         );
       }
     }
-    const entry = Object.values(SAMPLE_DATA.slates).find((s) => s.id === id);
-    if (!entry) {
-      return jsonResponse(request, env, { code: "not_found", message: `Slate ${id} not found` }, 404);
-    }
-    const liveDate = tomorrowIsoDate();
-    return jsonResponse(request, env, {
-      ...entry,
-      slate_date: liveDate,
-      created_at: `${liveDate}T00:00:00Z`,
-      players: SAMPLE_DATA.playersBySport[entry.sport] ?? [],
-    });
+    return jsonResponse(
+      request,
+      env,
+      { code: "not_found", message: `Slate ${id} not found` },
+      404,
+    );
   }
 
   if (request.method === "GET" && path === "/api/players/") {
@@ -2034,13 +1788,12 @@ export async function handleEdgeApiRequest(request, env) {
           );
         }
       }
-      const entry = Object.values(SAMPLE_DATA.slates).find((s) => s.id === slateId);
-      if (!entry) return jsonResponse(request, env, { code: "not_found" }, 404);
-      return jsonResponse(request, env, {
-        results: SAMPLE_DATA.playersBySport[entry.sport] ?? [],
-        warnings: ["This is the bundled sample roster, not a live DraftKings slate."],
-        data_source: "sample",
-      });
+      return jsonResponse(
+        request,
+        env,
+        { code: "not_found", message: `Slate ${slateId} not found` },
+        404,
+      );
     }
     if (!VALID_SPORTS.has(sport)) {
       return jsonResponse(
@@ -2050,11 +1803,29 @@ export async function handleEdgeApiRequest(request, env) {
         400,
       );
     }
-    return jsonResponse(request, env, {
-      results: SAMPLE_DATA.playersBySport[sport] ?? [],
-      warnings: ["This is the bundled sample roster, not a live DraftKings slate."],
-      data_source: "sample",
-    });
+    // A roster for a sport with no slate id is read from DraftKings' own
+    // live board. If DraftKings cannot be reached from here — it refuses
+    // datacenter IPs — the reason is returned as it is. No substitute.
+    try {
+      const live = await fetchLiveDkSlate(sport);
+      return jsonResponse(request, env, {
+        results: live.players,
+        warnings: live.warnings,
+        data_source: "draftkings-live",
+      });
+    } catch (err) {
+      return jsonResponse(
+        request,
+        env,
+        {
+          results: [],
+          code: "live_slate_unavailable",
+          message: err instanceof Error ? err.message : String(err),
+          sport,
+        },
+        503,
+      );
+    }
   }
 
   if (request.method === "POST" && path === "/api/optimize/") {

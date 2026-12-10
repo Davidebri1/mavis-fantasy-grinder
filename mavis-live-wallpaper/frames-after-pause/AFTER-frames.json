@@ -1,0 +1,48 @@
+{
+  "label": "AFTER",
+  "url": "http://127.0.0.1:8501",
+  "frames": [
+    {
+      "file": "AFTER-frame0.png",
+      "md5": "e2f1b93e9a29fcdc68f1099f8731bc65",
+      "state": {
+        "paused": false,
+        "ct": 3.15
+      }
+    },
+    {
+      "file": "AFTER-frame1.png",
+      "md5": "4122bfcf37684c6514df4096e30c3336",
+      "state": {
+        "paused": false,
+        "ct": 5.85
+      }
+    },
+    {
+      "file": "AFTER-frame2.png",
+      "md5": "b029706ff1aab9093140ec4810d81a75",
+      "state": {
+        "paused": false,
+        "ct": 8.87
+      }
+    },
+    {
+      "file": "AFTER-frame3.png",
+      "md5": "0830c1ec083db9be82c8629e72da6736",
+      "state": {
+        "paused": false,
+        "ct": 11.55
+      }
+    },
+    {
+      "file": "AFTER-frame4.png",
+      "md5": "2b25fbe76919a63f5a274d7f1959ff05",
+      "state": {
+        "paused": false,
+        "ct": 1.82
+      }
+    }
+  ],
+  "distinctFrames": 5,
+  "verdict": "MOVING (5 distinct frames)"
+}

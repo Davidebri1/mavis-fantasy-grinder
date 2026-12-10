@@ -17,8 +17,6 @@ export function projectionSourceText(p: Player): string {
       return "DraftKings projection";
     case "dk-pending":
       return "Not published by DraftKings";
-    case "sample":
-      return "Sample value (not a real projection)";
     case "rotowire":
       return "Rotowire projection";
     case "mine":

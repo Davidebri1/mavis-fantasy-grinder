@@ -1,0 +1,1 @@
+(async()=>{const t=(document.body.innerText||'').replace(/\s+/g,' ').slice(0,500);return JSON.stringify({href:location.href,title:document.title,t})})()

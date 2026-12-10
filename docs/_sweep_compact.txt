@@ -1,0 +1,51 @@
+﻿C:/Users/D/Documents/.mavis-review/oct25-41923 :: br=HEAD :: up= :: date=2026-12-03T12:32:22-05:00 :: dirty=0 ::  :: remotes=github_8474,origin :: common=
+C:/Users/D/Documents/.mavis-review/source-main :: br=HEAD :: up= :: date=2026-12-01T22:13:19-05:00 :: dirty=1 ::  :: remotes=origin :: common=
+C:/Users/D/Documents/collider COS gauntlet :: br=main :: up=origin/main :: date=2026-10-31T21:33:18-04:00 :: dirty=5 ::  :: remotes=origin :: common=C:\Users\D\Documents\collider COS gauntlet\.git
+C:/Users/D/Documents/collider_commandcode :: br=main :: up=origin/main :: date=2026-10-23T19:30:22-04:00 :: dirty=0 ::  :: remotes=origin :: common=C:\Users\D\Documents\collider_commandcode\.git
+C:/Users/D/Documents/collider_crouton_alpha :: br=crouton-alpha :: up=neworigin/crouton-alpha :: date=2026-12-03T12:24:52-05:00 :: dirty=0 :: ahead 1 behind  :: remotes=github_8474,neworigin,origin :: common=C:\Users\D\Documents\collider_crouton_alpha\.git
+C:/Users/D/Documents/collider_flutter__CLAUDE_live-models-consensus_20260927 :: br=session-8480-opus-high :: up= :: date=2026-10-18T18:22:04-04:00 :: dirty=40 ::  :: remotes=origin :: common=C:\Users\D\Documents\collider_flutter__CLAUDE_live-models-consensus_20260927\.git
+C:/Users/D/Documents/collider_flutter__DEEPSEEK-V4.1-FLASH_config-form-reorderable_20261023 :: br=session-8473-argon-high :: up= :: date=2026-10-18T18:22:04-04:00 :: dirty=36 ::  :: remotes=origin :: common=C:\Users\D\Documents\collider_flutter__DEEPSEEK-V4.1-FLASH_config-form-reorderable_20261023\.git
+C:/Users/D/Documents/collider_flutter_ARGON_6420 :: br=hydrogen-6426 :: up= :: date=2026-12-03T12:24:50-05:00 :: dirty=14 ::  :: remotes=origin :: common=C:\Users\D\Documents\collider_flutter_ARGON_6420\.git
+C:/Users/D/Documents/collider_flutter_ARGON_8474 :: br=closeout/base-8474 :: up= :: date=2026-12-10T00:50:29-05:00 :: dirty=13 ::  :: remotes=github_8474,origin :: common=C:\Users\D\Documents\collider_flutter_ARGON_8474\.git
+C:/Users/D/Documents/collider_flutter_ARGON_8474/.worktrees/feat-auto-20261207-ced20dda :: br=feat/auto-20261207-ced20dda :: up= :: date=2026-12-09T23:14:45-05:00 :: dirty=0 ::  :: remotes=github_8474,origin :: common=
+C:/Users/D/Documents/collider_flutter_ARGON_8474/.worktrees/feat-device-tester :: br=feat/device-tester :: up= :: date=2026-12-10T00:17:31-05:00 :: dirty=0 ::  :: remotes=github_8474,origin :: common=
+C:/Users/D/Documents/collider_flutter_ARGON_8474/.worktrees/feat-home-consensus-voting :: br=feat/home-consensus-voting-20261210 :: up= :: date=2026-12-10T00:50:29-05:00 :: dirty=27 ::  :: remotes=github_8474,origin :: common=
+C:/Users/D/Documents/collider_flutter_ARGON_8474/.worktrees/feat-test-launcher :: br=feat/test-launcher :: up= :: date=2026-12-09T23:49:34-05:00 :: dirty=0 ::  :: remotes=github_8474,origin :: common=
+C:/Users/D/Documents/collider_flutter_ARGON_8474/.worktrees/wp4-wp5 :: br=closeout/wp4-wp5 :: up= :: date=2026-12-06T16:57:19-05:00 :: dirty=0 ::  :: remotes=github_8474,origin :: common=
+C:/Users/D/Documents/collider_flutter_ARGON_8474/artifacts/mavis-collider-6420 :: br=hydrogen-6426 :: up=origin/hydrogen-6426 :: date=2026-11-23T19:28:39-05:00 :: dirty=24 ::  :: remotes=origin :: common=C:\Users\D\Documents\collider_flutter_ARGON_8474\artifacts\mavis-collider-6420\.git
+C:/Users/D/Documents/collider_flutter_ARGON_8474_CROUTON_ALPHA :: br=crouton-alpha :: up= :: date=2026-11-03T21:00:17-05:00 :: dirty=164 ::  :: remotes=github_8474,origin :: common=C:\Users\D\Documents\collider_flutter_ARGON_8474_CROUTON_ALPHA\.git
+C:/Users/D/Documents/collider_flutter_CLAUDE ARGON :: br=session-8510-prd5-compliance :: up= :: date=2026-11-10T06:32:12-05:00 :: dirty=108 ::  :: remotes=github_8474,origin :: common=C:\Users\D\Documents\collider_flutter_CLAUDE ARGON\.git
+C:/Users/D/Documents/collider_flutter_CLAUDE_20261020 :: br=session-41930-hydrogen :: up= :: date=2026-12-03T12:30:03-05:00 :: dirty=0 ::  :: remotes=origin :: common=C:\Users\D\Documents\collider_flutter_CLAUDE_20261020\.git
+C:/Users/D/Documents/collider_flutter_GEMINI_8922 :: br=HEAD :: up= :: date= :: dirty=0 ::  :: remotes= :: common=C:\Users\D\Documents\collider_flutter_GEMINI_8922\.git
+C:/Users/D/Documents/collider_flutter_OCT25_HIGHLIGHT_41923 :: br=session-41924-argon-high :: up=origin/session-41924-argon-high :: date=2026-11-07T03:29:47-05:00 :: dirty=46 ::  :: remotes=github_8474,origin :: common=
+C:/Users/D/Documents/collider_flutter_raycast/Collider_source_v8.4 :: br=main :: up=origin/main :: date=2026-11-03T06:29:02-05:00 :: dirty=1 :: ahead 1 behind 108 :: remotes=origin :: common=C:\Users\D\Documents\collider_flutter_raycast\Collider_source_v8.4\.git
+C:/Users/D/Documents/collider_source_builds/argon-port-argon :: br=port/argon-37418 :: up= :: date=2026-11-03T05:54:45-05:00 :: dirty=7 ::  :: remotes=github_8474,origin :: common=
+C:/Users/D/Documents/collider_source_builds/argon-port-flash :: br=port/flash-41923 :: up= :: date=2026-11-03T05:56:24-05:00 :: dirty=1 ::  :: remotes=github_8474,origin :: common=
+C:/Users/D/Documents/collider_source_builds/argon-port-gemini :: br=session-8922-gemini-flash :: up= :: date=2026-11-03T05:51:55-05:00 :: dirty=1 ::  :: remotes=github_8474,origin :: common=
+C:/Users/D/Documents/collider_source_builds/flash41923 :: br=session-41924-argon-high :: up=origin/session-41924-argon-high :: date=2026-11-07T03:29:47-05:00 :: dirty=37 ::  :: remotes=github_8474,origin :: common=
+C:/Users/D/Documents/collider_source_builds/gh_main_9d86 :: br=HEAD :: up= :: date=2026-10-31T04:05:36Z :: dirty=15 ::  :: remotes=origin :: common=
+C:/Users/D/Documents/collider_source_builds/gh_main_keyless :: br=HEAD :: up= :: date=2026-10-31T04:05:36Z :: dirty=15 ::  :: remotes=origin :: common=
+C:/Users/D/Documents/collider_source_builds/gh_mvl :: br=HEAD :: up= :: date=2026-10-28T14:19:22Z :: dirty=1 ::  :: remotes=origin :: common=
+C:/Users/D/Documents/collider_source_builds/gh_v920n :: br=HEAD :: up= :: date=2026-10-31T02:06:36Z :: dirty=1 ::  :: remotes=origin :: common=
+C:/Users/D/Documents/collider_source_builds/gh_v920o1 :: br=HEAD :: up= :: date=2026-10-31T04:05:38Z :: dirty=15 ::  :: remotes=origin :: common=
+C:/Users/D/Documents/collider_source_builds/live_916h :: br=HEAD :: up= :: date=2026-10-14T04:43:26-04:00 :: dirty=5 ::  :: remotes=origin :: common=
+C:/Users/D/Documents/collider_source_builds/main_v920 :: br=HEAD :: up= :: date=2026-10-19T13:46:59-04:00 :: dirty=1 ::  :: remotes=origin :: common=
+C:/Users/D/Documents/collider_source_builds/restore_live :: br=HEAD :: up= :: date=2026-10-28T14:43:25Z :: dirty=3 ::  :: remotes=origin :: common=
+C:/Users/D/Documents/collider_unified_7423 :: br=HEAD :: up= :: date= :: dirty=14 ::  :: remotes= :: common=C:\Users\D\Documents\collider_unified_7423\.git
+C:/Users/D/Documents/collider-source_v9_2_0 :: br=HEAD :: up= :: date=2026-10-28T18:27:46Z :: dirty=15 ::  :: remotes=origin :: common=
+C:/Users/D/Documents/collider-source-Mimo :: br=main :: up=origin/main :: date=2026-12-03T12:24:53-05:00 :: dirty=9 :: ahead 1 behind 153 :: remotes=origin :: common=C:\Users\D\Documents\collider-source-Mimo\.git
+C:/Users/D/Documents/collider-source-Mimo/.worktrees/premium-market-phone :: br=fix/premium-market-phone-layout :: up= :: date=2026-12-01T22:13:19-05:00 :: dirty=4 ::  :: remotes=origin :: common=
+C:/Users/D/Documents/gauntlet :: br=HEAD :: up= :: date= :: dirty=10 ::  :: remotes= :: common=C:\Users\D\Documents\gauntlet\.git
+C:/Users/D/Documents/GitHub/collider-flutter-claude :: br=main :: up=origin/main :: date=2026-10-20T10:12:50-04:00 :: dirty=0 :: ahead 2 behind 18 :: remotes=origin :: common=C:\Users\D\Documents\GitHub\collider-flutter-claude\.git
+C:/Users/D/Documents/GitHub/collider-source-DS :: br=integration/best-of-branches :: up=origin/integration/best-of-branches :: date=2026-10-15T11:55:52Z :: dirty=0 :: behind 11 :: remotes=origin :: common=C:\Users\D\Documents\GitHub\collider-source-DS\.git
+C:/Users/D/Documents/glm533flash-collider :: br=main :: up=origin/main :: date=2026-12-03T12:24:49-05:00 :: dirty=1 :: ahead 1 behind  :: remotes=oldclaude,origin :: common=C:\Users\D\Documents\glm533flash-collider\.git
+C:/Users/D/Documents/glm533flash-collider-files :: br=feature/glm533flash-closeout :: up= :: date=2026-12-04T05:44:06-05:00 :: dirty=3 ::  :: remotes=github_8474,origin :: common=
+C:/Users/D/Documents/gtoons :: br=session-6612-m20-560-cards-polish-cert :: up= :: date=2026-11-24T08:40:52-05:00 :: dirty=450 ::  :: remotes= :: common=C:\Users\D\Documents\gtoons\.git
+C:/Users/D/Documents/mavis-collider-6420 :: br=hydrogen-6426 :: up=origin/hydrogen-6426 :: date=2026-12-03T12:24:51-05:00 :: dirty=4 :: ahead 1 behind 1 :: remotes=origin :: common=C:\Users\D\Documents\mavis-collider-6420\.git
+C:/Users/D/Documents/mavis-collider-pane :: br=rename/pane :: up= :: date=2026-11-23T08:42:19-05:00 :: dirty=2 ::  :: remotes=github_8474,origin :: common=
+C:/Users/D/Documents/mavis-fantasy-grinder :: br=main :: up=origin/main :: date=2026-11-05T05:43:24-05:00 :: dirty=0 ::  :: remotes=monorepo,origin :: common=C:\Users\D\Documents\mavis-fantasy-grinder\.git
+C:/Users/D/Documents/mavis-flutter-app-cloud-workspace-2026-12-07/mavis :: br=main :: up=origin/main :: date=2026-12-01T22:13:19-05:00 :: dirty=40 ::  :: remotes=origin :: common=C:\Users\D\Documents\mavis-flutter-app-cloud-workspace-2026-12-07\mavis\.git
+C:/Users/D/Documents/The_Seer :: br=main :: up= :: date=2026-12-03T12:24:49-05:00 :: dirty=0 ::  :: remotes= :: common=C:\Users\D\Documents\The_Seer\.git
+C:/Users/D/Documents/The_Seer_GPT6 :: br=session-8240-gpt6-wallpaper :: up= :: date=2026-12-06T20:05:13-05:00 :: dirty=1 ::  :: remotes=origin :: common=C:\Users\D\Documents\The_Seer_GPT6\.git
+C:/Users/D/mavis-outlier :: br=feature/flow-collider-themes-batch1 :: up=origin/feature/flow-collider-themes-batch1 :: date=2026-12-10T05:47:53-05:00 :: dirty=277 ::  :: remotes=origin :: common=C:\Users\D\mavis-outlier\.git
+C:/Users/D/mavis-outlier/.worktrees/feature/mavis-dreamtop-teaser-site :: br=feature/mavis-dreamtop-teaser-site :: up= :: date=2026-12-09T23:24:26-05:00 :: dirty=0 ::  :: remotes=origin :: common=

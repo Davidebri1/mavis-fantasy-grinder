@@ -1,6 +1,6 @@
 /// <reference types="vite/client" />
 /**
- * HTTP client for the Mavis Django REST API (`VITE_API_URL`).
+ * HTTP client for the Outlier edge API (`VITE_API_URL`).
  */
 import type { Lineup, Player, Sport } from "@/types";
 
@@ -13,14 +13,14 @@ export interface ApiSlate {
   file_name?: string;
   is_active?: boolean;
   player_count?: number;
-  /** Where the slate came from: "draftkings-live" or "sample". */
+  /** Where the slate came from: "draftkings-live". */
   data_source?: string;
   /** Plain-language notes the API raised about this slate. */
   warnings?: string[];
 }
 
 const PRODUCTION_DEFAULT_API_URL =
-  "https://mavis-fantasy-grinder-api.ebridavid.workers.dev";
+  "https://outlier-dfs-optimizer-api.ebridavid.workers.dev";
 
 /** Resolve API base URL ending with `/api` without trailing slash. */
 export function resolveApiBase(): string {
@@ -104,7 +104,7 @@ export interface ApiPlayersPayload {
   players: Player[];
   /** Plain-language notes about the roster that was returned. */
   warnings: string[];
-  /** "draftkings-live" | "sample" | null when the API does not say. */
+  /** "draftkings-live" | null when the API does not say. */
   dataSource: string | null;
 }
 
