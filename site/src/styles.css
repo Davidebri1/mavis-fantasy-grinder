@@ -163,7 +163,6 @@ main{ position:relative; z-index:2; }
   padding:12vh calc(max(var(--frame-gap), (100% - var(--col)) / 2) + var(--pad));
 }
 .act--hero{ min-height:100vh; padding-top:16vh; }
-.act--close{ min-height:92vh; }
 .act__inner{ width:100%; text-align:center; }
 
 /* ---------------- type ---------------- */

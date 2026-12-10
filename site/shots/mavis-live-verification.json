@@ -1,0 +1,76 @@
+{
+  "label": "live-verify",
+  "url": "https://dreamtop.cc.cd/",
+  "html": {
+    "url": "https://dreamtop.cc.cd/",
+    "status": 200,
+    "bytes": 23311,
+    "bannedFound": [],
+    "descriptions": [
+      "<meta name=\"description\" content=\"\">",
+      "<meta property=\"og:description\" content=\"\">",
+      "<meta name=\"twitter:description\" content=\"\">"
+    ],
+    "voiceTags": [],
+    "sections": [
+      "<section class=\"act act--hero\">"
+    ],
+    "paragraphs": [],
+    "headings": [
+      "<h1 class=\"mark reveal\">dreamtop</h1>"
+    ],
+    "bodyText": "dreamtop"
+  },
+  "shots": [
+    {
+      "file": "live-mobile-405.png",
+      "viewport": {
+        "width": 405,
+        "height": 844,
+        "dsf": 2,
+        "mobile": true
+      },
+      "probe": {
+        "viewport": "405x844",
+        "scrollHeight": 844,
+        "text": "dreamtop",
+        "mark": {
+          "text": "dreamtop",
+          "w": 320,
+          "h": 38,
+          "x": 42,
+          "y": 420
+        },
+        "sections": 1,
+        "description": null,
+        "ogDescription": null,
+        "twitterDescription": null
+      }
+    },
+    {
+      "file": "live-desktop-1440.png",
+      "viewport": {
+        "width": 1440,
+        "height": 900,
+        "dsf": 1
+      },
+      "probe": {
+        "viewport": "1440x900",
+        "scrollHeight": 900,
+        "text": "dreamtop",
+        "mark": {
+          "text": "dreamtop",
+          "w": 976,
+          "h": 90,
+          "x": 232,
+          "y": 423
+        },
+        "sections": 1,
+        "description": null,
+        "ogDescription": null,
+        "twitterDescription": null
+      }
+    }
+  ],
+  "consoleIssues": []
+}

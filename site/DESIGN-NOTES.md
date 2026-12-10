@@ -7,7 +7,7 @@ page is a single continuous environment: a deep indigo sky, one warm light
 sitting on the cloud line, a sea of cloud below, and a dark ridge in the
 foreground that you are standing on. The environment is the page; the type is
 floating in it. There is no chrome, no nav, no cards, no panels — the only
-furniture is the wordmark, six short lines, and the address.
+furniture is the wordmark.
 
 Every layer is CSS/SVG, generated at build time — no photography, no stock
 imagery, nothing that would date or cheapen the page.
@@ -19,11 +19,9 @@ imagery, nothing that would date or cheapen the page.
   frame. A grotesque with real character (distinct `g`, `a`, `e`) and
   enough technical precision to sit next to the philosophy of the brand. The
   tracking is the point: the mark is a label, not a headline.
-* **Instrument Serif, italic** — the voice. The five lines that hint at the
-  work are set in a high-contrast display serif: literary, slightly
-  irrational, and the opposite of the mark's engineered voice. Italic only.
-* One more voice for the closing line, **Instrument Serif roman** — the
-  philosophy shifts from lyric to statement.
+* **Instrument Serif, italic** — the voice, kept in reserve. The page itself
+  carries no voice lines, so the face survives only on the 404 page, which
+  states a fact rather than a line. Italic only.
 * Space Grotesk 400 at 12.5 px for the status line and the address — small,
   tracked, functional, and never louder than the display type.
 
@@ -81,11 +79,10 @@ immediately), the twinkle, the scroll thread and all parallax.
 
 ## The copy
 
-Five lines hint at five bodies of work without naming, describing or listing
-anything: power returned to the asker; levers instead of fences; a deck that
-keeps its own score; five names before the light; a world that answers. The
-closing line carries the philosophy — *Bigger. Better. Under control.* — once,
-quietly, at the end, and nowhere else.
+No copy lines. The page carries only the wordmark: any line written here
+would turn a teaser into a pitch, and a slogan is still a pitch. The meta, og
+and twitter descriptions are empty for the same reason — there is nothing to
+say until there is something to show.
 
 ## What I rejected
 
