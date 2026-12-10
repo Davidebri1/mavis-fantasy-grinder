@@ -2,8 +2,8 @@
 
 ## The live site & backend API (permanent Cloudflare deployment)
 
-- **Frontend (Cloudflare Pages)**: **https://mavis-fantasy-grinder.pages.dev/** — project `mavis-fantasy-grinder`, built from `frontend/react` with `VITE_API_URL=https://mavis-fantasy-grinder-api.ebridavid.workers.dev` (and falling back to that same Worker URL automatically on non-localhost origins).
-- **Backend Optimizer & Data API (Cloudflare Worker)**: **https://mavis-fantasy-grinder-api.ebridavid.workers.dev** — Worker `mavis-fantasy-grinder-api`, deployed from `backend/django/` (`wrangler.jsonc`, `worker/mavis-container-proxy.mjs`, `worker/mavis-edge-api.mjs`). Serves `/api/health/`, `/api/slates/`, `/api/players/`, `/api/optimize/`, `/api/import/*`, and `/api/export/*` at the edge when `DJANGO_CONTAINER` is unbound, and proxies to Gunicorn/Postgres when `wrangler.containers.jsonc` is used.
+- **Frontend (Cloudflare Pages)**: **https://outlier-dfs-optimizer.pages.dev/** — project `outlier-dfs-optimizer`, built from `frontend/react` with `VITE_API_URL=https://outlier-dfs-optimizer-api.ebridavid.workers.dev` (and falling back to that same Worker URL automatically on non-localhost origins).
+- **Backend Optimizer & Data API (Cloudflare Worker)**: **https://outlier-dfs-optimizer-api.ebridavid.workers.dev** — Worker `outlier-dfs-optimizer-api`, deployed from `backend/django/` (`wrangler.jsonc`, `worker/mavis-container-proxy.mjs`, `worker/mavis-edge-api.mjs`). Serves `/api/health/`, `/api/slates/`, `/api/players/`, `/api/optimize/`, `/api/import/*`, and `/api/export/*` at the edge when `DJANGO_CONTAINER` is unbound, and proxies to Gunicorn/Postgres when `wrangler.containers.jsonc` is used.
 
 ```bash
 # 1. Deploy backend API Worker
@@ -12,7 +12,7 @@ npx wrangler@4.157.0 deploy
 
 # 2. Build & publish frontend Pages bundle against live Worker
 cd ../../frontend/react
-VITE_API_URL=https://mavis-fantasy-grinder-api.ebridavid.workers.dev npm run build
+VITE_API_URL=https://outlier-dfs-optimizer-api.ebridavid.workers.dev npm run build
 node scripts/mavis-deploy-cloudflare.mjs
 node scripts/mavis-verify-deploy.mjs             # proves the live site matches dist/ by SHA256
 ```

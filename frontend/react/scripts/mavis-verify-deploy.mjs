@@ -10,7 +10,7 @@
  * Usage:
  *   node scripts/mavis-verify-deploy.mjs [--url <url>]
  *
- * Default URL: https://mavis-fantasy-grinder.pages.dev
+ * Default URL: https://outlier-dfs-optimizer.pages.dev
  */
 import { createHash } from "node:crypto";
 import { existsSync, readFileSync } from "node:fs";
@@ -22,7 +22,7 @@ const DIST = resolve(HERE, "..", "dist");
 
 const urlIndex = process.argv.indexOf("--url");
 const BASE = (
-  urlIndex >= 0 ? process.argv[urlIndex + 1] : "https://mavis-fantasy-grinder.pages.dev"
+  urlIndex >= 0 ? process.argv[urlIndex + 1] : "https://outlier-dfs-optimizer.pages.dev"
 ).replace(/\/+$/, "");
 
 const sha256 = (buf) => createHash("sha256").update(buf).digest("hex");

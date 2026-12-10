@@ -1,0 +1,45 @@
+{
+  "url": "http://127.0.0.1:8501/?live=1",
+  "seconds": 60,
+  "videoCounts": [
+    0,
+    1
+  ],
+  "pvStates": [
+    "",
+    "pr0o0w0x0",
+    "pr4o1w2560x1440"
+  ],
+  "neverPlayed": false,
+  "everPaused": false,
+  "ctTrace": [
+    "0.6s:",
+    "7.3s:p3.59",
+    "13.2s:p9.47",
+    "18.8s:p2.81",
+    "24s:p7.98",
+    "29.7s:p1.35",
+    "35.5s:p7.15",
+    "41.3s:p0.63",
+    "46.5s:p5.82",
+    "52.3s:p11.6",
+    "58.1s:p5.02"
+  ],
+  "consoleErrors": [
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "pageerror: Error",
+    "Failed to load resource: the server responded with a status of 404 (File not found)",
+    "Access to XMLHttpRequest at 'https://collider.ebridavid.workers.dev/health' from origin 'http://127.0.0.1:8501' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on t",
+    "Failed to load resource: net::ERR_FAILED"
+  ],
+  "shots": [
+    "C:\\Users\\D\\mavis-outlier\\mavis-live-wallpaper\\frames-after\\frame-00-t1s.png",
+    "C:\\Users\\D\\mavis-outlier\\mavis-live-wallpaper\\frames-after\\frame-01-t8s.png",
+    "C:\\Users\\D\\mavis-outlier\\mavis-live-wallpaper\\frames-after\\frame-02-t16s.png",
+    "C:\\Users\\D\\mavis-outlier\\mavis-live-wallpaper\\frames-after\\frame-03-t24s.png",
+    "C:\\Users\\D\\mavis-outlier\\mavis-live-wallpaper\\frames-after\\frame-04-t32s.png",
+    "C:\\Users\\D\\mavis-outlier\\mavis-live-wallpaper\\frames-after\\frame-05-t40s.png",
+    "C:\\Users\\D\\mavis-outlier\\mavis-live-wallpaper\\frames-after\\frame-06-t48s.png",
+    "C:\\Users\\D\\mavis-outlier\\mavis-live-wallpaper\\frames-after\\frame-07-t56s.png"
+  ]
+}

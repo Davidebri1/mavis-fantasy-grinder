@@ -22,7 +22,7 @@ const HERE = dirname(fileURLToPath(import.meta.url));
 const ROOT = resolve(HERE, "..");
 const DIST = join(ROOT, "dist");
 
-const PROJECT = process.env.CLOUDFLARE_PAGES_PROJECT ?? "mavis-fantasy-grinder";
+const PROJECT = process.env.CLOUDFLARE_PAGES_PROJECT ?? "outlier-dfs-optimizer";
 const BRANCH = process.env.CLOUDFLARE_PAGES_BRANCH ?? "main";
 const ACCOUNT = process.env.CLOUDFLARE_ACCOUNT_ID ?? "2699adb1984283a8486bc169c8376a21";
 

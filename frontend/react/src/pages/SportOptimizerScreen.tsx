@@ -20,8 +20,6 @@ import { EspnSyncPanel } from "@/components/EspnSyncPanel";
 import {
   EstimateNotice,
   PricesMissingBanner,
-  SampleDataBanner,
-  BundledSlateBanner,
 } from "@/components/DataDisclosure";
 import { ExposureReport, computeExposure } from "@/components/ExposureReport";
 import { ImportDialog } from "@/components/ImportDialog";
@@ -124,22 +122,19 @@ export function SportOptimizerScreen({ sport }: { sport: Sport }) {
   useEffect(() => {
     let cancelled = false;
     void (async () => {
-      const loaded = await loadFromApi(sport);
+      // DraftKings first: it is the only publisher of prices and
+      // projections. ESPN runs alongside it for the live games, the
+      // injury notes and the headshots — and it is the roster of record
+      // for the sports DraftKings does not price publicly.
+      await loadFromApi(sport);
       if (cancelled) return;
-      if (!loaded && useAppStore.getState().rosterSource[sport] !== "dk") {
-        void loadLive(sport);
-      }
+      void loadLive(sport);
     })();
     const timer = setInterval(() => {
       if (cancelled) return;
       const src = useAppStore.getState().rosterSource[sport];
       if (src === "imported") return;
-      // A live DraftKings slate is refreshed from DraftKings. The ESPN feed
-      // never replaces it: that would overwrite real prices with estimates.
-      if (src === "dk") {
-        void loadFromApi(sport);
-        return;
-      }
+      void loadFromApi(sport);
       void loadLive(sport);
     }, 5 * 60 * 1000);
     return () => {
@@ -351,23 +346,21 @@ export function SportOptimizerScreen({ sport }: { sport: Sport }) {
   const statusLine =
     rosterSource === "dk"
       ? `Live DraftKings slate · ${dkBoardLabel} · ${slateLabel} · real DraftKings salaries & projections`
-      : rosterSource === "bundled-dk"
-        ? `Bundled DraftKings slate (JAX @ BAL · Nov 5) · not today's slate — loading the live DraftKings slate`
-        : rosterSource === "imported"
-          ? `Imported roster · ${players.length} players — your file's salaries are in use; background refresh paused`
-          : rosterSource === "sample"
-            ? `Sample roster · no live DraftKings slate for ${sport.toUpperCase()} right now`
-            : liveStatus === "live"
-              ? `Live from ESPN · ${players.length} players · ${liveGames.length} ${
-                  liveGames.length === 1 ? "game" : "games"
-                }`
-              : liveStatus === "loading"
-                ? "Pulling the live slate"
-                : liveStatus === "offline"
-                  ? "Live feed unreachable — using the roster already loaded"
-                  : liveStatus === "empty"
-                    ? "No live slate on the board right now"
-                    : "Waiting for the slate";
+      : rosterSource === "imported"
+        ? `Imported roster · ${players.length} players — your file's salaries are in use; background refresh paused`
+        : apiStatus === "error"
+          ? `Live DraftKings slate unavailable — ${apiError ?? "see the message above"}`
+          : liveStatus === "live"
+            ? `Live from ESPN · ${players.length} players · ${liveGames.length} ${
+                liveGames.length === 1 ? "game" : "games"
+              } — DraftKings publishes no prices for ${sport.toUpperCase()}`
+            : liveStatus === "loading"
+              ? "Pulling the live slate"
+              : liveStatus === "offline"
+                ? "Live feed unreachable — using the roster already loaded"
+                : liveStatus === "empty"
+                  ? "No live slate on the board right now"
+                  : "Waiting for the slate";
 
   const syncedLabel = lastSyncedAt
     ? new Date(lastSyncedAt).toLocaleTimeString(undefined, {
@@ -434,9 +427,10 @@ export function SportOptimizerScreen({ sport }: { sport: Sport }) {
           <div className="flex flex-wrap gap-2">
             <button
               type="button"
-              onClick={() =>
-                void (rosterSource === "dk" ? loadFromApi(sport) : loadLive(sport))
-              }
+              onClick={() => {
+                void loadFromApi(sport);
+                void loadLive(sport);
+              }}
               disabled={
                 liveStatus === "loading" ||
                 (rosterSource === "dk" && apiStatus === "loading")
@@ -499,8 +493,6 @@ export function SportOptimizerScreen({ sport }: { sport: Sport }) {
           page a horizon instead of one long undifferentiated column. */}
       <div className="h-px bg-line" />
 
-      {rosterSource === "sample" && <SampleDataBanner />}
-      {rosterSource === "bundled-dk" && <BundledSlateBanner />}
 
       {!hasRealPrices && <PricesMissingBanner />}
 
@@ -515,15 +507,7 @@ export function SportOptimizerScreen({ sport }: { sport: Sport }) {
       )}
 
       <EstimateNotice
-        mode={
-          rosterSource === "dk" || rosterSource === "imported"
-            ? "dk"
-            : rosterSource === "bundled-dk"
-              ? "dk-stale"
-              : rosterSource === "sample"
-                ? "sample"
-                : "estimate"
-        }
+        mode={rosterSource === "dk" || rosterSource === "imported" ? "dk" : "estimate"}
       />
 
       {apiStatus === "loading" && (

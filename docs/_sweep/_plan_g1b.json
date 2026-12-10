@@ -1,0 +1,230 @@
+[
+ {
+  "action": "commit",
+  "stage": "none",
+  "repo": "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474\\.worktrees\\feat-home-consensus-voting",
+  "message": "refactor(home): drop the legacy settings drawer and ticker widgets",
+  "body": "These five files were already staged for removal: the settings drawer, consensus row, model pill, model selector ribbon and unique summary ticker. They are replaced by the new home consensus flow added in the next commit."
+ },
+ {
+  "action": "commit",
+  "stage": "add",
+  "repo": "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474\\.worktrees\\feat-home-consensus-voting",
+  "files": [
+   "lib/features/drawers/history_drawer.dart",
+   "lib/features/files/screens/files_screen.dart",
+   "lib/features/prompt/floating_prompt.dart",
+   "lib/features/smartgen/smartgen_store.dart",
+   "lib/features/upgrade/entitlement_store.dart",
+   "lib/main.dart",
+   "test/challenger_m4_escape_hierarchy_test.dart",
+   "test/challenger_m6_interleaved_runner_test.dart",
+   "test/challenger_m6_state_isolation_test.dart",
+   "test/e2e/test_helpers.dart",
+   "test/e2e/tier1_feature_test.dart",
+   "test/e2e/tier2_boundary_test.dart",
+   "test/e2e/tier3_pairwise_test.dart",
+   "test/e2e/tier4_workload_test.dart",
+   "test/test_m1_challenger2_empirical.dart",
+   "test/widget_test.dart",
+   "lib/core/account",
+   "lib/core/settings",
+   "lib/features/consensus/consensus_comparison_screen.dart",
+   "lib/features/home",
+   "lib/features/models",
+   "lib/features/settings"
+  ],
+  "message": "feat(home): add the home consensus voting flow with model picker and settings",
+  "body": "New home surface: account and settings core modules, the home feature folder, the model picker under lib/features/models, the consensus comparison screen, and the matching test updates."
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474\\.worktrees\\feat-home-consensus-voting",
+  "remote": "origin",
+  "branch": "feat/home-consensus-voting-20261210",
+  "setup": true
+ },
+ {
+  "action": "commit",
+  "stage": "update",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\argon-port-argon",
+  "files": [
+   "lib/core/theme/living_stardust_overlay.dart"
+  ],
+  "message": "chore(theme): remove the living stardust overlay theme file",
+  "body": "The overlay theme file was deleted from disk during the theme cleanup."
+ },
+ {
+  "action": "commit",
+  "stage": "add",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\argon-port-argon",
+  "files": [
+   "lib/core/media/live_frames_stub.dart",
+   "lib/core/media/live_frames_web.dart",
+   "lib/core/media/theme_blur_cache.dart",
+   "lib/features/market/screens/market_screen.dart",
+   "lib/features/theme/premium_theme_market_view.dart",
+   "lib/features/theme/theme_living_media.dart"
+  ],
+  "message": "feat(theme): update live frames, blur cache and market theme views",
+  "body": "Changes carried over from the ARGON theme work: live frame stubs, the theme blur cache, the market screen and the premium/living media theme views."
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\argon-port-argon",
+  "remote": "origin",
+  "branch": "port/argon-37418",
+  "setup": true
+ },
+ {
+  "action": "commit",
+  "stage": "update",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\argon-port-flash",
+  "files": [
+   "lib/core/theme/living_stardust_overlay.dart"
+  ],
+  "message": "chore(theme): remove the living stardust overlay theme file",
+  "body": "The overlay theme file was deleted from disk during the theme cleanup."
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\argon-port-flash",
+  "remote": "origin",
+  "branch": "port/flash-41923",
+  "setup": true
+ },
+ {
+  "action": "commit",
+  "stage": "update",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\argon-port-gemini",
+  "files": [
+   "lib/core/theme/living_stardust_overlay.dart"
+  ],
+  "message": "chore(theme): remove the living stardust overlay theme file",
+  "body": "The overlay theme file was deleted from disk during the theme cleanup."
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\argon-port-gemini",
+  "remote": "origin",
+  "branch": "session-8922-gemini-flash",
+  "setup": true
+ },
+ {
+  "action": "commit",
+  "stage": "update",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\flash41923",
+  "files": [
+   "lib/core/theme/living_stardust_overlay.dart",
+   "lib/core/theme/spatial_theme.dart",
+   "lib/core/theme/specular_border.dart",
+   "lib/core/theme/vision_glass.dart",
+   "lib/core/theme/vision_pressable.dart",
+   "lib/features/composer/tucked_global_composer.dart",
+   "lib/features/drawers/wallpaper_drawer.dart"
+  ],
+  "message": "chore(theme): remove retired theme, composer and wallpaper drawer files",
+  "body": "Seven files removed from disk during the theme cleanup. They are replaced by the new theme set and home layout committed in the next commits."
+ },
+ {
+  "action": "commit",
+  "stage": "add",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\flash41923",
+  "files": [
+   "assets/html/consensus.html",
+   "lib/core/media/live_frames_stub.dart",
+   "lib/core/media/live_frames_web.dart",
+   "lib/core/media/theme_blur_cache.dart",
+   "lib/core/vision/detail_view.dart",
+   "lib/core/vision/vision_kit.dart",
+   "lib/core/vision/vision_tokens.dart",
+   "lib/features/consensus/consensus_webview.dart",
+   "lib/features/drawers/history_drawer.dart",
+   "lib/features/drawers/history_pane.dart",
+   "lib/features/drawers/settings_drawer.dart",
+   "lib/features/files/screens/files_screen.dart",
+   "lib/features/market/screens/market_screen.dart",
+   "lib/features/nav/contextual_side_nav.dart",
+   "lib/features/nav/permanent_nav_bar.dart",
+   "lib/features/nav/side_nav_rail.dart",
+   "lib/features/prompt/floating_prompt.dart",
+   "lib/features/theme/premium_theme_market_view.dart",
+   "lib/features/theme/theme_living_media.dart",
+   "lib/features/ticker/widgets/consensus_row.dart",
+   "lib/features/ticker/widgets/conversation_view.dart",
+   "lib/features/ticker/widgets/message_zoom_overlay.dart",
+   "lib/features/ticker/widgets/model_pill.dart",
+   "lib/features/wallpaper/widgets/windowless_theme_scroller.dart",
+   "lib/main.dart",
+   "lib/models/theme_def.dart",
+   "lib/models/ticker_item.dart",
+   "pubspec.yaml"
+  ],
+  "message": "feat(theme): refresh vision kit, nav rail and ticker widgets for the new theme set",
+  "body": "Updates across the vision kit, navigation rail, drawer and ticker widgets, the market and files screens, plus the consensus page and pubspec."
+ },
+ {
+  "action": "commit",
+  "stage": "add",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\flash41923",
+  "files": [
+   "assets/fonts",
+   "web/_worker.js"
+  ],
+  "message": "chore(assets): bundle the app fonts and add the Cloudflare worker",
+  "body": "Font files used by the new theme set, and the Cloudflare worker that serves the web build."
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\collider_source_builds\\flash41923",
+  "remote": "origin",
+  "branch": "session-41924-argon-high",
+  "setup": false
+ },
+ {
+  "action": "commit",
+  "stage": "add",
+  "repo": "C:\\Users\\D\\Documents\\mavis-collider-pane",
+  "files": [
+   "pubspec.yaml",
+   "pubspec.lock"
+  ],
+  "message": "chore(deps): update pubspec for the pane rename",
+  "body": "Dependency and package metadata updates matching the pane rename work on this branch."
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\mavis-collider-pane",
+  "remote": "origin",
+  "branch": "rename/pane",
+  "setup": true
+ },
+ {
+  "action": "commit",
+  "stage": "update",
+  "repo": "C:\\Users\\D\\Documents\\glm533flash-collider-files",
+  "files": [
+   "docs/CLOSEOUT_TRACKING.md",
+   "wrangler.jsonc"
+  ],
+  "message": "chore: remove the stale closeout tracker and wrangler config",
+  "body": "Both files were deleted from disk; the evaluation standard that replaces the tracker is added in the next commit."
+ },
+ {
+  "action": "commit",
+  "stage": "add",
+  "repo": "C:\\Users\\D\\Documents\\glm533flash-collider-files",
+  "files": [
+   "docs/COLLIDER-EVALUATION-STANDARD.md"
+  ],
+  "message": "docs: add the Collider evaluation standard",
+  "body": "The standard that replaces the removed closeout tracking document."
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\glm533flash-collider-files",
+  "remote": "origin",
+  "branch": "feature/glm533flash-closeout",
+  "setup": true
+ }
+]

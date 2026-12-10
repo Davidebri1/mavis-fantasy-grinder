@@ -17,57 +17,13 @@ import {
   type Sport,
 } from "@/types";
 import { fetchLivePool, type LiveGame } from "@/lib/espn-live";
-import { parseDraftables } from "@/lib/dk-draftables";
 import { fetchApiPlayers, fetchApiSlates } from "@/lib/mavis-api";
 import {
   dkLiveSupported,
   fetchLiveDkRoster,
   type LiveDkSlateInfo,
 } from "@/lib/dk-live";
-import dkShowdownJaxBal from "@/assets/dk-showdown-jax-bal.json";
-import {
-  buildGolfSample,
-  buildMmaSample,
-  buildNbaSample,
-  buildNflSample,
-  sampleHeadshotCache,
-  type SamplePlayer,
-} from "@/lib/mavis-sample";
-import { seedHeadshotCache, prefetchHeadshots } from "@/components/PlayerAvatar";
-
-/**
- * The bundled DraftKings slate — real published prices and DraftKings own
- * projections, but from an earlier game week. It is the fallback the app
- * opens with, and it is labelled "bundled-dk" so it is never mistaken for
- * the slate on the board. The live DraftKings slate replaces it as soon as
- * the API answers.
- */
-const DK_SEED_NFL: Player[] = parseDraftables(
-  JSON.stringify(dkShowdownJaxBal),
-  "nfl",
-).map((p) => ({ ...p, salary_source: "dk" as const }));
-
-/** Sample-shape player → wire-shape player (snake_case) with photo kept. */
-function toWire(p: SamplePlayer): Player {
-  return {
-    id: p.id,
-    name: p.name,
-    sport: p.sport,
-    salary: p.salary,
-    projection: p.projection,
-    user_projection: null,
-    team: p.team,
-    opponent: p.opponent,
-    game_info: p.gameInfo,
-    positions: p.positions,
-    roster_positions: p.rosterPositions,
-    correlation_group: p.correlationGroup,
-    opponent_id: p.opponentId,
-    bout: p.bout,
-    photo_url: p.photoUrl ?? null,
-    jersey: null,
-  };
-}
+import { prefetchHeadshots } from "@/components/PlayerAvatar";
 
 function gamesFromPlayers(players: Player[]): LiveGame[] {
   const seen = new Map<string, LiveGame>();
@@ -94,11 +50,12 @@ export type ApiStatus = "idle" | "loading" | "ready" | "error";
 /**
  * Where the roster currently on screen came from.
  *
- * "sample" means the live feed failed and we fell back to the bundled sample
- * slate. The UI must say so loudly — a customer who enters a lineup built from
- * sample data has been told a lie by the product.
+ * "dk" is the live DraftKings slate — DraftKings' own published prices
+ * and projections. "live" is the ESPN feed: real players and real games,
+ * but no published price, so no lineup can be built from them.
+ * "imported" is a DraftKings file the customer uploaded.
  */
-export type RosterSource = "live" | "sample" | "imported" | "dk" | "bundled-dk";
+export type RosterSource = "live" | "imported" | "dk";
 
 interface AppState {
   // Working set
@@ -106,7 +63,6 @@ interface AppState {
   setPlayers: (sport: string, players: Player[]) => void;
   updatePlayer: (sport: string, playerId: string, patch: Partial<Player>) => void;
   bulkResetPlayers: (sport: string) => void;
-  loadSample: (sport: "nba" | "nfl" | "mma" | "golf") => void;
   /** Resolve ESPN headshots for the current roster in the background. */
   prefetchRosterPhotos: (sport: string) => void;
 
@@ -120,7 +76,7 @@ interface AppState {
   /** Which DraftKings board is on screen, and when it was pulled. */
   liveSlate: Record<string, LiveDkSlateInfo | undefined>;
   lastSyncedAt: Record<string, string | null>;
-  /** Pull the live slate from ESPN and swap it into the pool. */
+  /** Pull the live ESPN feed: games, injuries, headshots. */
   loadLive: (sport: Sport) => Promise<void>;
 
   // Django backend API state
@@ -145,7 +101,7 @@ interface AppState {
 export const useAppStore = create<AppState>()(
   persist(
     (set, get) => ({
-      players: { nba: [], nfl: DK_SEED_NFL, mma: [], golf: [] },
+      players: { nba: [], nfl: [], mma: [], golf: [] },
       setPlayers: (sport, players) =>
         set((s) => ({
           players: { ...s.players, [sport]: players },
@@ -163,30 +119,6 @@ export const useAppStore = create<AppState>()(
       bulkResetPlayers: (sport) =>
         set((s) => ({ players: { ...s.players, [sport]: [] } })),
 
-      loadSample: (sport) => {
-        seedHeadshotCache(sampleHeadshotCache());
-        const setRoster = (roster: Player[]) => {
-          set((s) => ({
-            players: { ...s.players, [sport]: roster },
-            rosterSource: { ...s.rosterSource, [sport]: "sample" as RosterSource },
-          }));
-        };
-        if (sport === "nba") {
-          const roster = buildNbaSample().map(toWire);
-          setRoster(roster);
-          void prefetchHeadshots(roster.map((p) => p.name));
-        } else if (sport === "nfl") {
-          setRoster(buildNflSample().map(toWire));
-        } else if (sport === "mma") {
-          const roster = buildMmaSample().map(toWire);
-          setRoster(roster);
-          void prefetchHeadshots(roster.map((p) => p.name));
-        } else {
-          const roster = buildGolfSample().map(toWire);
-          setRoster(roster);
-          void prefetchHeadshots(roster.map((p) => p.name));
-        }
-      },
 
       /** Enrich any roster (e.g. imported CSV) with ESPN headshots. */
       prefetchRosterPhotos: (sport) => {
@@ -195,7 +127,7 @@ export const useAppStore = create<AppState>()(
       },
 
       liveStatus: {},
-      rosterSource: { nfl: "bundled-dk" },
+      rosterSource: {},
       liveGames: {},
       liveWarnings: {},
       liveSlate: {},
@@ -208,7 +140,6 @@ export const useAppStore = create<AppState>()(
           apiStatus: { ...s.apiStatus, [sport]: "loading" },
           apiError: { ...s.apiError, [sport]: null },
         }));
-        let browserWarning: string | null = null;
 
         // The live DraftKings slate, pulled by this browser.
         //
@@ -237,114 +168,141 @@ export const useAppStore = create<AppState>()(
               void prefetchHeadshots(live.players.map((p) => p.name));
               return true;
             }
+            set((s) => ({
+              apiStatus: { ...s.apiStatus, [sport]: "error" },
+              apiError: {
+                ...s.apiError,
+                [sport]: `DraftKings published no players for the ${sport.toUpperCase()} board.`,
+              },
+            }));
+            return false;
           } catch (err) {
-            browserWarning =
+            const detail =
               "The live DraftKings slate could not be loaded in this browser: " +
               (err instanceof Error ? err.message : String(err));
-          }
-        }
-
-        try {
-          const slates = await fetchApiSlates(sport);
-          const preferred = slates.find((sl) => sl.is_active) ?? slates[0];
-          const {
-            players: apiPlayers,
-            warnings: apiWarnings,
-            dataSource,
-          } = await fetchApiPlayers(sport, preferred?.id);
-          if (preferred?.id !== undefined) {
-            get().setActiveSlateId(sport, String(preferred.id));
-          }
-          const apiIsLive =
-            (dataSource ?? preferred?.data_source) === "draftkings-live";
-          if (!apiIsLive) {
-            // The API could not reach DraftKings and answered with its
-            // sample. If the roster already on screen carries real
-            // DraftKings prices it stays: a made-up sample is no
-            // improvement, and the banner already says which slate it is.
-            const current = get().rosterSource[sport];
-            if (current === "bundled-dk" || current === "dk") {
+            // The optimizer API holds the same DraftKings data and can answer
+            // when this browser cannot reach DraftKings. It is asked next.
+            try {
+              const slates = await fetchApiSlates(sport);
+              const preferred = slates.find((sl) => sl.is_active) ?? slates[0];
+              const {
+                players: apiPlayers,
+                warnings: apiWarnings,
+                dataSource,
+              } = await fetchApiPlayers(sport, preferred?.id);
+              const isLiveDk =
+                (dataSource ?? preferred?.data_source) === "draftkings-live";
+              if (!isLiveDk || apiPlayers.length === 0) {
+                throw new Error(
+                  "The optimizer API did not return a live DraftKings roster, so it was not used.",
+                );
+              }
+              const withSport = apiPlayers.map((p) => ({
+                ...p,
+                sport,
+                salary_source: (p.salary_source ??
+                  (p.salary > 0 ? "dk" : "none")) as Player["salary_source"],
+              }));
               set((s) => ({
+                players: { ...s.players, [sport]: withSport },
+                rosterSource: { ...s.rosterSource, [sport]: "dk" as RosterSource },
                 liveWarnings: {
                   ...s.liveWarnings,
-                  [sport]: browserWarning
-                    ? [browserWarning, ...apiWarnings]
-                    : apiWarnings,
+                  [sport]: [detail, ...apiWarnings],
+                },
+                liveGames: {
+                  ...s.liveGames,
+                  [sport]: gamesFromPlayers(withSport),
                 },
                 apiStatus: { ...s.apiStatus, [sport]: "ready" },
                 apiError: { ...s.apiError, [sport]: null },
               }));
+              if (preferred?.id !== undefined) {
+                get().setActiveSlateId(sport, String(preferred.id));
+              }
+              void prefetchHeadshots(withSport.map((p) => p.name));
+              return true;
+            } catch (apiErr) {
+              const apiMsg =
+                apiErr instanceof Error
+                  ? apiErr.message
+                  : "Optimizer backend API is unreachable.";
+              set((s) => ({
+                apiStatus: { ...s.apiStatus, [sport]: "error" },
+                apiError: { ...s.apiError, [sport]: apiMsg },
+                liveWarnings: {
+                  ...s.liveWarnings,
+                  [sport]: [detail, apiMsg],
+                },
+              }));
               return false;
             }
           }
-          if (apiPlayers.length > 0) {
-            // A roster is only called a DraftKings slate when the API says
-            // the data came from DraftKings live. Anything else is a sample
-            // and is labelled as one.
-            const isLiveDk =
-              (dataSource ?? preferred?.data_source) === "draftkings-live";
-            const withSport = apiPlayers.map((p) => ({
-              ...p,
-              sport,
-              salary_source: (p.salary_source ??
-                (isLiveDk && p.salary > 0 ? "dk" : "none")) as Player["salary_source"],
-            }));
-            set((s) => ({
-              players: { ...s.players, [sport]: withSport },
-              rosterSource: {
-                ...s.rosterSource,
-                [sport]: (isLiveDk ? "dk" : "sample") as RosterSource,
-              },
-              liveWarnings: {
-                ...s.liveWarnings,
-                [sport]: browserWarning
-                  ? [browserWarning, ...apiWarnings]
-                  : apiWarnings,
-              },
-              liveGames: {
-                ...s.liveGames,
-                [sport]:
-                  s.liveGames[sport]?.length
-                    ? s.liveGames[sport]
-                    : gamesFromPlayers(withSport),
-              },
-              apiStatus: { ...s.apiStatus, [sport]: "ready" },
-              apiError: { ...s.apiError, [sport]: null },
-            }));
-            void prefetchHeadshots(withSport.map((p) => p.name));
-            return true;
-          }
-          set((s) => ({
-            apiStatus: { ...s.apiStatus, [sport]: "ready" },
-            apiError: { ...s.apiError, [sport]: null },
-          }));
-          return false;
-        } catch (err) {
-          const msg =
-            err instanceof Error
-              ? err.message
-              : "Optimizer backend API is unreachable.";
-          set((s) => ({
-            apiStatus: { ...s.apiStatus, [sport]: "error" },
-            apiError: { ...s.apiError, [sport]: msg },
-          }));
-          return false;
         }
+
+        // DraftKings publishes no Classic board for this sport, so there
+        // is no published price to read. There is nothing to fetch and
+        // nothing to guess.
+        set((s) => ({
+          apiStatus: { ...s.apiStatus, [sport]: "ready" },
+          apiError: { ...s.apiError, [sport]: null },
+        }));
+        return false;
       },
 
       /**
-       * Pull the live slate from ESPN and swap it into the pool.
+       * Pull the live ESPN feed: the games, the injuries, the headshots.
        *
-       * The pool is replaced wholesale so projections and salaries always
-       * match the live feed, but the user's own decisions (locks, excludes,
-       * likes, hand-edited projections) are carried across.
+       * ESPN is a publisher, not a model. Its pool is real players with
+       * real stat lines, but it publishes no DraftKings price, so it
+       * never replaces a roster that already carries DraftKings' own
+       * prices and projections. It only adds context to one — and it is
+       * the roster of record for the sports DraftKings does not price.
        */
       loadLive: async (sport) => {
         set((s) => ({ liveStatus: { ...s.liveStatus, [sport]: "loading" } }));
         try {
           const pool = await fetchLivePool(sport);
-          const previous = get().players[sport] ?? [];
-          const priorById = new Map(previous.map((p) => [p.id, p]));
+          const current = get().players[sport] ?? [];
+          const currentSource = get().rosterSource[sport];
+          const keepDraftKings =
+            current.length > 0 &&
+            (currentSource === "dk" || currentSource === "imported");
+
+          if (keepDraftKings) {
+            // The DraftKings roster stays exactly as it is. ESPN only fills
+            // in what DraftKings did not publish: a headshot, an injury
+            // note, a jersey number.
+            const espnByName = new Map(
+              pool.players.map((p) => [p.name.toLowerCase(), p]),
+            );
+            const enriched = current.map((p) => {
+              const espn = espnByName.get(p.name.toLowerCase());
+              if (!espn) return p;
+              return {
+                ...p,
+                photo_url: p.photo_url ?? espn.photo_url ?? null,
+                injury_status: p.injury_status ?? espn.injury_status ?? null,
+                injury_severity: p.injury_severity ?? espn.injury_severity ?? null,
+                jersey: p.jersey ?? espn.jersey ?? null,
+              };
+            });
+            set((s) => ({
+              players: { ...s.players, [sport]: enriched },
+              liveStatus: { ...s.liveStatus, [sport]: "live" },
+              liveGames: {
+                ...s.liveGames,
+                [sport]: pool.games.length
+                  ? pool.games
+                  : gamesFromPlayers(enriched),
+              },
+              liveWarnings: { ...s.liveWarnings, [sport]: pool.warnings },
+              lastSyncedAt: { ...s.lastSyncedAt, [sport]: pool.fetchedAt },
+            }));
+            return;
+          }
+
+          const priorById = new Map(current.map((p) => [p.id, p]));
           const merged = pool.players.map((p) => {
             const prior = priorById.get(p.id);
             if (!prior) return p;
@@ -368,16 +326,15 @@ export const useAppStore = create<AppState>()(
             lastSyncedAt: { ...s.lastSyncedAt, [sport]: pool.fetchedAt },
           }));
         } catch (err) {
-          // Live feed unreachable — keep whatever the user has and say so.
+          // The feed is unreachable. Whatever is on screen stays, and the
+          // reason is on the screen too. Nothing is invented to fill the
+          // gap — an empty pool with a reason beats a pool of fiction.
           const message =
             err instanceof Error ? err.message : "The live feed could not be reached.";
           set((s) => ({
             liveStatus: { ...s.liveStatus, [sport]: "offline" },
             liveWarnings: { ...s.liveWarnings, [sport]: [message] },
           }));
-          if ((get().players[sport] ?? []).length === 0) {
-            get().loadSample(sport);
-          }
         }
       },
 
@@ -397,7 +354,7 @@ export const useAppStore = create<AppState>()(
     }),
     {
       name: "fantasy-grinder-app",
-      version: 6,
+      version: 7,
       partialize: (s) => ({
         players: s.players,
         nbaSettings: s.nbaSettings,
@@ -412,8 +369,13 @@ export const useAppStore = create<AppState>()(
       // prices. A roster persisted under v5 may still carry a modelled
       // price in that field, so persisted rosters are dropped and
       // regenerated rather than silently reinterpreted.
+      // v6 → v7: the bundled slate and the sample roster builders are
+      // gone for good. A roster persisted under v6 may carry invented
+      // prices or projections, so persisted rosters are dropped rather
+      // than reinterpreted. Nothing is on screen until a publisher puts
+      // it there.
       migrate: (persisted: unknown, version: number) => {
-        if (version < 6) {
+        if (version < 7) {
           return {
             players: { nba: [], nfl: [], mma: [], golf: [] },
             nbaSettings: {

@@ -1,0 +1,32 @@
+{
+  "url": "https://collider-build-source-main.pages.dev/?live=1",
+  "seconds": 70,
+  "videoCounts": [
+    0,
+    1
+  ],
+  "pvStates": [
+    "",
+    "pr0o0w0x0",
+    "pr1o0w2560x1440",
+    "pr4o1w2560x1440"
+  ],
+  "neverPlayed": false,
+  "everPaused": false,
+  "ctTrace": [
+    "0.6s:",
+    "43.1s:p2.06"
+  ],
+  "consoleErrors": [
+    "pageerror: Error",
+    "Access to XMLHttpRequest at 'https://collider.ebridavid.workers.dev/health' from origin 'https://collider-build-source-main.pages.dev' has been blocked by CORS policy: No 'Access-Control-Allow-Origin'",
+    "Failed to load resource: net::ERR_FAILED"
+  ],
+  "shots": [
+    "C:\\Users\\D\\mavis-outlier\\mavis-live-wallpaper\\shots-before-deployed\\frame-00-t1s.png",
+    "C:\\Users\\D\\mavis-outlier\\mavis-live-wallpaper\\shots-before-deployed\\frame-01-t10s.png",
+    "C:\\Users\\D\\mavis-outlier\\mavis-live-wallpaper\\shots-before-deployed\\frame-02-t22s.png",
+    "C:\\Users\\D\\mavis-outlier\\mavis-live-wallpaper\\shots-before-deployed\\frame-03-t43s.png",
+    "C:\\Users\\D\\mavis-outlier\\mavis-live-wallpaper\\shots-before-deployed\\frame-04-t61s.png"
+  ]
+}

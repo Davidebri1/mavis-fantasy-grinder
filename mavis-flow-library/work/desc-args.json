@@ -1,0 +1,8 @@
+{
+    "image_info":  [
+                       {
+                           "prompt":  "You are scoring a desktop wallpaper candidate. Reply with ONLY compact JSON, no prose: {\"title\":\"2-4 word natural Title Case title describing this specific scene\",\"tags\":[\"3-4 lowercase tags\"],\"score\":0.0,\"kind\":\"video-still or illustration or photo\",\"notes\":\"short clause naming any visual blemishes, else clean\"}. Title must be specific to this scene.",
+                           "url":  "https://matrix-internal.oss-us-east-1.aliyuncs.com/user_file_upload_tmp%2F2026-12-02%2F6289e71e-b626-4178-b714-7fdd6eb1d90e.jpg?x-oss-credential=LTAI5t9dXq2sLrMZ8f1XfiFZ%2F20261202%2Fus-east-1%2Foss%2Faliyun_v4_request\u0026x-oss-date=20261202T145639Z\u0026x-oss-expires=3600\u0026x-oss-signature=11383bf3b0f670a40e7fbe9d291499d9a4e29498cb89ffd48d55ae1067438bc0\u0026x-oss-signature-version=OSS4-HMAC-SHA256"
+                       }
+                   ]
+}

@@ -1,0 +1,190 @@
+No screenshot is included in this observation. Do not describe a previous image as the current rendered state; request include_screenshot:true if visual verification is needed.
+
+Use the exact element_token shown beside a node; [numbers] are display indices, not tokens. Omit x/y for element clicks; omit element_token for coordinate clicks. Refresh after UI changes. ax_selected describes selection, not keyboard focus or a checkbox/radio's checked value. For value controls inspect ax_value and the rendered UI; without an explicit focus observation, focus is unknown. AX control frames are not verified screenshot coordinates. For pixel actions, locate the control in a fresh screenshot; do not derive its position from AX frames or previous annotations.
+
+window_id=3085020 pid=45064 elements=150
+
+- Window "Google Flow - Nov 15 - 18:02 - Google Chrome"
+  - Pane "Google Flow - Nov 15 - 18:02 - Google Chrome - Mm (Mm3)"
+          - [0] Button "Minimize" [id=view_1 actions=[invoke]] [ax_enabled=true] [element_token="s00000013:0"]
+          - [1] Button "Restore" [id=view_3 actions=[invoke]] [ax_enabled=true] [element_token="s00000013:1"]
+          - [2] Button "Close" [id=view_4 actions=[invoke]] [ax_enabled=true] [element_token="s00000013:2"]
+              - [3] Button "Back" [id=view_1001 actions=[invoke]] [ax_enabled=true] [element_token="s00000013:3"]
+              - Button "Forward"
+              - [4] Button "Reload" [id=view_1003 actions=[invoke]] [ax_enabled=true] [element_token="s00000013:4"]
+                - [5] Button "View site information" [id=view_1011 actions=[invoke]] [ax_enabled=true] [element_token="s00000013:5"]
+                - [6] Edit "Address and search bar" [value="flow.google.com/project/d2402eb2-b5dd-437f-b906-7fb64674421c" id=view_1012 help="Ask Google or type a URL" actions=[set_value,text]] [ax_enabled=true] [element_token="s00000013:6"]
+                  - [7] Button "To open this link, choose an app" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:7"]
+                  - [8] Button "Edit bookmark for this tab" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:8"]
+              - [9] Button "Control your music, videos, and more" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:9"]
+              - [10] Button "Mm (Mm3)" [id=view_1018 actions=[expand]] [ax_enabled=true] [element_token="s00000013:10"]
+              - [11] Button "Action required" [id=view_1007 actions=[expand]] [ax_enabled=true] [element_token="s00000013:11"]
+              - [12] Document "Google Flow - Nov 15 - 18:02" [value="https://flow.google.com/project/d2402eb2-b5dd-437f-b906-7fb64674421c" id=RootWebArea actions=[set_value,text,scroll]] [ax_enabled=true] [element_token="s00000013:12"]
+                - [13] Hyperlink "Skip to main content" [value="https://flow.google.com/#main-content" actions=[invoke,set_value]] [ax_enabled=true] [element_token="s00000013:13"]
+                  - [14] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:14"]
+                        - [15] Button "Home" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:15"]
+                        - [16] Text "Nov 15 - 18:02" [actions=[scroll]] [ax_enabled=true] [element_token="s00000013:16"]
+                        - [17] Edit "Editable text" [value="Nov 15 - 18:02" actions=[set_value,text]] [ax_enabled=true] [element_token="s00000013:17"]
+                      - [18] Button "More options for the project" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:18"]
+                      - [19] Button "Search" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:19"]
+                      - [20] Edit "Search" [actions=[set_value,text]] [ax_enabled=true] [element_token="s00000013:20"]
+                      - [21] Button "Filtering and sorting options" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:21"]
+                      - [22] Button "Add media menu" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:22"]
+                      - [23] Button "Product help" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:23"]
+                      - [24] Button "Settings" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:24"]
+                      - [25] Button "More options" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:25"]
+                      - [26] Button "Account details" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:26"]
+                        - Group "PLUS tier"
+                  - [27] Group "Project navigation" [actions=[scroll]] [ax_enabled=true] [element_token="s00000013:27"]
+                    - [28] Button "All media" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:28"]
+                    - [29] Button "Images" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:29"]
+                    - [30] Button "Videos" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:30"]
+                    - [31] Button "Characters" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:31"]
+                    - [32] Button "Scenes" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:32"]
+                    - [33] Button "Favorites" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:33"]
+                    - [34] Button "Uploads" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:34"]
+                    - [35] Hyperlink "Library Create collection Toggle library" [value="https://flow.google.com/project/d2402eb2-b5dd-437f-b906-7fb64674421c" actions=[invoke,set_value]] [ax_enabled=true] [element_token="s00000013:35"]
+                      - [36] Button "Create collection" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:36"]
+                      - [37] Button "Toggle library" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:37"]
+                    - List "Collections"
+                      - ListItem "Completed Processed Assets"
+                        - [38] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:38"]
+                          - [39] Button "Completed Processed Assets" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:39"]
+                      - ListItem "Tier 4 - Average (7.0 - 8.4)"
+                        - [40] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:40"]
+                          - [41] Button "Tier 4 - Average (7.0 - 8.4)" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:41"]
+                      - ListItem "Batch 2 - Unsorted & Evaluated"
+                        - [42] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:42"]
+                          - [43] Button "Batch 2 - Unsorted & Evaluated" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:43"]
+                      - ListItem "Untitled collection"
+                        - [44] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:44"]
+                          - [45] Button "Untitled collection" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:45"]
+                      - ListItem "Untitled collection"
+                        - [46] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:46"]
+                          - [47] Button "Untitled collection" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:47"]
+                      - ListItem "Tier 3 - Good (8.5 - 8.9)"
+                        - [48] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:48"]
+                          - [49] Button "Tier 3 - Good (8.5 - 8.9)" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:49"]
+                      - ListItem "Tier 2 - Great (9.0 - 9.4)"
+                        - [50] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:50"]
+                          - [51] Button "Tier 2 - Great (9.0 - 9.4)" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:51"]
+                      - ListItem "Tier 1 - Masterpieces (9.5+)"
+                        - [52] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:52"]
+                          - [53] Button "Tier 1 - Masterpieces (9.5+)" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:53"]
+                      - ListItem "Untitled collection"
+                        - [54] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:54"]
+                          - [55] Button "Untitled collection" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:55"]
+                          - [56] Button "Expand Untitled collection" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:56"]
+                      - ListItem "Category - Architecture & City"
+                        - [57] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:57"]
+                          - [58] Button "Category - Architecture & City" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:58"]
+                      - ListItem "Category - Nature & Landscapes"
+                        - [59] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:59"]
+                          - [60] Button "Category - Nature & Landscapes" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:60"]
+                      - ListItem "Category - Space & Night Sky"
+                        - [61] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:61"]
+                          - [62] Button "Category - Space & Night Sky" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:62"]
+                      - ListItem "Grade B - Good Wallpapers"
+                        - [63] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:63"]
+                          - [64] Button "Grade B - Good Wallpapers" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:64"]
+                      - ListItem "Grade A - High Quality Wallpapers"
+                        - [65] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:65"]
+                          - [66] Button "Grade A - High Quality Wallpapers" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:66"]
+                    - [67] Hyperlink "Tools Toggle tools" [value="https://flow.google.com/project/d2402eb2-b5dd-437f-b906-7fb64674421c/tools" actions=[invoke,set_value]] [ax_enabled=true] [element_token="s00000013:67"]
+                      - [68] Button "Toggle tools" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:68"]
+                    - [69] Hyperlink "Create tool" [value="https://flow.google.com/project/d2402eb2-b5dd-437f-b906-7fb64674421c/create-tool" actions=[invoke,set_value]] [ax_enabled=true] [element_token="s00000013:69"]
+                    - [70] Hyperlink "Lucid Glass" [value="https://flow.google.com/project/d2402eb2-b5dd-437f-b906-7fb64674421c/tool/community-3bb28b61-4015-4321-9f20-9136419452e4" actions=[invoke,set_value]] [ax_enabled=true] [element_token="s00000013:70"]
+                      - [71] Button "Unpin" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:71"]
+                    - [72] Hyperlink "Surface" [value="https://flow.google.com/project/d2402eb2-b5dd-437f-b906-7fb64674421c/tool/community-489515b8-4861-4041-8cde-e4d9920da54d" actions=[invoke,set_value]] [ax_enabled=true] [element_token="s00000013:72"]
+                      - [73] Button "Unpin" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:73"]
+                    - [74] Hyperlink "Screen Script" [value="https://flow.google.com/project/d2402eb2-b5dd-437f-b906-7fb64674421c/tool/community-9101c9fd-d061-4771-985e-7a4d0d0e05de" actions=[invoke,set_value]] [ax_enabled=true] [element_token="s00000013:74"]
+                      - [75] Button "Unpin" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:75"]
+                    - [76] Hyperlink "Elite Designer Collective" [value="https://flow.google.com/project/d2402eb2-b5dd-437f-b906-7fb64674421c/tool/community-7d582f04-1db8-4fc8-ac09-12b28829b479" actions=[invoke,set_value]] [ax_enabled=true] [element_token="s00000013:76"]
+                      - [77] Button "Unpin" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:77"]
+                    - [78] Hyperlink "ComicGen Studio" [value="https://flow.google.com/project/d2402eb2-b5dd-437f-b906-7fb64674421c/tool/community-fb662939-313c-4983-83bf-e94e8eba4c8e" actions=[invoke,set_value]] [ax_enabled=true] [element_token="s00000013:78"]
+                      - [79] Button "Unpin" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:79"]
+                    - [80] Text "and 8 more" [actions=[text]] [ax_enabled=true] [element_token="s00000013:80"]
+                    - [81] Hyperlink "Trash" [value="https://flow.google.com/project/d2402eb2-b5dd-437f-b906-7fb64674421c/trash" actions=[invoke,set_value]] [ax_enabled=true] [element_token="s00000013:81"]
+                    - [82] Button "Collapse" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:82"]
+                  - [83] Group [actions=[scroll]] [ax_enabled=true] [element_token="s00000013:83"]
+                    - [84] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:84"]
+                      - [85] Group "the-dark-river-forest-moewalls-com" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:85"]
+                        - Group "Generated video"
+                        - [86] Button "the-dark-river-forest-moewalls-com" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:86"]
+                        - [87] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:87"]
+                      - [88] Group "dark-forest-shelter-alan-wake-2-moewalls-com" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:88"]
+                        - Group "Generated video"
+                        - [89] Button "dark-forest-shelter-alan-wake-2-moewalls-com" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:89"]
+                        - [90] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:90"]
+                      - [91] Group "the-misty-river-forest-moewalls-com" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:91"]
+                        - Image "Generated video thumbnail"
+                        - [92] Button "the-misty-river-forest-moewalls-com" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:92"]
+                        - [93] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:93"]
+                      - [94] Group "winter-night-gothic-castle-moewalls-com" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:94"]
+                        - Image "Generated video thumbnail"
+                        - [95] Button "winter-night-gothic-castle-moewalls-com" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:95"]
+                        - [96] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:96"]
+                      - [97] Group "zen-bamboo-forest-moewalls-com" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:97"]
+                        - Image "Generated video thumbnail"
+                        - [98] Button "zen-bamboo-forest-moewalls-com" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:98"]
+                        - [99] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:99"]
+                      - [100] Group "forest-pines-moewalls-com" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:100"]
+                        - Image "Generated video thumbnail"
+                        - [101] Button "forest-pines-moewalls-com" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:101"]
+                        - [102] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:102"]
+                      - [103] Group "goku-ultra-instinct-galaxy-dragon-ball-super-moewalls-com" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:103"]
+                        - Image "Generated video thumbnail"
+                        - [104] Button "goku-ultra-instinct-galaxy-dragon-ball-super-moewalls-com" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:104"]
+                        - [105] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:105"]
+                      - [106] Group "son-goku-ultra-instinct-sign-dragon-ball-super-moewalls-com" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:106"]
+                        - Image "Generated video thumbnail"
+                        - [107] Button "son-goku-ultra-instinct-sign-dragon-ball-super-moewalls-com" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:107"]
+                        - [108] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:108"]
+                      - [109] Group "black-cat-watching-the-moon-through-the-window-moewalls-com" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:109"]
+                        - Image "Generated video thumbnail"
+                        - [110] Button "black-cat-watching-the-moon-through-the-window-moewalls-com" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:110"]
+                        - [111] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:111"]
+                      - [112] Group "futuristic-megalopolis-aerial-cyberpunk-neo-view-moewalls-com" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:112"]
+                        - Image "Generated video thumbnail"
+                        - [113] Button "futuristic-megalopolis-aerial-cyberpunk-neo-view-moewalls-com" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:113"]
+                        - [114] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:114"]
+                      - [115] Group "blue-moon-ocean-night-moewalls-com" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:115"]
+                        - Image "Generated video thumbnail"
+                        - [116] Button "blue-moon-ocean-night-moewalls-com" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:116"]
+                        - [117] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:117"]
+                      - [118] Group "kabuki-cyberpunk-2077-moewalls-com" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:118"]
+                        - Image "Generated video thumbnail"
+                        - [119] Button "kabuki-cyberpunk-2077-moewalls-com" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:119"]
+                        - [120] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:120"]
+                      - [121] Group "peaceful-meadow-moewalls-com" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:121"]
+                        - Image "Generated video thumbnail"
+                        - [122] Button "peaceful-meadow-moewalls-com" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:122"]
+                        - [123] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:123"]
+                      - [124] Group "hoh_2K_1440x2560.png" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:124"]
+                        - [125] Image "Tile displaying a user's image" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:125"]
+                        - [126] Button "hoh_2K_1440x2560.png" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:126"]
+                      - [127] Group "menorca_2K_1440x2560.png" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:127"]
+                        - [128] Image "Tile displaying a user's image" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:128"]
+                        - [129] Button "menorca_2K_1440x2560.png" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:129"]
+                      - [130] Group "20625752-uhd_2560_1440_60fps" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:130"]
+                        - Image "Generated video thumbnail"
+                        - [131] Button "20625752-uhd_2560_1440_60fps" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:131"]
+                        - [132] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:132"]
+                      - [133] Group "milford_2K_1440x2560.png" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:133"]
+                        - [134] Image "Tile displaying a user's image" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:134"]
+                        - [135] Button "milford_2K_1440x2560.png" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:135"]
+                    - [136] Text "Hey Mm, what are we working on?" [actions=[text]] [ax_enabled=true] [element_token="s00000013:136"]
+                  - [137] Button "Use side panel" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:137"]
+                  - [138] Group [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:138"]
+                    - [139] Edit "Describe your goal" [actions=[set_value,text]] [ax_enabled=true] [element_token="s00000013:139"]
+                      - [140] Text [actions=[text]] [ax_enabled=true] [element_token="s00000013:140"]
+                    - [141] Button "Add ingredients to the prompt box" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:141"]
+                    - [142] Button "Agent settings" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:142"]
+                    - [143] Button "Flow Agent" [actions=[toggle]] [ax_enabled=true ax_selected=true] [element_token="s00000013:143"]
+                    - Button "Start generation"
+                  - [144] Text "Google Flow can make mistakes, so double check it" [actions=[text]] [ax_enabled=true] [element_token="s00000013:144"]
+              - [145] Button "Tab search" [actions=[expand]] [ax_enabled=true] [element_token="s00000013:145"]
+                - [146] TabItem "Google Flow - Nov 15 - 18:02 - Memory usage - 162 MB" [id=view_20 actions=[select]] [ax_enabled=true ax_selected=true] [element_token="s00000013:146"]
+                  - [147] Button "Close" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:147"]
+            - [148] Button "New Tab" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:148"]
+              - [149] Button "Open Gemini in Chrome" [actions=[invoke]] [ax_enabled=true] [element_token="s00000013:149"]

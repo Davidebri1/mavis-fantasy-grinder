@@ -1,0 +1,107 @@
+{
+  "label": "BEFORE",
+  "url": "http://127.0.0.1:8008",
+  "clip": {
+    "x": 0,
+    "y": 0,
+    "width": 405,
+    "height": 300
+  },
+  "whilePlaying": [
+    {
+      "file": "BEFORE-running-0.png",
+      "md5": "1c8fa9eb844bd9262db26dcea898decb",
+      "state": {
+        "paused": false,
+        "ct": 3.26,
+        "w": 2560,
+        "h": 1440
+      }
+    },
+    {
+      "file": "BEFORE-running-1.png",
+      "md5": "c895934f1214d4e36b99e4f07baeb72c",
+      "state": {
+        "paused": false,
+        "ct": 6.05,
+        "w": 2560,
+        "h": 1440
+      }
+    },
+    {
+      "file": "BEFORE-running-2.png",
+      "md5": "ad6709f941e063088dd09ead6084c0f1",
+      "state": {
+        "paused": false,
+        "ct": 8.82,
+        "w": 2560,
+        "h": 1440
+      }
+    },
+    {
+      "file": "BEFORE-running-3.png",
+      "md5": "d3f3fb534343894b7f4b868fac87dbc5",
+      "state": {
+        "paused": false,
+        "ct": 11.64,
+        "w": 2560,
+        "h": 1440
+      }
+    }
+  ],
+  "afterBrowserPause": [
+    {
+      "file": "BEFORE-afterpause-0.png",
+      "md5": "7a52c7a1f1dcec48409ee06b952b5819",
+      "state": {
+        "paused": true,
+        "ct": 11.64,
+        "w": 2560,
+        "h": 1440
+      }
+    },
+    {
+      "file": "BEFORE-afterpause-1.png",
+      "md5": "7a52c7a1f1dcec48409ee06b952b5819",
+      "state": {
+        "paused": true,
+        "ct": 11.64,
+        "w": 2560,
+        "h": 1440
+      }
+    },
+    {
+      "file": "BEFORE-afterpause-2.png",
+      "md5": "7a52c7a1f1dcec48409ee06b952b5819",
+      "state": {
+        "paused": true,
+        "ct": 11.64,
+        "w": 2560,
+        "h": 1440
+      }
+    },
+    {
+      "file": "BEFORE-afterpause-3.png",
+      "md5": "7a52c7a1f1dcec48409ee06b952b5819",
+      "state": {
+        "paused": true,
+        "ct": 11.64,
+        "w": 2560,
+        "h": 1440
+      }
+    },
+    {
+      "file": "BEFORE-afterpause-4.png",
+      "md5": "7a52c7a1f1dcec48409ee06b952b5819",
+      "state": {
+        "paused": true,
+        "ct": 11.64,
+        "w": 2560,
+        "h": 1440
+      }
+    }
+  ],
+  "distinctWhilePlaying": 4,
+  "distinctAfterPause": 1,
+  "verdict": "FROZEN after the browser paused it"
+}

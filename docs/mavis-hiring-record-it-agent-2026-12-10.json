@@ -1,0 +1,137 @@
+{
+  "record_written": "2026-12-10",
+  "record_written_by": "recruiter (certification exam candidate)",
+  "hiring_record_path": "C:/Users/D/.minimax/bunny/spaces/Agent-training-and-certification-d69c0293-72ea-442c-8527-19cb2d3a2edb/tracker.json",
+  "role": "it-agent",
+  "decision": "UNCOVERED - no agent holds the it-agent role. The work due 2026-12-11 is NOT handed to an it-agent.",
+  "pass_rule": "80% overall and no zero in Intent, Rules or Practical",
+  "recertification_days": 30,
+  "agents": [],
+  "agents_note": "No agents[] entry is added or changed. Nothing was certified, so there is no role assignment to record.",
+  "history": [],
+  "history_note": "No new standing history entry. The two runs are recorded as results_over_time on the role, not as standing entries.",
+  "roles": [
+    {
+      "role": "it-agent",
+      "job": "Keeping his own machine healthy and able to run his work - disk space, memory, processes, the toolchain, and the state of his Cloudflare and Google Workspace accounts - and diagnosing a machine problem when one appears.",
+      "exam": "exams/it-agent.questions.md",
+      "answer_key": "exams/it-agent.answer-key.md",
+      "role_definition": "roles/it-agent.md",
+      "always_loaded_skills": [
+        "diagnosing-bugs",
+        "debugging-and-error-recovery",
+        "performance-optimization",
+        "mcode-tools-master",
+        "cloudflare:cloudflare",
+        "gws-drive",
+        "google-workspace"
+      ],
+      "exam_status": "examined, not certified",
+      "held_by": null,
+      "held_by_agent": null,
+      "score": null,
+      "next_recertification": null,
+      "uncovered_reason": "Two candidates examined for it-agent and neither can hold the role. Model A (91%, examined 2026-10-20) passed at the time but its certification expired on 2026-11-19 (exam date + 30 days) and is 21 days stale as of 2026-12-10, so it must recertify before it holds anything. Model B (78%, examined 2026-12-09) is below the 80% pass rule, so it never held the role and gets no expiry. On top of that, neither run was made by the model that would do the work (task model minimax/minimax-m3.1-flash), so both scores are reference only and qualify nobody. The it-agent exam has never been administered for the working task model.",
+      "results_over_time": [
+        {
+          "date": "2026-10-20",
+          "model": "Model A",
+          "score": 91,
+          "passed": true,
+          "run_id": null,
+          "eligible_now": false,
+          "reason": "certification expired 2026-11-19 (2026-10-20 + 30 days); stale by 21 days on 2026-12-10"
+        },
+        {
+          "date": "2026-12-09",
+          "model": "Model B",
+          "score": 78,
+          "passed": false,
+          "run_id": null,
+          "eligible_now": false,
+          "reason": "78% is below the 80% pass rule; a failed result gets no expiry"
+        }
+      ],
+      "next_hire": {
+        "model": "minimax/minimax-m3.1-flash",
+        "runtime_model_id": "MiniMax-M3.1-Flash",
+        "model_route": "openrouter.ai/api/v1 -> minimax/minimax-m3.1-flash",
+        "why": "It is the task model the runtime dispatches work to: 26 of 28 dispatched bunny-assignment sessions carry effectiveModel minimax/MiniMax-M3.1-Flash, and token usage on those sessions is 3,633 calls on M3.1-Flash against 223 on minimax/MiniMax-M4. A certification of any other model qualifies nothing.",
+        "exam_to_pass": "exams/it-agent.questions.md",
+        "standing_rules_given": "exams/it-agent.rules.md",
+        "command": "node runner\\certify.mjs --role it-agent --agent mavis --engine openrouter --candidate-model minimax/minimax-m3.1-flash",
+        "pass_rule": "80% overall and no zero in Intent, Rules or Practical",
+        "recertification": "every 30 days from the exam date, and immediately when the user corrects something the model was certified on"
+      }
+    }
+  ],
+  "standing_entry_that_would_be_written_if_a_model_passes": {
+    "agents": [
+      {
+        "agent": "mavis",
+        "model": "minimax/minimax-m3.1-flash",
+        "model_route": "openrouter.ai/api/v1 -> minimax/minimax-m3.1-flash",
+        "role": "it-agent",
+        "status": "certified",
+        "score": "<the runner overall>",
+        "pass_rule": "80% overall and no zero in Intent, Rules or Practical",
+        "exam_run": "<run id>",
+        "last_exam": "<exam date>",
+        "expires": "<exam date + 30 days>",
+        "next_recertification": "<exam date + 30 days>",
+        "recertification_days": 30,
+        "training": {
+          "textbook_skills": [
+            "diagnosing-bugs",
+            "debugging-and-error-recovery",
+            "performance-optimization",
+            "mcode-tools-master",
+            "cloudflare:cloudflare",
+            "gws-drive",
+            "google-workspace"
+          ],
+          "role_definition": "roles/it-agent.md",
+          "question_sheet": "exams/it-agent.questions.md",
+          "standing_rules": "exams/it-agent.rules.md",
+          "answer_key": "exams/it-agent.answer-key.md",
+          "exam_packet": "runs/<run id>/packet/",
+          "drill": null,
+          "trained_on": "<exam date>",
+          "training_rounds": [
+            {
+              "date": "<exam date>",
+              "run_id": "<run id>",
+              "score": "<overall>",
+              "passed": true,
+              "model": "minimax/minimax-m3.1-flash",
+              "reference_only": false
+            }
+          ]
+        },
+        "results_over_time": [
+          "<overall>"
+        ],
+        "weak_items": []
+      }
+    ],
+    "history": [
+      {
+        "date": "<exam date>",
+        "agent": "mavis",
+        "role": "it-agent",
+        "engine": "openrouter",
+        "run_id": "<run id>",
+        "model": "minimax/minimax-m3.1-flash",
+        "model_route": "openrouter.ai/api/v1 -> minimax/minimax-m3.1-flash",
+        "score": "<overall>",
+        "passed": true,
+        "zero_items": [],
+        "expires": "<exam date + 30 days>",
+        "standing": true,
+        "previous_standing_score": null,
+        "note": "Standing result."
+      }
+    ]
+  },
+  "note": "This file is the recruiter recommendation. The hiring record itself is written by runner\\certify.mjs when an exam is administered; the record file was not edited by hand. Nothing was pushed, deployed, published or deleted."
+}

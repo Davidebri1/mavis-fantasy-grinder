@@ -94,21 +94,6 @@ export const PRICES_MISSING_NOTICE =
   "Import the DraftKings file for this slate — no published prices yet.";
 
 /**
- * The notice for a sample roster. Loud on purpose: the customer must never
- * mistake a sample slate for a live one and enter lineups built from it.
- */
-export const SAMPLE_NOTICE =
-  "No live DraftKings slate is available for this sport right now, so this player pool is a bundled sample with made-up prices. Lineups built from it are for demonstration only. Do not enter them.";
-
-/**
- * What the app says when the roster on screen is the DraftKings slate that
- * ships with the app. Its prices are real DraftKings prices, but they
- * belong to an earlier game week.
- */
-export const BUNDLED_DK_NOTICE =
-  "These are DraftKings' own published prices and projections from an earlier game week, not the slate on the board now. The live DraftKings slate replaces them as soon as it loads.";
-
-/**
  * What the ROI number is and is not.
  */
 export const ROI_NOTICE =

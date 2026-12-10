@@ -1,0 +1,28 @@
+{
+    "image_info":  [
+                       {
+                           "prompt":  "Report ONLY what is literally visible in this image crop. 1) Is there any watermark, logo, signature, URL, channel handle, or text overlay of any kind? 2) If yes: transcribe the exact characters and say where in the crop it sits. 3) If no: write exactly NO TEXT OR WATERMARK. Do not describe the artwork, characters, or style otherwise.",
+                           "url":  "https://matrix-internal.oss-us-east-1.aliyuncs.com/user_file_upload_tmp%2F2026-12-03%2Fc257d577-ba5c-421f-a318-506b01d25f78.png?x-oss-credential=LTAI5t9dXq2sLrMZ8f1XfiFZ%2F20261203%2Fus-east-1%2Foss%2Faliyun_v4_request\u0026x-oss-date=20261203T015528Z\u0026x-oss-expires=3600\u0026x-oss-signature=7f8072a5d17d2b0d92cc2d68c9c11c8a927849abfa2bdaacffb212797ea19ece\u0026x-oss-signature-version=OSS4-HMAC-SHA256"
+                       },
+                       {
+                           "prompt":  "Report ONLY what is literally visible in this image crop. 1) Is there any watermark, logo, signature, URL, channel handle, or text overlay of any kind? 2) If yes: transcribe the exact characters and say where in the crop it sits. 3) If no: write exactly NO TEXT OR WATERMARK. Do not describe the artwork, characters, or style otherwise.",
+                           "url":  "https://matrix-internal.oss-us-east-1.aliyuncs.com/user_file_upload_tmp%2F2026-12-03%2Ffa1ccaf9-d063-40fb-83b2-32fa01a87cab.png?x-oss-credential=LTAI5t9dXq2sLrMZ8f1XfiFZ%2F20261203%2Fus-east-1%2Foss%2Faliyun_v4_request\u0026x-oss-date=20261203T015529Z\u0026x-oss-expires=3600\u0026x-oss-signature=99a4379e1c9162627cba2a1896e55ae82e4115198ad9c6f4200b842d8d00b2d1\u0026x-oss-signature-version=OSS4-HMAC-SHA256"
+                       },
+                       {
+                           "prompt":  "Report ONLY what is literally visible in this image crop. 1) Is there any watermark, logo, signature, URL, channel handle, or text overlay of any kind? 2) If yes: transcribe the exact characters and say where in the crop it sits. 3) If no: write exactly NO TEXT OR WATERMARK. Do not describe the artwork, characters, or style otherwise.",
+                           "url":  "https://matrix-internal.oss-us-east-1.aliyuncs.com/user_file_upload_tmp%2F2026-12-03%2F99a50cc3-1ab4-4459-b2f6-9762cf9d6804.png?x-oss-credential=LTAI5t9dXq2sLrMZ8f1XfiFZ%2F20261203%2Fus-east-1%2Foss%2Faliyun_v4_request\u0026x-oss-date=20261203T015530Z\u0026x-oss-expires=3600\u0026x-oss-signature=4029d08cc5e8181c8d78cb957612362e0accda7f435764e533d13e3d3448dea5\u0026x-oss-signature-version=OSS4-HMAC-SHA256"
+                       },
+                       {
+                           "prompt":  "Report ONLY what is literally visible in this image crop. 1) Is there any watermark, logo, signature, URL, channel handle, or text overlay of any kind? 2) If yes: transcribe the exact characters and say where in the crop it sits. 3) If no: write exactly NO TEXT OR WATERMARK. Do not describe the artwork, characters, or style otherwise.",
+                           "url":  "https://matrix-internal.oss-us-east-1.aliyuncs.com/user_file_upload_tmp%2F2026-12-03%2F76182465-8253-4de9-9358-7eb0e74e8538.png?x-oss-credential=LTAI5t9dXq2sLrMZ8f1XfiFZ%2F20261203%2Fus-east-1%2Foss%2Faliyun_v4_request\u0026x-oss-date=20261203T015532Z\u0026x-oss-expires=3600\u0026x-oss-signature=905bf3693c5c396f5586b663568ba022c873e2ef7551bb17b48a9abe14bd964c\u0026x-oss-signature-version=OSS4-HMAC-SHA256"
+                       },
+                       {
+                           "prompt":  "Report ONLY what is literally visible in this image crop. 1) Is there any watermark, logo, signature, URL, channel handle, or text overlay of any kind? 2) If yes: transcribe the exact characters and say where in the crop it sits. 3) If no: write exactly NO TEXT OR WATERMARK. Do not describe the artwork, characters, or style otherwise.",
+                           "url":  "https://matrix-internal.oss-us-east-1.aliyuncs.com/user_file_upload_tmp%2F2026-12-03%2F3d17a4fd-43d6-490e-8f12-f76af0cd7674.png?x-oss-credential=LTAI5t9dXq2sLrMZ8f1XfiFZ%2F20261203%2Fus-east-1%2Foss%2Faliyun_v4_request\u0026x-oss-date=20261203T015533Z\u0026x-oss-expires=3600\u0026x-oss-signature=268475a4d4b14700fc837249faa290d3bbe067adf06d9fd6f325902a7ac98c99\u0026x-oss-signature-version=OSS4-HMAC-SHA256"
+                       },
+                       {
+                           "prompt":  "Report ONLY what is literally visible in this image crop. 1) Is there any watermark, logo, signature, URL, channel handle, or text overlay of any kind? 2) If yes: transcribe the exact characters and say where in the crop it sits. 3) If no: write exactly NO TEXT OR WATERMARK. Do not describe the artwork, characters, or style otherwise.",
+                           "url":  "https://matrix-internal.oss-us-east-1.aliyuncs.com/user_file_upload_tmp%2F2026-12-03%2F5f5e73a2-03b4-476d-834c-391201f6662a.png?x-oss-credential=LTAI5t9dXq2sLrMZ8f1XfiFZ%2F20261203%2Fus-east-1%2Foss%2Faliyun_v4_request\u0026x-oss-date=20261203T015534Z\u0026x-oss-expires=3600\u0026x-oss-signature=3134d4ac970d1ec154632b5f501629e3d56bbe919a4fb80fdf2058a6e50d0cc4\u0026x-oss-signature-version=OSS4-HMAC-SHA256"
+                       }
+                   ]
+}

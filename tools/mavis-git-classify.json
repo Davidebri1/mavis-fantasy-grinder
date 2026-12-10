@@ -1,0 +1,1485 @@
+﻿[
+    {
+        "path":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_8473_branch",
+        "defaultBranch":  null,
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  true,
+        "dirty":  0,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "session-8473-config",
+                             "date":  "2026-11-05",
+                             "sha":  "1e85fb6",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_8474_clean_v2",
+        "defaultBranch":  "main",
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  true,
+        "dirty":  0,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "main",
+                             "date":  "2026-11-02",
+                             "sha":  "1fb1ea5",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_8474_clean_v4",
+        "defaultBranch":  "main",
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  true,
+        "dirty":  0,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "argon-oct24-5180",
+                             "date":  "2026-11-03",
+                             "sha":  "8b7188b",
+                             "upstream":  "origin/argon-oct24-5180",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "argon-oct25-41923",
+                             "date":  "2026-11-02",
+                             "sha":  "48ef903",
+                             "upstream":  "origin/argon-oct25-41923",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "main",
+                             "date":  "2026-11-02",
+                             "sha":  "b42e6e9",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\.gemini\\antigravity\\brain\\7d4cdbcc-e3c1-4eb4-808e-83535c6517b1\\scratch\\push_remaining_branches",
+        "defaultBranch":  null,
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  true,
+        "dirty":  18,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "mimo-conveyor-coverflow",
+                             "date":  "2026-11-05",
+                             "sha":  "bd85fa0",
+                             "upstream":  "origin/mimo-conveyor-coverflow",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8480-opus",
+                             "date":  "2026-11-05",
+                             "sha":  "f9ce532",
+                             "upstream":  "origin/session-8480-opus",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\.gemini\\antigravity\\scratch\\ssd-diagnostics-4812",
+        "defaultBranch":  null,
+        "remotes":  [
+
+                    ],
+        "hasIdentity":  true,
+        "dirty":  0,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "session-4812-argon",
+                             "date":  "2026-11-13",
+                             "sha":  "8616909",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-4813-hydrogen",
+                             "date":  "2026-11-13",
+                             "sha":  "5591958",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\DFS Github",
+        "defaultBranch":  "main",
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  true,
+        "dirty":  0,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "fantasy-grinder-current",
+                             "date":  "2026-11-03",
+                             "sha":  "c415472",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "fantasy-grinder/current",
+                             "date":  "2026-11-03",
+                             "sha":  "4ce4f70",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\collider COS gauntlet",
+        "defaultBranch":  "main",
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  true,
+        "dirty":  5,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "main",
+                             "date":  "2026-10-31",
+                             "sha":  "d9cdbad",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\collider_commandcode",
+        "defaultBranch":  "main",
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  true,
+        "dirty":  0,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "main",
+                             "date":  "2026-10-23",
+                             "sha":  "d71f01d",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\collider_crouton_alpha",
+        "defaultBranch":  "session-8473-argon-high",
+        "remotes":  [
+                        "github_8474",
+                        "neworigin",
+                        "origin"
+                    ],
+        "hasIdentity":  true,
+        "dirty":  0,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "a778e66-ia",
+                             "date":  "2026-10-18",
+                             "sha":  "a6555e8",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "argon-oct24-original",
+                             "date":  "2026-10-24",
+                             "sha":  "9c7dd3a",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "argon-oct25-41923",
+                             "date":  "2026-10-25",
+                             "sha":  "9edd663",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "crouton-alpha",
+                             "date":  "2026-12-03",
+                             "sha":  "b5b192a",
+                             "upstream":  "neworigin/crouton-alpha",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "feature/ambient-chat-card",
+                             "date":  "2026-11-03",
+                             "sha":  "8c745ac",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "main",
+                             "date":  "2026-10-23",
+                             "sha":  "923888c",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "port/argon-37418",
+                             "date":  "2026-11-03",
+                             "sha":  "8ed714d",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "port/flash-41923",
+                             "date":  "2026-11-03",
+                             "sha":  "c5119ce",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-37418-argon",
+                             "date":  "2026-10-25",
+                             "sha":  "9edd663",
+                             "upstream":  "origin/session-37418-argon",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-37418-dac1394",
+                             "date":  "2026-10-27",
+                             "sha":  "dac1394",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-37418-rollback-backup",
+                             "date":  "2026-11-03",
+                             "sha":  "406fec2",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-41923-flash",
+                             "date":  "2026-10-25",
+                             "sha":  "9edd663",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-41923-flash-worktree",
+                             "date":  "2026-11-03",
+                             "sha":  "795dcf2",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-52917-opus",
+                             "date":  "2026-10-24",
+                             "sha":  "f46e64d",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8474-argon-high",
+                             "date":  "2026-10-24",
+                             "sha":  "9c7dd3a",
+                             "upstream":  "origin/session-8474-argon-high",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8922-gemini-flash",
+                             "date":  "2026-11-03",
+                             "sha":  "20a2150",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\collider_flutter__CLAUDE_live-models-consensus_20260927",
+        "defaultBranch":  "main",
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  false,
+        "dirty":  40,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "main",
+                             "date":  "2026-10-18",
+                             "sha":  "a6555e8",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8473-argon-high",
+                             "date":  "2026-10-18",
+                             "sha":  "a6555e8",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8474-flash-high",
+                             "date":  "2026-10-18",
+                             "sha":  "a6555e8",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8476-argon-high",
+                             "date":  "2026-10-18",
+                             "sha":  "a6555e8",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8480-opus-high",
+                             "date":  "2026-10-18",
+                             "sha":  "a6555e8",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\collider_flutter__DEEPSEEK-V4.1-FLASH_config-form-reorderable_20261023",
+        "defaultBranch":  "main",
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  false,
+        "dirty":  36,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "main",
+                             "date":  "2026-10-18",
+                             "sha":  "a6555e8",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8473-argon-high",
+                             "date":  "2026-10-18",
+                             "sha":  "a6555e8",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_6420",
+        "defaultBranch":  "main",
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  true,
+        "dirty":  14,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "argon-orchestrator-6421",
+                             "date":  "2026-11-17",
+                             "sha":  "1240aeb",
+                             "upstream":  "origin/argon-orchestrator-6421",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "consensus-colors",
+                             "date":  "2026-11-10",
+                             "sha":  "5df2e5e",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "hydrogen-6422",
+                             "date":  "2026-11-19",
+                             "sha":  "cefd56b",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "hydrogen-6426",
+                             "date":  "2026-12-03",
+                             "sha":  "b659504",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "hydrogen-xhigh-6425",
+                             "date":  "2026-11-19",
+                             "sha":  "06c60f1",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "main",
+                             "date":  "2026-11-17",
+                             "sha":  "1240aeb",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+        "defaultBranch":  "session-8473-argon-high",
+        "remotes":  [
+                        "github_8474",
+                        "origin"
+                    ],
+        "hasIdentity":  true,
+        "dirty":  10,
+        "stashes":  1,
+        "branches":  [
+                         {
+                             "name":  "a778e66-ia",
+                             "date":  "2026-10-18",
+                             "sha":  "a6555e8",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "argon-oct24-original",
+                             "date":  "2026-10-24",
+                             "sha":  "9c7dd3a",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "argon-oct25-41923",
+                             "date":  "2026-10-25",
+                             "sha":  "9edd663",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "closeout/base-8474",
+                             "date":  "2026-12-10",
+                             "sha":  "fdae2fd",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "closeout/wp4-wp5",
+                             "date":  "2026-12-06",
+                             "sha":  "1324a0a",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "feat/auto-20261207-ced20dda",
+                             "date":  "2026-12-09",
+                             "sha":  "f32e8f5",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "feat/device-tester",
+                             "date":  "2026-12-10",
+                             "sha":  "b3f55f6",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "feat/home-consensus-voting-20261210",
+                             "date":  "2026-12-10",
+                             "sha":  "fdae2fd",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "feat/test-launcher",
+                             "date":  "2026-12-09",
+                             "sha":  "60d47f8",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "feature/ambient-chat-card",
+                             "date":  "2026-11-04",
+                             "sha":  "a0a8a71",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "feature/ambient-chat-card-v2",
+                             "date":  "2026-11-07",
+                             "sha":  "0cafe48",
+                             "upstream":  "origin/feature/ambient-chat-card-v2",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "feature/glm533flash-closeout",
+                             "date":  "2026-12-04",
+                             "sha":  "720c581",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "glm8474-fixes",
+                             "date":  "2026-11-12",
+                             "sha":  "ccfb247",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "main",
+                             "date":  "2026-10-23",
+                             "sha":  "923888c",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "port/argon-37418",
+                             "date":  "2026-11-03",
+                             "sha":  "8ed714d",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "port/flash-41923",
+                             "date":  "2026-11-03",
+                             "sha":  "c5119ce",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "rename/pane",
+                             "date":  "2026-11-23",
+                             "sha":  "1299672",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "review/oct25-41923-snapshot-2026-12-03",
+                             "date":  "2026-12-03",
+                             "sha":  "b091be6",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-37418-argon",
+                             "date":  "2026-10-25",
+                             "sha":  "9edd663",
+                             "upstream":  "origin/session-37418-argon",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-37418-dac1394",
+                             "date":  "2026-10-27",
+                             "sha":  "dac1394",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-37418-mobile-refined",
+                             "date":  "2026-11-04",
+                             "sha":  "a726951",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-37418-restored-fixed",
+                             "date":  "2026-11-04",
+                             "sha":  "a726951",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-37418-rollback-backup",
+                             "date":  "2026-11-03",
+                             "sha":  "406fec2",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-41923-flash",
+                             "date":  "2026-10-25",
+                             "sha":  "9edd663",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-41923-flash-worktree",
+                             "date":  "2026-11-06",
+                             "sha":  "44a6e7b",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-41923-verified-baseline",
+                             "date":  "2026-11-22",
+                             "sha":  "8db0b87",
+                             "upstream":  "origin/session-41923-verified-baseline",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-41924-argon-high",
+                             "date":  "2026-11-07",
+                             "sha":  "191a2e0",
+                             "upstream":  "origin/session-41924-argon-high",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-52917-opus",
+                             "date":  "2026-10-24",
+                             "sha":  "f46e64d",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8474-argon-high",
+                             "date":  "2026-10-24",
+                             "sha":  "9c7dd3a",
+                             "upstream":  "origin/session-8474-argon-high",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8492-hydrogen-high",
+                             "date":  "2026-11-23",
+                             "sha":  "1d63180",
+                             "upstream":  "origin/session-8492-hydrogen-high",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8922-gemini-flash",
+                             "date":  "2026-11-03",
+                             "sha":  "20a2150",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474\\artifacts\\mavis-collider-6420",
+        "defaultBranch":  "hydrogen-6426",
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  false,
+        "dirty":  24,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "hydrogen-6426",
+                             "date":  "2026-11-23",
+                             "sha":  "493cde1",
+                             "upstream":  "origin/hydrogen-6426",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474_CROUTON_ALPHA",
+        "defaultBranch":  "session-8473-argon-high",
+        "remotes":  [
+                        "github_8474",
+                        "origin"
+                    ],
+        "hasIdentity":  true,
+        "dirty":  164,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "a778e66-ia",
+                             "date":  "2026-10-18",
+                             "sha":  "a6555e8",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "argon-oct24-original",
+                             "date":  "2026-10-24",
+                             "sha":  "9c7dd3a",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "argon-oct25-41923",
+                             "date":  "2026-10-25",
+                             "sha":  "9edd663",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "crouton-alpha",
+                             "date":  "2026-11-03",
+                             "sha":  "6b7294e",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "feature/ambient-chat-card",
+                             "date":  "2026-11-03",
+                             "sha":  "8c745ac",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "main",
+                             "date":  "2026-10-23",
+                             "sha":  "923888c",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "port/argon-37418",
+                             "date":  "2026-11-03",
+                             "sha":  "8ed714d",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "port/flash-41923",
+                             "date":  "2026-11-03",
+                             "sha":  "c5119ce",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-37418-argon",
+                             "date":  "2026-10-25",
+                             "sha":  "9edd663",
+                             "upstream":  "origin/session-37418-argon",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-37418-dac1394",
+                             "date":  "2026-10-27",
+                             "sha":  "dac1394",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-37418-rollback-backup",
+                             "date":  "2026-11-03",
+                             "sha":  "406fec2",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-41923-flash",
+                             "date":  "2026-10-25",
+                             "sha":  "9edd663",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-41923-flash-worktree",
+                             "date":  "2026-11-03",
+                             "sha":  "795dcf2",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-52917-opus",
+                             "date":  "2026-10-24",
+                             "sha":  "f46e64d",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8474-argon-high",
+                             "date":  "2026-10-24",
+                             "sha":  "9c7dd3a",
+                             "upstream":  "origin/session-8474-argon-high",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8922-gemini-flash",
+                             "date":  "2026-11-03",
+                             "sha":  "20a2150",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE ARGON",
+        "defaultBranch":  "session-8473-argon-high",
+        "remotes":  [
+                        "github_8474",
+                        "origin"
+                    ],
+        "hasIdentity":  true,
+        "dirty":  108,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "a778e66-ia",
+                             "date":  "2026-10-18",
+                             "sha":  "a6555e8",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "argon-oct24-original",
+                             "date":  "2026-10-24",
+                             "sha":  "9c7dd3a",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "argon-oct25-41923",
+                             "date":  "2026-10-25",
+                             "sha":  "9edd663",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "feature/ambient-chat-card",
+                             "date":  "2026-11-04",
+                             "sha":  "a0a8a71",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "feature/ambient-chat-card-v2",
+                             "date":  "2026-11-04",
+                             "sha":  "216b909",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "feature/glm533flash-closeout",
+                             "date":  "2026-11-04",
+                             "sha":  "70c8f6a",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "main",
+                             "date":  "2026-10-23",
+                             "sha":  "923888c",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "port/argon-37418",
+                             "date":  "2026-11-03",
+                             "sha":  "8ed714d",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "port/flash-41923",
+                             "date":  "2026-11-03",
+                             "sha":  "c5119ce",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-37418-argon",
+                             "date":  "2026-10-25",
+                             "sha":  "9edd663",
+                             "upstream":  "origin/session-37418-argon",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-37418-dac1394",
+                             "date":  "2026-10-27",
+                             "sha":  "dac1394",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-37418-mobile-refined",
+                             "date":  "2026-11-04",
+                             "sha":  "a726951",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-37418-restored-fixed",
+                             "date":  "2026-11-04",
+                             "sha":  "a726951",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-37418-rollback-backup",
+                             "date":  "2026-11-03",
+                             "sha":  "406fec2",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-41923-flash",
+                             "date":  "2026-10-25",
+                             "sha":  "9edd663",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-41923-flash-worktree",
+                             "date":  "2026-11-04",
+                             "sha":  "459e486",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-52917-opus",
+                             "date":  "2026-10-24",
+                             "sha":  "f46e64d",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8474-argon-high",
+                             "date":  "2026-10-24",
+                             "sha":  "9c7dd3a",
+                             "upstream":  "origin/session-8474-argon-high",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8510-prd5-compliance",
+                             "date":  "2026-11-10",
+                             "sha":  "2687798",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8922-gemini-flash",
+                             "date":  "2026-11-03",
+                             "sha":  "20a2150",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\collider_flutter_CLAUDE_20261020",
+        "defaultBranch":  "session-8473-argon-high",
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  false,
+        "dirty":  0,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "main",
+                             "date":  "2026-11-03",
+                             "sha":  "6fe234a",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-41928-argon",
+                             "date":  "2026-11-03",
+                             "sha":  "6fe234a",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-41929-neon",
+                             "date":  "2026-11-03",
+                             "sha":  "6fe234a",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-41930-argon",
+                             "date":  "2026-11-03",
+                             "sha":  "6fe234a",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-41930-hydrogen",
+                             "date":  "2026-12-03",
+                             "sha":  "c13ed3d",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\collider_flutter_raycast\\Collider_source_v8.4",
+        "defaultBranch":  "main",
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  true,
+        "dirty":  1,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "main",
+                             "date":  "2026-11-03",
+                             "sha":  "c0477d2",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "qa/v8.4-fixes",
+                             "date":  "2026-11-03",
+                             "sha":  "c0477d2",
+                             "upstream":  "origin/qa/v8.4-fixes",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\collider-source-Mimo",
+        "defaultBranch":  "main",
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  false,
+        "dirty":  8,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "main",
+                             "date":  "2026-12-03",
+                             "sha":  "9b05972",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\GitHub\\collider-flutter-claude",
+        "defaultBranch":  "main",
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  false,
+        "dirty":  0,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "main",
+                             "date":  "2026-10-20",
+                             "sha":  "81c3bff",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\GitHub\\collider-source-DS",
+        "defaultBranch":  "main",
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  false,
+        "dirty":  0,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "integration/best-of-branches",
+                             "date":  "2026-10-15",
+                             "sha":  "9df22fd",
+                             "upstream":  "origin/integration/best-of-branches",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "main",
+                             "date":  "2026-10-19",
+                             "sha":  "9b76d0c",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\glm533flash-collider",
+        "defaultBranch":  "main",
+        "remotes":  [
+                        "oldclaude",
+                        "origin"
+                    ],
+        "hasIdentity":  true,
+        "dirty":  1,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "main",
+                             "date":  "2026-12-03",
+                             "sha":  "13049f9",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\gtoons",
+        "defaultBranch":  null,
+        "remotes":  [
+
+                    ],
+        "hasIdentity":  true,
+        "dirty":  450,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "session-6264-m19-520-conquest-lane-hud-foil-ui-art-cert",
+                             "date":  "2026-11-24",
+                             "sha":  "de9ae19",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-6312-m19-520-conquest-lane-hud-foil-ui-art-cert",
+                             "date":  "2026-11-24",
+                             "sha":  "de9ae19",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-6360-m19-cert-m20-polish",
+                             "date":  "2026-11-24",
+                             "sha":  "de9ae19",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-6412-m19-cert-m20-polish",
+                             "date":  "2026-11-24",
+                             "sha":  "de9ae19",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-6460-m20-560-cards-factions-polish",
+                             "date":  "2026-11-24",
+                             "sha":  "de9ae19",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-6512-m20-560-cards-factions-polish",
+                             "date":  "2026-11-24",
+                             "sha":  "de9ae19",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-6568-m20-560-cards-factions-polish",
+                             "date":  "2026-11-24",
+                             "sha":  "de9ae19",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-6612-m20-560-cards-polish-cert",
+                             "date":  "2026-11-24",
+                             "sha":  "de9ae19",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\mavis-collider-6420",
+        "defaultBranch":  "hydrogen-6426",
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  false,
+        "dirty":  4,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "hydrogen-6426",
+                             "date":  "2026-12-03",
+                             "sha":  "a6cb0f0",
+                             "upstream":  "origin/hydrogen-6426",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\mavis-fantasy-grinder",
+        "defaultBranch":  "main",
+        "remotes":  [
+                        "monorepo",
+                        "origin"
+                    ],
+        "hasIdentity":  true,
+        "dirty":  0,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "main",
+                             "date":  "2026-11-05",
+                             "sha":  "55d54e9",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\mavis-flutter-app-cloud-workspace-2026-12-07\\mavis",
+        "defaultBranch":  "main",
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  false,
+        "dirty":  40,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "main",
+                             "date":  "2026-12-01",
+                             "sha":  "969c975",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\The_Seer",
+        "defaultBranch":  "main",
+        "remotes":  [
+
+                    ],
+        "hasIdentity":  false,
+        "dirty":  0,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "main",
+                             "date":  "2026-12-03",
+                             "sha":  "0396e9d",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\Documents\\The_Seer_GPT6",
+        "defaultBranch":  "main",
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  false,
+        "dirty":  1,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "main",
+                             "date":  "2026-12-03",
+                             "sha":  "0396e9d",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8238-gpt6-figma",
+                             "date":  "2026-12-05",
+                             "sha":  "5698639",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8239-gpt6-product",
+                             "date":  "2026-12-06",
+                             "sha":  "c7d7795",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "session-8240-gpt6-wallpaper",
+                             "date":  "2026-12-06",
+                             "sha":  "a29b2d4",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    },
+    {
+        "path":  "C:\\Users\\D\\mavis-outlier",
+        "defaultBranch":  "main",
+        "remotes":  [
+                        "origin"
+                    ],
+        "hasIdentity":  true,
+        "dirty":  269,
+        "stashes":  0,
+        "branches":  [
+                         {
+                             "name":  "feature/flow-collider-themes-batch1",
+                             "date":  "2026-12-10",
+                             "sha":  "26063f8",
+                             "upstream":  "origin/feature/flow-collider-themes-batch1",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "feature/mavis-dreamtop-teaser-site",
+                             "date":  "2026-12-09",
+                             "sha":  "4c66a63",
+                             "upstream":  "",
+                             "ahead":  -1,
+                             "behind":  -1
+                         },
+                         {
+                             "name":  "main",
+                             "date":  "2026-11-27",
+                             "sha":  "703df15",
+                             "upstream":  "origin/main",
+                             "ahead":  -1,
+                             "behind":  -1
+                         }
+                     ]
+    }
+]

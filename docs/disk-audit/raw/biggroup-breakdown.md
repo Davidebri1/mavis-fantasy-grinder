@@ -101,11 +101,11 @@
 - 0 MB  C:\Users\D\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\vm_bundles\claudevm.bundle\.initrd.origin
 - 0 MB  C:\Users\D\AppData\Local\Claude-Data\claude_pzs8sxrjxfjjc\vm_bundles\claudevm.bundle\.cowork-adopted
 
-## Google (Chrome+DriveFS+Gemini)  |  C:\Users\D\AppData\Local\Google  |  OK  |  11744.2 MB  |  94019 files
+## Google (Chrome+DriveFS+Gemini)  |  C:\Users\D\AppData\Local\Google  |  OK  |  11747.5 MB  |  94021 files
 
 **Largest immediate subfolders**
-- 6644.01 MB  C:\Users\D\AppData\Local\Google\Chrome
-- 2053.86 MB  C:\Users\D\AppData\Local\Google\DriveFS
+- 6644.06 MB  C:\Users\D\AppData\Local\Google\Chrome
+- 2057.16 MB  C:\Users\D\AppData\Local\Google\DriveFS
 - 1141.82 MB  C:\Users\D\AppData\Local\Google\Gemini
 - 782.16 MB  C:\Users\D\AppData\Local\Google\AndroidStudio2026.1.1
 - 708.89 MB  C:\Users\D\AppData\Local\Google\Cloud SDK
@@ -124,13 +124,13 @@
 - 166.46 MB  C:\Users\D\AppData\Local\Google\DriveFS\110493989323542171516\metadata_sqlite_db
 - 118.88 MB  C:\Users\D\AppData\Local\Google\Chrome\User Data\component_crx_cache\a705f7116a25cb3cae0417c36c8f818d7929830c964f8031ffdb4e86db644005
 - 74.99 MB  C:\Users\D\AppData\Local\Google\DriveFS\105658324584414152402\metadata_sqlite_db-wal
-- 74.61 MB  C:\Users\D\AppData\Local\Google\DriveFS\105658324584414152402\metadata_sqlite_db
+- 74.66 MB  C:\Users\D\AppData\Local\Google\DriveFS\105658324584414152402\metadata_sqlite_db
 - 68.17 MB  C:\Users\D\AppData\Local\Google\DriveFS\105658324584414152402\mirror_metadata_sqlite.db-wal
 
-## opencode scratch  |  C:\Users\D\.local\share\opencode  |  OK  |  7666.9 MB  |  257266 files
+## opencode scratch  |  C:\Users\D\.local\share\opencode  |  OK  |  6081.2 MB  |  193535 files
 
 **Largest immediate subfolders**
-- 6576.44 MB  C:\Users\D\.local\share\opencode\worktree
+- 4990.71 MB  C:\Users\D\.local\share\opencode\worktree
 - 751.97 MB  C:\Users\D\.local\share\opencode\snapshot
 - 289.69 MB  C:\Users\D\.local\share\opencode\(root files)
 - 48.56 MB  C:\Users\D\.local\share\opencode\log
@@ -147,9 +147,9 @@
 - 52.64 MB  C:\Users\D\.local\share\opencode\worktree\c105e5fa0c05ccd77deee8aee0db82f35cd05998\glm533flash-closeout\.dart_tool\flutter_build\5bab1c040409252d2f6c19fb8b99eee1\app.dill
 - 48.56 MB  C:\Users\D\.local\share\opencode\log\opencode.log
 - 47.35 MB  C:\Users\D\.local\share\opencode\snapshot\221c160e7278031e2c84b6fd6044b73153b3f471\140f412148dc3d3b713e0d945bd14eb110adc1cb\objects\pack\pack-88c37532f60aed872aa7ad2e58c80b629a6b75b9.pack
-- 44.08 MB  C:\Users\D\.local\share\opencode\worktree\7096effdddea9fada5d3cca9be6b6e84fbe49327\sharp-raccoon\node_modules\@shopify\react-native-skia\libs\apple\libskia.xcframework\tvos-arm64_arm64e_x86_64-simulator\libskia.a
-- 44.08 MB  C:\Users\D\.local\share\opencode\worktree\85fbd8c4e9ae6df7e3c54ec7c138580fd91c50ac\parallel-openrouter-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning-fre\collider\node_modules\@shopify\react-native-skia\libs\apple\libskia.xcframework\ios-arm64_arm64e_x86_64-simulator\libskia.a
-- 44.08 MB  C:\Users\D\.local\share\opencode\worktree\85fbd8c4e9ae6df7e3c54ec7c138580fd91c50ac\parallel-openrouter-nvidia-nemotron-3-nano-omni-30b-a3b-reasoning-fre\collider\node_modules\@shopify\react-native-skia\libs\apple\libskia.xcframework\tvos-arm64_arm64e_x86_64-simulator\libskia.a
+- 40.28 MB  C:\Users\D\.local\share\opencode\snapshot\7096effdddea9fada5d3cca9be6b6e84fbe49327\cc7fa5f7fdaff19ff0116cbc9c5e10b2a6576c12\index
+- 39.87 MB  C:\Users\D\.local\share\opencode\worktree\c105e5fa0c05ccd77deee8aee0db82f35cd05998\worktree-a778e66\.dart_tool\flutter_build\3680b046cb908431d99953744b611610\app.dill
+- 39.64 MB  C:\Users\D\.local\share\opencode\snapshot\221c160e7278031e2c84b6fd6044b73153b3f471\35adadbb0f2b5707cf9cfa694c0e65198faa8e62\objects\pack\pack-5c705b6224b8c60d5a21103cde40cbe38c64e05d.pack
 
 ## Unsloth weights  |  C:\Users\D\.unsloth  |  OK  |  7856.4 MB  |  72780 files
 
@@ -201,14 +201,14 @@
 - 224.51 MB  C:\Users\D\AppData\Local\Programs\MiniMax Code\MiniMax Code.exe
 - 224.19 MB  C:\Users\D\AppData\Local\Programs\cursor\Cursor.exe
 
-## Microsoft (VSCode/Edge)  |  C:\Users\D\AppData\Local\Microsoft  |  OK  |  4757.1 MB  |  50688 files
+## Microsoft (VSCode/Edge)  |  C:\Users\D\AppData\Local\Microsoft  |  OK  |  4756.9 MB  |  50682 files
 
 **Largest immediate subfolders**
 - 2387.58 MB  C:\Users\D\AppData\Local\Microsoft\Edge
 - 1279.14 MB  C:\Users\D\AppData\Local\Microsoft\WinGet
 - 435.7 MB  C:\Users\D\AppData\Local\Microsoft\PowerToys
 - 301.6 MB  C:\Users\D\AppData\Local\Microsoft\TypeScript
-- 287.31 MB  C:\Users\D\AppData\Local\Microsoft\Windows
+- 287.11 MB  C:\Users\D\AppData\Local\Microsoft\Windows
 - 31.98 MB  C:\Users\D\AppData\Local\Microsoft\TeamsMeetingAdd-in
 - 27.96 MB  C:\Users\D\AppData\Local\Microsoft\TeamsMeetingAddinMsis
 - 2.57 MB  C:\Users\D\AppData\Local\Microsoft\Internet Explorer
@@ -283,7 +283,7 @@
 - 125.31 MB  C:\Users\D\Downloads\16676804_3840_2160_25fps.mp4
 - 119.51 MB  C:\Users\D\Downloads\bedroom-dystopian-cyberpunk-city-moewalls-com.mp4
 
-## AppData Roaming  |  C:\Users\D\AppData\Roaming  |  OK  |  11013.4 MB  |  199854 files
+## AppData Roaming  |  C:\Users\D\AppData\Roaming  |  OK  |  11013.5 MB  |  199855 files
 
 **Largest immediate subfolders**
 - 2044.7 MB  C:\Users\D\AppData\Roaming\Code
@@ -296,7 +296,7 @@
 - 431.37 MB  C:\Users\D\AppData\Roaming\Figma
 - 428.98 MB  C:\Users\D\AppData\Roaming\forgoodai
 - 287.54 MB  C:\Users\D\AppData\Roaming\ai.opencode.desktop
-- 238.76 MB  C:\Users\D\AppData\Roaming\MiniMax Agent
+- 238.88 MB  C:\Users\D\AppData\Roaming\MiniMax Agent
 - 227.97 MB  C:\Users\D\AppData\Roaming\gemini
 
 **Largest files**
@@ -313,35 +313,35 @@
 - 65.15 MB  C:\Users\D\AppData\Roaming\kimi-desktop\daimon-bundle\runtime\uv\uv.exe
 - 57.44 MB  C:\Users\D\AppData\Roaming\Kiro\User\globalStorage\fwcd.kotlin\langServerInstall\server\lib\kotlin-compiler-2.1.0.jar
 
-## Documents (all trees)  |  C:\Users\D\Documents  |  OK  |  54314.9 MB  |  582755 files
+## Documents (all trees)  |  C:\Users\D\Documents  |  OK  |  56173.7 MB  |  586406 files
 
 **Largest immediate subfolders**
-- 5502.56 MB  C:\Users\D\Documents\collider_flutter_ARGON_8474
+- 5664.08 MB  C:\Users\D\Documents\collider_flutter_ARGON_8474
 - 4960.52 MB  C:\Users\D\Documents\(root files)
 - 4788.04 MB  C:\Users\D\Documents\collider aggregated projects eval
 - 2709.36 MB  C:\Users\D\Documents\01_Active_Projects
 - 2451.1 MB  C:\Users\D\Documents\collider_flutter_CLAUDE ARGON
 - 2065.58 MB  C:\Users\D\Documents\collider_source_builds
 - 1951.82 MB  C:\Users\D\Documents\collider_crouton_alpha
+- 1781.2 MB  C:\Users\D\Documents\collider-source-Mimo
 - 1678.82 MB  C:\Users\D\Documents\Collider Figma Consolidated
 - 1676.53 MB  C:\Users\D\Documents\Codex
 - 1555.82 MB  C:\Users\D\Documents\collider_flutter_CLAUDE_20261020
 - 1287.65 MB  C:\Users\D\Documents\The_Seer
-- 1140.6 MB  C:\Users\D\Documents\collider_flutter_raycast
 
 **Largest files**
 - 364.7 MB  C:\Users\D\Documents\collider_flutter_ARGON_8474\.git\objects\pack\pack-ad4702efd66890f9a313f1912df1e43e762ed126.pack
 - 362.75 MB  C:\Users\D\Documents\collider aggregated projects eval\mavis-flow-curate\loop-clean\zen-bamboo-forest-moewalls-com.mp4
 - 306.4 MB  C:\Users\D\Documents\collider_flutter_raycast\Collider_source_v8.4\.git\objects\pack\pack-d442af1cfcd15c639e09e36e60997b4789524fbd.pack
+- 275.66 MB  C:\Users\D\Documents\collider_flutter__CLAUDE_live-models-consensus_20260927\.git\objects\pack\pack-c61b33f03727ba48be40fde20509e434c18adeff.pack
+- 275.66 MB  C:\Users\D\Documents\collider_flutter__DEEPSEEK-V4.1-FLASH_config-form-reorderable_20261023\.git\objects\pack\pack-c61b33f03727ba48be40fde20509e434c18adeff.pack
 - 274.14 MB  C:\Users\D\Documents\MiniMax Code Setup 3.1.16-x64.exe
 - 269.96 MB  C:\Users\D\Documents\collider_flutter_CLAUDE_20261020\.git\objects\pack\pack-2a8880e632bac0d4c7e6562c388c80b0a3b39ea6.pack
 - 269.83 MB  C:\Users\D\Documents\collider_crouton_alpha\.git\objects\pack\pack-234cd89822a33d7950c871d599e7db04b46119b5.pack
+- 269.83 MB  C:\Users\D\Documents\collider_flutter_ARGON_8474_CROUTON_ALPHA\.git\objects\pack\pack-234cd89822a33d7950c871d599e7db04b46119b5.pack
 - 269.8 MB  C:\Users\D\Documents\glm533flash-collider\.git\objects\pack\pack-f487bac0d8e6af258052feb2e719c087562ea435.pack
 - 269.47 MB  C:\Users\D\Documents\collider_flutter_CLAUDE ARGON\.git\objects\pack\pack-a907ee400e3b116ae67cb3bcd2ce27a1a15b4f5e.pack
 - 258.01 MB  C:\Users\D\Documents\mavis-flutter-app-cloud-workspace-2026-12-07\mavis-workspace-export-FULL.tar.gz
-- 222.07 MB  C:\Users\D\Documents\glm533flash-collider.zip
-- 210.54 MB  C:\Users\D\Documents\collider-source-Mimo\.git\objects\pack\pack-986cb1ac6c1e9ba28f7e3b54f06e856ef02805a7.pack
-- 205.51 MB  C:\Users\D\Documents\285663.mp4
 
 ## collider-bg-pipeline  |  C:\Users\D\.collider-bg-pipeline  |  OK  |  3611.8 MB  |  1222 files
 
@@ -394,10 +394,10 @@
 - 36.46 MB  C:\Users\D\Pictures\Pixel Cityscape.png
 - 35.59 MB  C:\Users\D\Pictures\Assets for Collider BG\Unprocessed Wallpaper Photos\lex-brogan-PtcnJbrDirU-unsplash.jpg
 
-## dartServer cache  |  C:\Users\D\AppData\Local\.dartServer  |  OK  |  2026.3 MB  |  130025 files
+## dartServer cache  |  C:\Users\D\AppData\Local\.dartServer  |  OK  |  2034.3 MB  |  130055 files
 
 **Largest immediate subfolders**
-- 2024.69 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver
+- 2032.61 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver
 - 1.65 MB  C:\Users\D\AppData\Local\.dartServer\.plugin_manager
 - 0 MB  C:\Users\D\AppData\Local\.dartServer\.instrumentation
 
@@ -407,20 +407,21 @@
 - 11.37 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver\d3\d31619b22166c56194aa150bffbc5b93.linked
 - 10.89 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver\b5524a3039c8cd8a57432a27d976802d.linked-temp-24796
 - 10.89 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver\b5\b5524a3039c8cd8a57432a27d976802d.linked
-- 7.48 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver\b96a80c251ad6f04571f89f854b7f06d.linked-temp-35424
-- 7.48 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver\b96a80c251ad6f04571f89f854b7f06d.linked-temp-40396
-- 7.48 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver\b96a80c251ad6f04571f89f854b7f06d.linked-temp-42320
-- 7.48 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver\b96a80c251ad6f04571f89f854b7f06d.linked-temp-43676
-- 7.48 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver\b96a80c251ad6f04571f89f854b7f06d.linked-temp-21604
-- 7.48 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver\b96a80c251ad6f04571f89f854b7f06d.linked-temp-61856
-- 7.48 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver\b96a80c251ad6f04571f89f854b7f06d.linked-temp-66592
+- 7.48 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver\b96a80c251ad6f04571f89f854b7f06d.linked-temp-27676
+- 7.48 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver\b96a80c251ad6f04571f89f854b7f06d.linked-temp-25336
+- 7.48 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver\b96a80c251ad6f04571f89f854b7f06d.linked-temp-28176
+- 7.48 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver\b96a80c251ad6f04571f89f854b7f06d.linked-temp-28544
+- 7.48 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver\b96a80c251ad6f04571f89f854b7f06d.linked-temp-30380
+- 7.48 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver\b96a80c251ad6f04571f89f854b7f06d.linked-temp-28504
+- 7.48 MB  C:\Users\D\AppData\Local\.dartServer\.analysis-driver\b96a80c251ad6f04571f89f854b7f06d.linked-temp-24180
 
-## Temp  |  C:\Users\D\AppData\Local\Temp  |  OK  |  3714.3 MB  |  21021 files
+## Temp  |  C:\Users\D\AppData\Local\Temp  |  OK  |  4095.7 MB  |  21223 files
 
 **Largest immediate subfolders**
 - 575.02 MB  C:\Users\D\AppData\Local\Temp\flutter_tools.80798fad
 - 508.53 MB  C:\Users\D\AppData\Local\Temp\collider-launcher-edge-20261208-212216
-- 334.28 MB  C:\Users\D\AppData\Local\Temp\(root files)
+- 372.97 MB  C:\Users\D\AppData\Local\Temp\flutter_tools.3d539d84
+- 334.31 MB  C:\Users\D\AppData\Local\Temp\(root files)
 - 269.49 MB  C:\Users\D\AppData\Local\Temp\flutter_tools.9afb923c
 - 246.41 MB  C:\Users\D\AppData\Local\Temp\flutter_tools.b1a56882
 - 153.89 MB  C:\Users\D\AppData\Local\Temp\collider-baseline-8474
@@ -429,26 +430,25 @@
 - 92.54 MB  C:\Users\D\AppData\Local\Temp\mavis-allprof-33760
 - 60.39 MB  C:\Users\D\AppData\Local\Temp\mavis-test-prof-46484
 - 55.64 MB  C:\Users\D\AppData\Local\Temp\mavis-p2-37680
-- 50.21 MB  C:\Users\D\AppData\Local\Temp\collider-launcher-chrome-20261208-213235
 
 **Largest files**
 - 155.47 MB  C:\Users\D\AppData\Local\Temp\collider-launcher-edge-20261208-212216\component_crx_cache\f081de18a604e95a175eaf4dd91b35b7f17ad4de24ee2f20eeb034c979bbcccb
 - 142.88 MB  C:\Users\D\AppData\Local\Temp\collider-baseline-8474.tar
-- 134.75 MB  C:\Users\D\AppData\Local\Temp\flutter_tools.9afb923c\flutter_test_compiler.3c0a5f9f\output.dill
 - 134.75 MB  C:\Users\D\AppData\Local\Temp\flutter_tools.9afb923c\flutter_test_listener.ce2d35b9\listener.dart.dill
+- 134.75 MB  C:\Users\D\AppData\Local\Temp\flutter_tools.9afb923c\flutter_test_compiler.3c0a5f9f\output.dill
 - 131.5 MB  C:\Users\D\AppData\Local\Temp\flutter_tools.b1a56882\flutter_test_compiler.1239d987\output.dill
 - 124.36 MB  C:\Users\D\AppData\Local\Temp\flutter_tools.80798fad\flutter_test_listener.aa38d7e5\listener.dart.dill
+- 124.34 MB  C:\Users\D\AppData\Local\Temp\flutter_tools.3d539d84\flutter_test_compiler.65aefad8\output.dill
+- 124.32 MB  C:\Users\D\AppData\Local\Temp\flutter_tools.3d539d84\flutter_test_listener.9dd9cab3\listener.dart.dill
 - 124.32 MB  C:\Users\D\AppData\Local\Temp\flutter_tools.80798fad\flutter_test_listener.5904c7b5\listener.dart.dill
+- 124.29 MB  C:\Users\D\AppData\Local\Temp\flutter_tools.3d539d84\flutter_test_listener.5a8b55e3\listener.dart.dill
 - 124.28 MB  C:\Users\D\AppData\Local\Temp\flutter_tools.80798fad\flutter_test_listener.9711c3e0\listener.dart.dill
 - 124.27 MB  C:\Users\D\AppData\Local\Temp\flutter_tools.80798fad\flutter_test_compiler.e628d8c4\output.dill
-- 114.89 MB  C:\Users\D\AppData\Local\Temp\flutter_tools.b1a56882\flutter_test_listener.99a62ecd\listener.dart.dill
-- 87.24 MB  C:\Users\D\AppData\Local\Temp\d3e35031-d738-4e5a-99d1-773fdb6f4123.tmp
-- 77.77 MB  C:\Users\D\AppData\Local\Temp\flutter_tools.80798fad\flutter_test_listener.2343581e\listener.dart.dill
 
-## Packages (UWP)  |  C:\Users\D\AppData\Local\Packages  |  OK  |  2806.1 MB  |  28382 files
+## Packages (UWP)  |  C:\Users\D\AppData\Local\Packages  |  OK  |  2806.7 MB  |  28383 files
 
 **Largest immediate subfolders**
-- 1237.51 MB  C:\Users\D\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0
+- 1238.12 MB  C:\Users\D\AppData\Local\Packages\OpenAI.Codex_2p2nqsd0c76g0
 - 268.47 MB  C:\Users\D\AppData\Local\Packages\Clipchamp.Clipchamp_yxz26nhyzhsrt
 - 252.33 MB  C:\Users\D\AppData\Local\Packages\Claude_pzs8sxrjxfjjc
 - 244.09 MB  C:\Users\D\AppData\Local\Packages\Raycast.Raycast_qypenmj9wpt2a
@@ -502,7 +502,7 @@
 - 24.43 MB  C:\Users\D\AppData\Local\hermes\hermes-agent\node_modules\electron\dist\dxcompiler.dll
 - 23.04 MB  C:\Users\D\AppData\Local\hermes\hermes-agent\node_modules\@tabler\icons-react\dist\cjs\tabler-icons-react.cjs.map
 
-## Pub cache  |  C:\Users\D\AppData\Local\Pub  |  OK  |  1398 MB  |  52507 files
+## Pub cache  |  C:\Users\D\AppData\Local\Pub  |  OK  |  1398 MB  |  52508 files
 
 **Largest immediate subfolders**
 - 1398 MB  C:\Users\D\AppData\Local\Pub\Cache
@@ -521,12 +521,12 @@
 - 21.22 MB  C:\Users\D\AppData\Local\Pub\Cache\hosted\pub.dev\sherpa_onnx_android_arm64-1.13.8\android\src\main\jniLibs\arm64-v8a\libonnxruntime.so
 - 19.98 MB  C:\Users\D\AppData\Local\Pub\Cache\hosted\pub.dev\lucide_icons_flutter-3.1.25\assets\lucide.svg
 
-## npm cache  |  C:\Users\D\AppData\Local\npm-cache  |  OK  |  1318.9 MB  |  40261 files
+## npm cache  |  C:\Users\D\AppData\Local\npm-cache  |  OK  |  1318.9 MB  |  40258 files
 
 **Largest immediate subfolders**
 - 778.3 MB  C:\Users\D\AppData\Local\npm-cache\_npx
 - 540.61 MB  C:\Users\D\AppData\Local\npm-cache\_cacache
-- 0.02 MB  C:\Users\D\AppData\Local\npm-cache\_logs
+- 0.01 MB  C:\Users\D\AppData\Local\npm-cache\_logs
 - 0 MB  C:\Users\D\AppData\Local\npm-cache\(root files)
 
 **Largest files**
@@ -806,18 +806,18 @@
 - 5.19 MB  C:\Users\D\.agent-browser\browsers\chrome-151.0.7922.77\vk_swiftshader.dll
 - 5.19 MB  C:\Users\D\.agent-browser\browsers\chrome-151.0.7922.138\vk_swiftshader.dll
 
-## mavis-outlier workspace  |  C:\Users\D\mavis-outlier  |  OK  |  866.3 MB  |  8318 files
+## mavis-outlier workspace  |  C:\Users\D\mavis-outlier  |  OK  |  903.3 MB  |  8456 files
 
 **Largest immediate subfolders**
 - 191.12 MB  C:\Users\D\mavis-outlier\mavis-chrome-alias
-- 174.24 MB  C:\Users\D\mavis-outlier\docs
+- 175.06 MB  C:\Users\D\mavis-outlier\docs
 - 170.42 MB  C:\Users\D\mavis-outlier\backend
-- 73.85 MB  C:\Users\D\mavis-outlier\.tmp-audit
-- 63.14 MB  C:\Users\D\mavis-outlier\.git
+- 73.86 MB  C:\Users\D\mavis-outlier\.tmp-audit
+- 67.79 MB  C:\Users\D\mavis-outlier\.git
 - 61.84 MB  C:\Users\D\mavis-outlier\frontend
+- 50.44 MB  C:\Users\D\mavis-outlier\mavis-live-wallpaper
 - 36.93 MB  C:\Users\D\mavis-outlier\.worktrees
 - 32.81 MB  C:\Users\D\mavis-outlier\mavis-flow-library
-- 18.94 MB  C:\Users\D\mavis-outlier\mavis-live-wallpaper
 - 16.38 MB  C:\Users\D\mavis-outlier\.superpowers
 - 12.18 MB  C:\Users\D\mavis-outlier\.mavis
 - 12.17 MB  C:\Users\D\mavis-outlier\mavis-market-poster-restore
@@ -836,14 +836,14 @@
 - 11.15 MB  C:\Users\D\mavis-outlier\backend\django\node_modules\@esbuild\win32-x64\esbuild.exe
 - 7.24 MB  C:\Users\D\mavis-outlier\.tmp-audit\collider-build-glm533.remote.js
 
-## codex  |  C:\Users\D\.codex  |  OK  |  704 MB  |  17860 files
+## codex  |  C:\Users\D\.codex  |  OK  |  718.3 MB  |  18037 files
 
 **Largest immediate subfolders**
 - 240.9 MB  C:\Users\D\.codex\plugins
 - 155.91 MB  C:\Users\D\.codex\.tmp
 - 137.78 MB  C:\Users\D\.codex\sessions
-- 95.17 MB  C:\Users\D\.codex\dictation-history
-- 49.55 MB  C:\Users\D\.codex\(root files)
+- 108.87 MB  C:\Users\D\.codex\dictation-history
+- 50.22 MB  C:\Users\D\.codex\(root files)
 - 7.03 MB  C:\Users\D\.codex\cache
 - 6.87 MB  C:\Users\D\.codex\skills
 - 5.85 MB  C:\Users\D\.codex\vendor_imports
@@ -862,8 +862,8 @@
 - 14.6 MB  C:\Users\D\.codex\plugins\cache\claude-plugins-official\remember\0.43.1\.git\objects\pack\pack-8133cc2e9df93e7351d497fb6af0926eaccb9425.pack
 - 14.07 MB  C:\Users\D\.codex\thread_history_1.sqlite
 - 12.7 MB  C:\Users\D\.codex\sessions\2026\12\07\rollout-2026-12-07T00-51-21-01a24f0e-84db-7cf2-ae35-ef2fa2b02908.jsonl
-- 10.62 MB  C:\Users\D\.codex\plugins\cache\browserbase\functions\0.0.1\.git\objects\pack\pack-df223582cc2f27ad24a652bf2d7b6ef0cdeeb879.pack
 - 10.62 MB  C:\Users\D\.codex\plugins\cache\browserbase\safe-browser\0.0.1\.git\objects\pack\pack-df223582cc2f27ad24a652bf2d7b6ef0cdeeb879.pack
+- 10.62 MB  C:\Users\D\.codex\plugins\cache\browserbase\functions\0.0.1\.git\objects\pack\pack-df223582cc2f27ad24a652bf2d7b6ef0cdeeb879.pack
 - 10.62 MB  C:\Users\D\.codex\plugins\cache\browserbase\webmcp-gen\0.0.1\.git\objects\pack\pack-df223582cc2f27ad24a652bf2d7b6ef0cdeeb879.pack
 
 ## vscode  |  C:\Users\D\.vscode  |  OK  |  475.5 MB  |  10443 files
@@ -917,31 +917,31 @@
 - 4.29 MB  C:\Users\D\node_modules\lovable-tagger\node_modules\tailwindcss\peers\index.js
 - 4.2 MB  C:\Users\D\node_modules\hermes-compiler\hermesc\linux64-bin\hermesc
 
-## Recycle Bin  |  C:\$Recycle.Bin  |  OK  |  20.9 MB  |  135 files
+## Recycle Bin  |  C:\$Recycle.Bin  |  OK  |  3065.8 MB  |  135104 files
 
 **Largest immediate subfolders**
-- 20.91 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001
+- 3065.75 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001
 
 **Largest files**
-- 6.1 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\.����001100000000436dc4a45ca45e953ace
-- 3.44 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\.����00030000002d1c689e208db51470061e
-- 1.72 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$RI692H9.png
-- 1.57 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$RWFINK9.png
-- 1.41 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$RN3XVH7.png
-- 1.26 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$RQ0VS6K.png
-- 1.24 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$RF6JKWA.png
-- 1 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$RCX2VKZ\captures\main-405w.png
-- 0.75 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$RCX2VKZ\captures\s2-375w.png
-- 0.55 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$RBIJD78.png
-- 0.54 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$ROUUWO8.png
-- 0.49 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\.����00840000000062f65d3f7392e0602273
+- 283.03 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$RQ19GO4\b0452c62c1ed3d730ad25c83450d09c6914353c7\15d596d2cfee23089c3a477f1b44e6d2ddd7af55\objects\pack\pack-a01551ff6f426c755ce1a1bc615f15f8c32f9172.pack
+- 48.56 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$R06WMGJ\opencode.log
+- 47.35 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$RQ19GO4\221c160e7278031e2c84b6fd6044b73153b3f471\140f412148dc3d3b713e0d945bd14eb110adc1cb\objects\pack\pack-88c37532f60aed872aa7ad2e58c80b629a6b75b9.pack
+- 44.08 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$RL3ONA3\react-native-skia\libs\apple\libskia.xcframework\ios-arm64_arm64e_x86_64-simulator\libskia.a
+- 44.08 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$RL3ONA3\react-native-skia\libs\apple\libskia.xcframework\tvos-arm64_arm64e_x86_64-simulator\libskia.a
+- 40.28 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$RQ19GO4\7096effdddea9fada5d3cca9be6b6e84fbe49327\cc7fa5f7fdaff19ff0116cbc9c5e10b2a6576c12\index
+- 39.64 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$RQ19GO4\221c160e7278031e2c84b6fd6044b73153b3f471\35adadbb0f2b5707cf9cfa694c0e65198faa8e62\objects\pack\pack-5c705b6224b8c60d5a21103cde40cbe38c64e05d.pack
+- 34.92 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$RQ19GO4\221c160e7278031e2c84b6fd6044b73153b3f471\1ffb5663def614e180b98ef2abc96365696b0f46\objects\pack\pack-4f7699608f47bb51c6a63a1ad108ff94992200bd.pack
+- 33.69 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$RQ19GO4\221c160e7278031e2c84b6fd6044b73153b3f471\f065f2c5e56216f60588aac1f0c1a39f441751ee\objects\pack\pack-d441483c4b94cfb6a3a1610e1f537ed1c99323ea.pack
+- 29.93 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$RL3ONA3\react-native-skia\libs\apple\libskia.xcframework\macos-arm64_x86_64\libskia.a
+- 29.39 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$R9NHXCG\ngrok-bin-win32-x64\ngrok.exe
+- 27.7 MB  C:\$Recycle.Bin\S-1-5-21-3894765309-2855102836-1653873941-1001\$RL3ONA3\react-native-skia\libs\apple\libskia.xcframework\ios-arm64_arm64e\libskia.a
 
-## Windows  |  C:\Windows  |  OK  |  34458.4 MB  |  178123 files
+## Windows  |  C:\Windows  |  OK  |  34462.8 MB  |  178122 files
 
 **Largest immediate subfolders**
 - 17066.78 MB  C:\Windows\WinSxS
-- 9537.84 MB  C:\Windows\System32
-- 1847.31 MB  C:\Windows\SoftwareDistribution
+- 9538.04 MB  C:\Windows\System32
+- 1847.06 MB  C:\Windows\SoftwareDistribution
 - 1398.55 MB  C:\Windows\SystemApps
 - 1164.69 MB  C:\Windows\SysWOW64
 - 603.07 MB  C:\Windows\Installer
@@ -996,15 +996,15 @@
 - 155.97 MB  C:\Program Files\Chatbox\resources\app.asar
 - 122.81 MB  C:\Program Files\Microsoft\jdk-17.0.19.10-hotspot\lib\modules
 
-## ProgramData  |  C:\ProgramData  |  OK  |  3100.9 MB  |  7335 files
+## ProgramData  |  C:\ProgramData  |  OK  |  3076 MB  |  7315 files
 
 **Largest immediate subfolders**
 - 858.44 MB  C:\ProgramData\Lenovo
 - 810.8 MB  C:\ProgramData\D
 - 681.76 MB  C:\ProgramData\CyberLink
 - 481.57 MB  C:\ProgramData\Microsoft
-- 101.38 MB  C:\ProgramData\USOShared
 - 80.67 MB  C:\ProgramData\Battle.net
+- 76.51 MB  C:\ProgramData\USOShared
 - 59.65 MB  C:\ProgramData\Package Cache
 - 11.85 MB  C:\ProgramData\Windows Master Store
 - 9.79 MB  C:\ProgramData\USOPrivate

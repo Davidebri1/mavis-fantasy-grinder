@@ -16,3 +16,52 @@
 06:33:12      still there: C:\Users\D\.local\share\opencode\worktree\c105e5fa0c05ccd77deee8aee0db82f35cd05998
 06:34:36    batch 6/50 paths=12 moved=12 failed=0
 06:36:35    batch 7/50 paths=21 moved=21 failed=0
+06:39:33    batch 8/50 paths=30 moved=30 failed=0
+06:39:33    batch 9/50 paths=60 moved=0 failed=0
+06:39:33    batch 10/50 paths=60 moved=0 failed=0
+06:39:33    batch 11/50 paths=60 moved=0 failed=0
+06:39:33    batch 12/50 paths=60 moved=0 failed=0
+06:39:33    batch 13/50 paths=60 moved=0 failed=0
+06:39:33    batch 14/50 paths=60 moved=0 failed=0
+06:39:33    batch 15/50 paths=60 moved=0 failed=0
+06:39:33    batch 16/50 paths=60 moved=0 failed=0
+06:39:33    batch 17/50 paths=60 moved=0 failed=0
+06:39:34    batch 18/50 paths=60 moved=0 failed=0
+06:39:34    batch 19/50 paths=60 moved=0 failed=0
+06:39:34    batch 20/50 paths=60 moved=0 failed=0
+06:39:34    batch 21/50 paths=60 moved=0 failed=0
+06:39:34    batch 22/50 paths=60 moved=0 failed=0
+06:39:34    batch 23/50 paths=60 moved=0 failed=0
+06:39:34    batch 24/50 paths=60 moved=0 failed=0
+06:39:34    batch 25/50 paths=60 moved=0 failed=0
+06:39:34    batch 26/50 paths=60 moved=0 failed=0
+06:39:34    batch 27/50 paths=60 moved=0 failed=0
+06:39:34    batch 28/50 paths=60 moved=0 failed=0
+06:39:34    batch 29/50 paths=60 moved=0 failed=0
+06:39:34    batch 30/50 paths=60 moved=0 failed=0
+06:39:34    batch 31/50 paths=60 moved=0 failed=0
+06:39:34    batch 32/50 paths=60 moved=0 failed=0
+06:39:34    batch 33/50 paths=60 moved=0 failed=0
+06:39:34    batch 34/50 paths=60 moved=0 failed=0
+06:39:35    batch 35/50 paths=60 moved=0 failed=0
+06:39:35    batch 36/50 paths=60 moved=0 failed=0
+06:39:35    batch 37/50 paths=60 moved=0 failed=0
+06:39:35    batch 38/50 paths=60 moved=0 failed=0
+06:39:35    batch 39/50 paths=60 moved=0 failed=0
+06:39:35    batch 40/50 paths=60 moved=0 failed=0
+06:39:35    batch 41/50 paths=60 moved=0 failed=0
+06:39:35    batch 42/50 paths=60 moved=0 failed=0
+06:39:35    batch 43/50 paths=60 moved=0 failed=0
+06:39:35    batch 44/50 paths=60 moved=0 failed=0
+06:39:35    batch 45/50 paths=60 moved=0 failed=0
+06:39:35    batch 46/50 paths=60 moved=0 failed=0
+06:39:35    batch 47/50 paths=60 moved=0 failed=0
+06:39:35    batch 48/50 paths=60 moved=0 failed=0
+06:39:35    batch 49/50 paths=60 moved=0 failed=0
+06:43:07    batch 50/50 paths=58 moved=58 failed=0
+06:43:32  BATCHED DELETE v2 START exists=True Cfree=0.318
+06:43:53  round 1: dirs=14534 files=76178 Cfree=0.317
+06:43:57  round 1: candidates=2250
+06:45:41    batch 1/103 paths=22 moved=22 failed=0 Cfree=5.68
+06:47:05    batch 2/103 paths=22 moved=22 failed=0 Cfree=5.641
+06:48:31    batch 3/103 paths=22 moved=22 failed=0 Cfree=5.494

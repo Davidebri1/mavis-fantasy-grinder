@@ -1,0 +1,49 @@
+[
+ {
+  "action": "commit",
+  "stage": "add",
+  "repo": "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+  "files": [
+   "tools/cloudflare_worker.js",
+   "tools/collider_config.py",
+   "web/configurator.html"
+  ],
+  "message": "feat(theme): rename Quorum provider to Convene and read the theme store fresh",
+  "body": "The Quorum model provider is renamed to Convene across the Python config and the configurator page.\ncloudflare_worker.js now reads the theme store on each request instead of caching it at module load, so theme edits appear without a redeploy.\nThe API keys already present in these files are unchanged by this commit; they still need to move to a secret store separately."
+ },
+ {
+  "action": "commit",
+  "stage": "add",
+  "repo": "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+  "files": [
+   "dev/mavis_make_comparison_sheet.py",
+   "dev/mavis_publish_market_posters.ps1",
+   "dev/mavis_restore_market_posters.py",
+   "dev/mavis-market-poster-restore"
+  ],
+  "message": "chore(dev): add market poster restore, publish and comparison tooling",
+  "body": "Scripts used to restore and publish the market posters, plus the source images and restore report they work from."
+ },
+ {
+  "action": "commit",
+  "stage": "add",
+  "repo": "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+  "files": [
+   "docs/QA_mavis-market-poster-resolution.md",
+   "docs/QA_mavis-pc-stutter-and-display.md",
+   "docs/shots/mavis-argon-home-405.png",
+   "docs/shots/mavis-lw-srcmain-gallery-405.png",
+   "docs/shots/mavis-market-posters-before-after.png",
+   "docs/shots/mavis-lw-srcmain"
+  ],
+  "message": "docs: record market poster resolution and PC stutter QA with screenshots",
+  "body": "QA write-ups for the market poster resolution and the PC stutter/display issue, with the screenshots they reference."
+ },
+ {
+  "action": "push",
+  "repo": "C:\\Users\\D\\Documents\\collider_flutter_ARGON_8474",
+  "remote": "origin",
+  "branch": "closeout/base-8474",
+  "setup": true
+ }
+]

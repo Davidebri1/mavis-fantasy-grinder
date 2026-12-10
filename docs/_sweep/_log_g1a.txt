@@ -1,0 +1,4 @@
+﻿COMMIT-OK|C:\Users\D\Documents\collider_flutter_ARGON_8474|65871ed|feat(theme): rename Quorum provider to Convene and read the theme store fresh
+COMMIT-OK|C:\Users\D\Documents\collider_flutter_ARGON_8474|70b004e|chore(dev): add market poster restore, publish and comparison tooling
+COMMIT-OK|C:\Users\D\Documents\collider_flutter_ARGON_8474|b47cedd|docs: record market poster resolution and PC stutter QA with screenshots
+PUSH-0|C:\Users\D\Documents\collider_flutter_ARGON_8474|origin/closeout/base-8474|branch 'closeout/base-8474' set up to track 'origin/closeout/base-8474'. // To https://github.com/Davidebri1/collider-flutter-claude.git //  * [new branch]      closeout/base-8474 -> closeout/base-8474

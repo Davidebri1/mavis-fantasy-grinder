@@ -1,20 +1,20 @@
 # Outlier — Operator Runbook
 
-For the customer / ops team. **Last verified 2026-11-17 against the live Cloudflare Worker + Pages deployment and this repo's tip.**
+For the customer / ops team. **Last verified 2026-11-27 against the live Cloudflare Worker + Pages deployment and this repo's tip.**
 
 ## What is live today
 
 | Component | Where | Status |
 |---|---|---|
-| React frontend | **Cloudflare Pages** — <https://mavis-fantasy-grinder.pages.dev> | **Live.** Built from `frontend/react/` (`VITE_API_URL=https://mavis-fantasy-grinder-api.ebridavid.workers.dev`), published by `scripts/mavis-deploy-cloudflare.mjs`, verified by `mavis-verify-deploy.mjs`. |
-| Optimizer & REST API | **Cloudflare Worker** — <https://mavis-fantasy-grinder-api.ebridavid.workers.dev> | **Live.** Serves `/api/health/`, `/api/slates/`, `/api/players/`, `/api/optimize/`, `/api/import/*`, `/api/export/*` at the edge via `backend/django/worker/mavis-container-proxy.mjs` + `mavis-edge-api.mjs` (zero solver code in client bundle). |
+| React frontend | **Cloudflare Pages** — <https://outlier-dfs-optimizer.pages.dev> | **Live.** Built from `frontend/react/` (`VITE_API_URL=https://outlier-dfs-optimizer-api.ebridavid.workers.dev`), published by `scripts/mavis-deploy-cloudflare.mjs`, verified by `mavis-verify-deploy.mjs`. The old project `mavis-fantasy-grinder.pages.dev` still serves the same fixed build and is kept only until Dave deletes it. |
+| Optimizer & REST API | **Cloudflare Worker** — <https://outlier-dfs-optimizer-api.ebridavid.workers.dev> | **Live.** Serves `/api/health/`, `/api/slates/`, `/api/players/`, `/api/optimize/`, `/api/import/*`, `/api/export/*` at the edge via `backend/django/worker/mavis-container-proxy.mjs` + `mavis-edge-api.mjs` (zero solver code in client bundle). |
 | Django + Postgres (full container target) | `backend/django` (`wrangler.containers.jsonc`, `Dockerfile`) | **Ready & CI-tested.** Optional container upgrade when Workers Paid + Docker daemon are active; `mavis-container-proxy.mjs` automatically forwards to `env.DJANGO_CONTAINER` when bound. |
 
 ## Health checks
 
 ```bash
 # Frontend (live)
-curl -I https://mavis-fantasy-grinder.pages.dev/
+curl -I https://outlier-dfs-optimizer.pages.dev/
 # → 200 OK, Content-Type: text/html
 
 # Is the live site the build you think it is?
@@ -22,9 +22,14 @@ cd frontend/react
 node scripts/mavis-verify-deploy.mjs
 # → hashes every asset the live HTML references and compares it with dist/
 
+# Are the published rosters real? A reachable slate is not the same thing as
+# a slate that could be read. The reason for a failure is in the body.
+curl -s https://outlier-dfs-optimizer-api.ebridavid.workers.dev/api/slates/?sport=nfl
+# → 200 with the live slate, or 503 with {"code":"live_slate_unavailable","message":"..."}
+
 # Backend liveness (live)
-curl https://mavis-fantasy-grinder-api.ebridavid.workers.dev/api/health/
-# → {"status":"ok","service":"fantasy-grinder-api","version":"1.0.0","db":"ok"}
+curl https://outlier-dfs-optimizer-api.ebridavid.workers.dev/api/health/
+# → {"status":"ok","service":"outlier-edge-api","version":"1.0.0","db":"ok"}
 ```
 
 **A deploy is not finished until `mavis-verify-deploy.mjs` passes.** A command returning zero is not
@@ -32,13 +37,19 @@ proof that the live site serves the new build.
 
 ## Common operations
 
-### Re-seed sample data (NBA/MMA/Golf slates with players)
+### There is no sample data to seed — on purpose
 
-```bash
-# Render shell, or locally:
-cd backend/django
-python manage.py load_sample_data --reset
-```
+The edge API and the app ship no substitute roster of any kind. When
+DraftKings cannot be reached, `/api/slates/` and `/api/players/` answer
+`503 live_slate_unavailable` with the actual reason, and the app puts that
+reason on the screen with an empty pool. The DraftKings slate is pulled by
+the customer's own browser (`src/lib/dk-live.ts`), because DraftKings refuses
+requests from datacenter IP ranges — the Worker gets a 403 from Akamai.
+
+Do not add a seeded fallback. A roster with invented prices and projections
+in front of a customer who is about to enter real money is the one failure
+mode this app must never have. The rule is enforced by a test:
+`frontend/react/src/lib/no-fallbacks.test.ts`.
 
 ### Tail the Django logs
 
@@ -90,7 +101,7 @@ Migrations live under each app: `apps/<app>/migrations/*.py`.
 ```bash
 cd frontend/react
 npm run build
-node scripts/mavis-deploy-cloudflare.mjs
+node scripts/mavis-deploy-cloudflare.mjs      # project: outlier-dfs-optimizer
 node scripts/mavis-verify-deploy.mjs      # must pass before you call it done
 ```
 

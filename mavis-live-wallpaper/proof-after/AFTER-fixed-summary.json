@@ -1,0 +1,67 @@
+{
+  "label": "AFTER-fixed",
+  "url": "http://127.0.0.1:8501",
+  "recoveredFromPause": true,
+  "recoveredFromReset": true,
+  "frames": [
+    "3s:p3.23",
+    "6s:p6.81",
+    "9s:p9.83",
+    "12s:p0.51",
+    "15s:p3.52",
+    "18s:p6.54"
+  ],
+  "log": [
+    {
+      "step": "0 wallpaper running",
+      "n": 1,
+      "paused": false,
+      "ct": 0.1,
+      "rs": 4,
+      "op": "1"
+    },
+    {
+      "step": "A paused by the browser",
+      "n": 1,
+      "paused": false,
+      "ct": 1.2,
+      "rs": 4,
+      "op": "1"
+    },
+    {
+      "step": "A +4s",
+      "n": 1,
+      "paused": false,
+      "ct": 5.22,
+      "rs": 4,
+      "op": "1"
+    },
+    {
+      "step": "A +10s",
+      "n": 1,
+      "paused": false,
+      "ct": 11.24,
+      "rs": 4,
+      "op": "1"
+    },
+    {
+      "step": "B +5s after reset",
+      "n": 1,
+      "paused": false,
+      "ct": 4.96,
+      "rs": 4,
+      "op": "1"
+    },
+    {
+      "step": "B +12s after reset",
+      "n": 1,
+      "paused": false,
+      "ct": 11.99,
+      "rs": 4,
+      "op": "1"
+    }
+  ],
+  "errs": [
+    "pageerror: Error"
+  ]
+}
