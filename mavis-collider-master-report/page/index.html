@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<title>Collider master project — the report</title>
+<title>Collider master project - the report</title>
 <style>
 :root{
   --bg:#0b0c0f; --panel:#121419; --panel2:#171a21; --line:rgba(255,255,255,.10);
@@ -30,11 +30,11 @@ p{margin:.5em 0}
 .tag.g{color:var(--green)} .tag.r{color:var(--red)}
 .panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:17px}
 .master{border:1px solid var(--goldline);background:linear-gradient(180deg,#191610 0%,#121419 52%);border-radius:16px;padding:20px 18px}
-.answer-line{font-family:ui-serif,Georgia,serif;font-size:clamp(19px,4.7vw,26px);line-height:1.28;margin:0 0 .4em}
+.answer-line{font-family:ui-serif,Georgia,serif;font-size:clamp(18px,4.4vw,24px);line-height:1.3;margin:0 0 .35em}
 .answer-line code{font-family:ui-monospace,Consolas,monospace;font-size:.84em;color:var(--gold);background:rgba(227,179,92,.1);padding:2px 6px;border-radius:6px;word-break:break-word}
 .why{color:var(--dim);margin:0 0 1.1em;max-width:74ch}
 .evi{list-style:none;margin:0;padding:0}
-.evi li{display:grid;grid-template-columns:82px 1fr;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.06)}
+.evi li{display:grid;grid-template-columns:88px 1fr;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.06)}
 .evi li:first-child{border-top:0}
 .evi .k{font-size:10.5px;letter-spacing:.09em;color:var(--faint);text-transform:uppercase;padding-top:3px}
 .evi .v{color:var(--ink);min-width:0}
@@ -47,7 +47,7 @@ code{overflow-wrap:anywhere}
 .gold{color:var(--gold)} .green{color:var(--green)} .red{color:var(--red)} .dim{color:var(--dim)} .faint{color:var(--faint)}
 a{color:var(--slate);text-decoration:none;border-bottom:1px solid rgba(147,167,196,.3)}
 a:hover{color:#d3e3f7;border-bottom-color:#d3e3f7}
-.sub{font-size:13.5px;color:var(--dim);margin:.2em 0 1em;max-width:70ch}
+.sub{font-size:13.5px;color:var(--dim);margin:.2em 0 1em;max-width:72ch}
 .scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:13px;background:var(--panel);max-width:100%}
 table{border-collapse:separate;border-spacing:0;width:100%;font-size:13px}
 table.t{min-width:840px}
@@ -60,7 +60,7 @@ tr:last-child td{border-bottom:0}
 td.sticky,th.sticky{position:sticky;left:0;z-index:2;background:#14171d}
 th.sticky{z-index:4}
 tr.win td.sticky{background:#1c1a13}
-tr.win td{background:rgba(227,179,92,.045)}
+tr.win td{background:rgba(227,179,92,.05)}
 .shot{width:84px;border-radius:9px;border:1px solid rgba(255,255,255,.14);display:block;background:#000}
 .noshot{width:84px;height:162px;border-radius:9px;border:1px dashed rgba(255,255,255,.14);display:flex;align-items:center;
   justify-content:center;text-align:center;color:var(--faint);font-size:10.5px;padding:6px;background:#0f1116}
@@ -89,9 +89,12 @@ ul.plain li{padding:5px 0;border-bottom:1px solid rgba(255,255,255,.05)}
 ul.plain li:last-child{border-bottom:0}
 .winbar{border:1px solid var(--goldline);background:linear-gradient(180deg,#191610,#121419);border-radius:14px;padding:16px 17px}
 .foot{color:var(--faint);font-size:12.5px}
-.foot p{max-width:76ch}
+.foot p{max-width:78ch}
 .badge{display:inline-block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#12141a;
   background:var(--gold);border-radius:5px;padding:2px 7px;font-weight:700;vertical-align:2px}
+.axis{font-family:ui-monospace,Consolas,monospace;font-size:12px;color:var(--dim)}
+.axis b{color:var(--ink);font-weight:600}
+.quote{border-left:2px solid var(--goldline);padding:2px 0 2px 12px;color:var(--dim);font-style:italic;max-width:70ch}
 </style>
 </head>
 <body>
@@ -99,8 +102,8 @@ ul.plain li:last-child{border-bottom:0}
 
 <header>
   <p class="eyebrow">Mavis &middot; Collider master project &middot; <span id="stamp"></span></p>
-  <h1>Which Collider tree is the master?</h1>
-  <p class="lede">There are 65 Collider folders on this machine, 28 of them real git repositories. One of them has to become the master. Below: every tree with its own evidence, every change made on 2026-12-10, and exactly where the four numbers come from. Nothing was changed, merged or deployed to produce this report &mdash; it only reads.</p>
+  <h1>Which Collider project is the master?</h1>
+  <p class="lede">Judged the way the brief says to judge: on design, aesthetics, integration and completeness against Apple's Human Interface Guidelines - read off the phone captures. A live URL answering, a local run, a passing test suite and how recent a commit is carry no points. Every Collider tree on this machine is inventoried underneath, with dated evidence. Nothing was changed, merged or deployed to produce this report.</p>
   <ul class="chips" id="chips"></ul>
 </header>
 
@@ -108,27 +111,39 @@ ul.plain li:last-child{border-bottom:0}
 
 <section class="master">
   <p class="tag">The answer</p>
-  <p class="answer-line">Make <code>C:\Users\D\Documents\collider-source-Mimo</code> the master project.</p>
-  <p class="why">It is the only tree whose default branch carries the newest work of the day &mdash; <code>origin/main</code> at <b>1ad6a2c</b>, 2026-12-10 22:56 &mdash; and the live hosted build for it serves that same work.</p>
+  <p class="answer-line">Master project: the repository <code>Davidebri1/collider-flutter-claude</code>, branch <code>feat/home-consensus-voting-20261210</code> &mdash; and its working copy on this machine is <code>C:\Users\D\Documents\collider_flutter_ARGON_8474</code>.</p>
+  <p class="why">It is the only project where the consensus voting UI, the comparison screen and the settings popup exist at all, and the only build where the verdict, the model chips and the reasoning level reach one screen. It is also the most advanced line of work: 66 commits ahead of that repository's default branch.</p>
   <ul class="evi">
-    <li><span class="k">Newest</span><span class="v">Its default branch head <span class="mono gold">1ad6a2c</span> is dated 2026-12-10 <b>22:56</b>. Every other tree's default branch stopped between 06:47 and 11:57 the same day. The live build <a href="https://collider-build-source-main.pages.dev/">collider-build-source-main</a> was deployed from that commit's neighbour <span class="mono">902ed44</span> (22:54).</span></li>
-    <li><span class="k">Shipped</span><span class="v">The premium theme market and its phone layout are merged into that default branch as <span class="mono">9052a98</span> (<code>lib/features/theme/premium_theme_market_view.dart</code>, <code>lib/main.dart</code>) with before/after 405&nbsp;px QA shots. The live wallpaper plays again after the browser takes playback away &mdash; <span class="mono">4b6e9fc</span> (<code>lib/features/theme/live_cover_video_web.dart</code>). The market media rebuild and the QA record pointing at the production deployment of <code>origin/main</code> (<span class="mono">2b8c78c</span>) are on it too.</span></li>
-    <li><span class="k">Tests</span><span class="v">10 test files / 62 test cases in this checkout; the review clone of the same upstream (<code>.mavis-review\source-main</code>) holds 20 files / 100 cases &mdash; the largest tree of the family.</span></li>
-    <li><span class="k">Live</span><span class="v">Live remote (<a href="https://github.com/Davidebri1/collider-source">Davidebri1/collider-source</a>), 89 branches, clean working copy, and a live hosted build.</span></li>
-    <li><span class="k">Runner-up</span><span class="v"><code>.mavis-review\source-main</code> &mdash; the same upstream, a review clone of it. Same default branch, slightly fewer points: no memex in the checkout.</span></li>
+    <li><span class="k">Why that one</span><span class="v">The consensus voting UI exists in <b>no other tree and on no other branch</b> on this machine - <code>lib/features/home/home_vote_columns.dart</code>, <code>lib/features/consensus/consensus_comparison_screen.dart</code> and <code>lib/features/settings/settings_popup.dart</code> are on that branch only. Its build is the only capture where the consensus verdict, the model chips and the thinking level sit together over the composer.</span></li>
+    <li><span class="k">Working copy</span><span class="v"><code>C:\Users\D\Documents\collider_flutter_ARGON_8474</code> - it holds that branch locally, its working copy is <b>clean</b> (0 uncommitted files), it is the most complete copy of the repository (<b>143 lib files</b> against 106-118 in the siblings), and its checked-out commit is only <b>7 commits</b> from the voting branch, so the two lines sit next to each other. The other candidates for that branch: <code>collider_flutter_OCT25_HIGHLIGHT_41923</code> (30 uncommitted files) and <code>.mavis-review/oct25-41923</code> (a 03-12 review snapshot, 106 lib files).</span></li>
+    <li><span class="k">Best screen</span><span class="v">The highest-scoring capture in the set is <b>80/100</b> and it belongs to <code>collider_unified_7423</code>: the only build with a mode switch (<span class="mono">3/5&middot;3D Map | Side-by-Side</span>) and a Split rail over a photograph. That tree has <b>no remote at all</b>, so it is a local workspace, not a shared project - it cannot be the master as it stands. Its consensus sheet and its labelled tab bar are worth carrying into the master.</span></li>
+    <li><span class="k">Still to do</span><span class="v">Merge <code>feat/home-consensus-voting-20261210</code> into the default branch <code>session-8473-argon-high</code> - no default branch anywhere on this machine carries the voting UI. Fix the <b>duplicated paragraph</b> on the consensus card in that build. Port the unified tree's consensus sheet and the labelled tab bar (the <code>glm533</code> build) into the master.</span></li>
   </ul>
-  <p class="tag r" style="margin-top:1.3em">The one thing still missing</p>
-  <p class="why" style="margin-bottom:.6em">The <b>Home&nbsp;+&nbsp;Consensus voting redesign</b> and its <b>settings popup</b> (<span class="mono">beef011</span>, <code>lib/features/home/home_vote_columns.dart</code>, <code>lib/features/consensus/consensus_comparison_screen.dart</code>, <code>lib/features/settings/settings_popup.dart</code>) are <b class="red">not merged into any default branch on this machine</b>. It sits on the branch <code>feat/home-consensus-voting-20261210</code> in the collider-flutter-claude family and is deployed at <a href="https://collider-build-home-consensus-vote.pages.dev/">collider-build-home-consensus-vote</a>. Merging that branch into the master is the first job.</p>
-  <p class="why" style="margin-bottom:0">Also outstanding on the master: the memex drop-in is merged into <i>this tree's own</i> main branch (<span class="mono">origin/collider-source-mimo/main</span> @ <span class="mono">8cc4bc7</span>, 1097 files under <code>third_party/memex</code>) but not yet into <code>origin/main</code>. The upstream's <code>main</code> has it (1098 files) &mdash; one merge away.</p>
+
+  <p class="tag r" style="margin-top:1.4em">The collider-source-Mimo folder - the evidence, your call</p>
+  <p class="quote" style="margin-bottom:.8em">You said that folder is a dead project and is not collider-source main. Here is what it actually points at, so you can judge it yourself. Nothing here says you are wrong; the folder is a <b>stale working copy of a live upstream</b>.</p>
+  <ul class="evi">
+    <li><span class="k">Remote</span><span class="v"><code>https://github.com/Davidebri1/collider-source.git</code> - the same upstream the live build <a href="https://collider-build-source-main.pages.dev/">collider-build-source-main</a> is deployed from, and that deployment was made from this repository 57 minutes before this report. The upstream is live and moving.</span></li>
+    <li><span class="k">Default branch</span><span class="v"><code>origin/main</code> at <span class="mono gold">1ad6a2c</span>, 2026-12-10 22:56 - the newest commit of the day in that repository.</span></li>
+    <li><span class="k">Where the folder is</span><span class="v">checked out on <code>feature/mavis-memex-dropin</code> at <span class="mono">3a4aadd</span> (2026-12-10 11:54) - <b>175 commits behind</b> <code>origin/main</code> and 8 ahead of it; working copy clean; the memex drop-in on disk; 108 lib files. It did not follow the upstream.</span></li>
+    <li><span class="k">Its own main</span><span class="v"><code>origin/collider-source-mimo/main</code> at <span class="mono">8cc4bc7</span> - a different branch from <code>origin/main</code>, and the one that carries the memex drop-in (1097 files under <code>third_party/memex</code>) and the restored Gemini OAuth source.</span></li>
+    <li><span class="k">Same repo</span><span class="v">four other local folders: <code>collider-source_v9_2_0</code> (149 behind, <b>30 uncommitted files</b>), <code>.mavis-review/source-main</code> (22 behind / 1 ahead, 146 lib files, clean, but it is a review clone), the cloud-workspace clone <code>mavis-flutter-app-cloud-workspace-2026-12-07\mavis</code> (its own <code>origin/main</code> at <span class="mono">b0301e6</span>, 159 lib files, no memex) and <code>collider-source-main</code> (no git at all, 85 lib files).</span></li>
+    <li><span class="k">On the screens</span><span class="v">the collider-source project scores <b>53/100</b> on the captures - its build shows the market's model picker over a blurred wallscape, with no consensus surface on screen at all.</span></li>
+  </ul>
 </section>
 
 <div class="rule"></div>
 
 <section>
   <p class="tag">Table 1 &middot; candidates</p>
-  <h2>Every Collider tree on this machine</h2>
-  <p class="sub">28 folders are real git repositories &mdash; those are the candidates, with a phone-width capture of their main screen so you can compare by eye. The remaining 37 folders are copies without git history or empty shells; they are listed under the table. Score is out of 100 and the components are in the score sheet at the end. On a phone, scroll the table sideways &mdash; the capture and the tree name stay put.</p>
-  <div class="scroll"><table class="t" id="cand"></table></div>
+  <h2>Every build, judged on the capture</h2>
+  <p class="sub">Thirteen deployed builds were captured at 405&nbsp;&times;&nbsp;780 - the phone width, the only view that is used. Each row says what that screen shows that the other twelve do not, what is wrong with it, and its four scores. On a phone, scroll the table sideways; the capture and the build name stay put.</p>
+  <div class="scroll"><table class="t" id="judged"></table></div>
+  <p class="sub" style="margin-top:.9em">Four projects have no deployed build, so they carry no capture and are <b>not scored and not penalised</b>: <code>collider COS gauntlet</code>, <code>collider_commandcode</code>, <code>collider_flutter__COS_release_20260929</code> and the v8.5 trees <code>Collider</code> / <code>Collider Proper</code> (no Flutter source).</p>
+
+  <h3 style="margin-top:1.6em">The tree inventory</h3>
+  <p class="sub">All 65 Collider folders on this machine with dated evidence for their state: last commit, remote, default branch and its head, the features actually present, and what is uncommitted. These are facts of record, not scores - nothing in this table carries weight in the decision above.</p>
+  <div class="scroll"><table class="t" id="inv"></table></div>
   <h3 style="margin-top:1.4em">The other 37 folders</h3>
   <div class="grid2">
     <div class="panel"><p class="tag" style="margin-bottom:.4em">Working copies, no git history</p><ul class="plain" id="otherA"></ul></div>
@@ -170,12 +185,15 @@ ul.plain li:last-child{border-bottom:0}
 <section>
   <p class="tag g">Score sheet</p>
   <h2>The score and the winner</h2>
-  <p class="sub">Six parts, 100 points. Every part is measured, not judged.</p>
+  <p class="sub">Four parts, 25 points each, read only from what is visible in the capture. <b>Design</b>: navigation, controls, layout and text against Apple's Human Interface Guidelines. <b>Aesthetics</b>: wallpaper and materials, glass, colour discipline, type and icons. <b>Integration</b>: whether the parts of the product are wired together on screen. <b>Completeness</b>: finished surfaces, the product's signature features present, empty and edge states handled. A live URL answering, a local run, a test count and commit recency carry <b>no points</b>.</p>
   <div class="scroll"><table class="t" id="scores"></table></div>
+  <h3 style="margin-top:1.5em">By project</h3>
+  <p class="sub">The same thirteen screens, rolled up to the project that owns them, with the folder that should be the working copy.</p>
+  <div class="scroll"><table class="tb" id="rollup"></table></div>
   <div class="winbar" style="margin-top:1.2em">
     <p class="tag" style="margin-bottom:.4em">Winner</p>
-    <p class="answer-line" style="font-size:clamp(17px,4.2vw,22px)">C:\Users\D\Documents\collider-source-Mimo &mdash; <span class="gold" id="winscore"></span> out of 100</p>
-    <p class="why" style="margin-bottom:0">It carries the newest work of the day on its default branch, ships the premium market with the phone layout, has a live remote and a live build, and keeps a clean working copy. The one feature still missing is the Home&nbsp;+&nbsp;Consensus voting redesign; the memex drop-in needs one merge into <code>origin/main</code>.</p>
+    <p class="answer-line" style="font-size:clamp(17px,4.2vw,22px)">Davidebri1/collider-flutter-claude @ feat/home-consensus-voting-20261210 &mdash; <span class="gold" id="winscore"></span>/100, working copy <span class="gold">collider_flutter_ARGON_8474</span></p>
+    <p class="why" style="margin-bottom:0">The only project holding the consensus voting UI, the comparison screen and the settings popup; the only screen where the verdict, the model chips and the reasoning level reach the composer together. The best-looking screen in the set (80/100) belongs to the local-only <code>collider_unified_7423</code> tree - carry its consensus sheet and tab bar across, and merge the voting branch into the default branch.</p>
   </div>
 </section>
 
@@ -183,7 +201,8 @@ ul.plain li:last-child{border-bottom:0}
 
 <footer class="foot">
   <p><b>What was not touched.</b> No project was changed, nothing was merged, no Collider build was deployed. This page is the only thing published: a new Cloudflare Pages project holding this report, its 13 phone captures and its data files.</p>
-  <p><b>How it was measured.</b> Read-only: git logs and refs in each tree, the closeout table, the merge log, the sweep results, and Cloudflare Pages deployment records. Captures were taken at a 405&nbsp;&times;&nbsp;780 viewport (the phone width) and downscaled to 405&nbsp;px wide JPEG.</p>
+  <p><b>How the screens were judged.</b> Each deployed build was opened at a 405&nbsp;&times;&nbsp;780 viewport, captured, and read against the four axes above. The captures are the evidence; the four projects with no deployed build were left out of the scoring rather than given a low mark.</p>
+  <p><b>How the trees were inventoried.</b> Read-only: git logs and refs in each tree, the closeout table, the merge log, the sweep results, and Cloudflare Pages deployment records.</p>
   <p><b>Where the evidence lives.</b> <code>C:\Users\D\mavis-outlier\docs\mavis-git-closeout-table.csv</code> &middot; <code>C:\Users\D\mavis-outlier\closeout-report\source\</code> &middot; <code>C:\Users\D\mavis-outlier\mavis-collider-master-report\</code></p>
 </footer>
 
