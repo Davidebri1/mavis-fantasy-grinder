@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Collider master project — the report</title>
+<style>
+:root{
+  --bg:#0b0c0f; --panel:#121419; --panel2:#171a21; --line:rgba(255,255,255,.10);
+  --ink:#e9eaee; --dim:#9aa1ad; --faint:#6d7480;
+  --gold:#e3b35c; --goldline:rgba(227,179,92,.34);
+  --green:#63c896; --red:#e46c60; --slate:#93a7c4;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);overflow-x:hidden;
+  font-family:ui-sans-serif,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  font-size:16px;line-height:1.55}
+.wrap{max-width:1020px;margin:0 auto;padding:26px 16px 80px}
+h1,h2,h3{font-family:ui-serif,Georgia,"Iowan Old Style","Times New Roman",serif;font-weight:600}
+h1{font-size:clamp(26px,6vw,38px);line-height:1.14;margin:.16em 0 .22em}
+h2{font-size:clamp(20px,4.4vw,27px);line-height:1.2;margin:0 0 .18em}
+h3{font-size:15px;margin:0 0 .3em}
+p{margin:.5em 0}
+.eyebrow{font-size:11.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--faint);margin:0}
+.lede{color:var(--dim);max-width:66ch;margin:.7em 0 1.1em}
+.rule{height:1px;margin:42px 0 36px;background:linear-gradient(90deg,transparent,rgba(255,255,255,.12) 18%,rgba(255,255,255,.12) 82%,transparent)}
+.tag{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin:0 0 .55em}
+.tag.g{color:var(--green)} .tag.r{color:var(--red)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:17px}
+.master{border:1px solid var(--goldline);background:linear-gradient(180deg,#191610 0%,#121419 52%);border-radius:16px;padding:20px 18px}
+.answer-line{font-family:ui-serif,Georgia,serif;font-size:clamp(19px,4.7vw,26px);line-height:1.28;margin:0 0 .4em}
+.answer-line code{font-family:ui-monospace,Consolas,monospace;font-size:.84em;color:var(--gold);background:rgba(227,179,92,.1);padding:2px 6px;border-radius:6px;word-break:break-word}
+.why{color:var(--dim);margin:0 0 1.1em;max-width:74ch}
+.evi{list-style:none;margin:0;padding:0}
+.evi li{display:grid;grid-template-columns:82px 1fr;gap:10px;padding:8px 0;border-top:1px solid rgba(255,255,255,.06)}
+.evi li:first-child{border-top:0}
+.evi .k{font-size:10.5px;letter-spacing:.09em;color:var(--faint);text-transform:uppercase;padding-top:3px}
+.evi .v{color:var(--ink);min-width:0}
+.evi .v b{color:#fff;font-weight:600}
+.chips{list-style:none;display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0}
+.chips li{font-size:12px;color:var(--dim);border:1px solid var(--line);border-radius:999px;padding:3px 11px;background:var(--panel)}
+code,.mono{font-family:ui-monospace,Consolas,"Cascadia Code",monospace}
+code{overflow-wrap:anywhere}
+.mono{font-size:12.5px}
+.gold{color:var(--gold)} .green{color:var(--green)} .red{color:var(--red)} .dim{color:var(--dim)} .faint{color:var(--faint)}
+a{color:var(--slate);text-decoration:none;border-bottom:1px solid rgba(147,167,196,.3)}
+a:hover{color:#d3e3f7;border-bottom-color:#d3e3f7}
+.sub{font-size:13.5px;color:var(--dim);margin:.2em 0 1em;max-width:70ch}
+.scroll{overflow-x:auto;-webkit-overflow-scrolling:touch;border:1px solid var(--line);border-radius:13px;background:var(--panel);max-width:100%}
+table{border-collapse:separate;border-spacing:0;width:100%;font-size:13px}
+table.t{min-width:840px}
+table.tb{min-width:720px}
+th{position:sticky;top:0;z-index:3;background:#161920;color:var(--dim);text-align:left;font-weight:600;
+  font-size:11px;letter-spacing:.09em;text-transform:uppercase;padding:9px 11px;white-space:nowrap;
+  border-bottom:1px solid var(--line)}
+td{padding:9px 11px;border-bottom:1px solid rgba(255,255,255,.055);vertical-align:top;color:var(--ink)}
+tr:last-child td{border-bottom:0}
+td.sticky,th.sticky{position:sticky;left:0;z-index:2;background:#14171d}
+th.sticky{z-index:4}
+tr.win td.sticky{background:#1c1a13}
+tr.win td{background:rgba(227,179,92,.045)}
+.shot{width:84px;border-radius:9px;border:1px solid rgba(255,255,255,.14);display:block;background:#000}
+.noshot{width:84px;height:162px;border-radius:9px;border:1px dashed rgba(255,255,255,.14);display:flex;align-items:center;
+  justify-content:center;text-align:center;color:var(--faint);font-size:10.5px;padding:6px;background:#0f1116}
+.tname{font-weight:600;display:block;margin-bottom:2px}
+.tpath{font-size:11px;color:var(--faint);word-break:break-all}
+.bar{height:5px;border-radius:3px;background:rgba(255,255,255,.1);overflow:hidden;min-width:56px;margin-top:5px}
+.bar i{display:block;height:100%;background:var(--gold)}
+.flag{display:inline-block;font-size:10.5px;letter-spacing:.04em;padding:1px 6px;border-radius:5px;
+  border:1px solid var(--line);color:var(--dim);margin:0 4px 3px 0;white-space:nowrap}
+.flag.on{color:var(--green);border-color:rgba(99,200,150,.35)}
+.flag.off{color:var(--faint)}
+details{border:1px solid var(--line);border-radius:12px;background:var(--panel);margin:9px 0;overflow:hidden}
+details>summary{cursor:pointer;padding:11px 14px;font-size:14px;list-style:none;display:flex;
+  justify-content:space-between;gap:10px;align-items:baseline}
+details>summary::-webkit-details-marker{display:none}
+details>summary:hover{background:rgba(255,255,255,.03)}
+details[open]>summary{border-bottom:1px solid var(--line)}
+.dbody{padding:0}
+.dbody .scroll{border:0;border-radius:0;background:transparent}
+.kv{font-size:13px;color:var(--dim)}
+.kv b{color:var(--ink)}
+.grid2{display:grid;grid-template-columns:1fr;gap:10px}
+@media(min-width:760px){.grid2{grid-template-columns:1fr 1fr}}
+ul.plain{list-style:none;margin:0;padding:0;font-size:13.5px;color:var(--dim)}
+ul.plain li{padding:5px 0;border-bottom:1px solid rgba(255,255,255,.05)}
+ul.plain li:last-child{border-bottom:0}
+.winbar{border:1px solid var(--goldline);background:linear-gradient(180deg,#191610,#121419);border-radius:14px;padding:16px 17px}
+.foot{color:var(--faint);font-size:12.5px}
+.foot p{max-width:76ch}
+.badge{display:inline-block;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:#12141a;
+  background:var(--gold);border-radius:5px;padding:2px 7px;font-weight:700;vertical-align:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<header>
+  <p class="eyebrow">Mavis &middot; Collider master project &middot; <span id="stamp"></span></p>
+  <h1>Which Collider tree is the master?</h1>
+  <p class="lede">There are 65 Collider folders on this machine, 28 of them real git repositories. One of them has to become the master. Below: every tree with its own evidence, every change made on 2026-12-10, and exactly where the four numbers come from. Nothing was changed, merged or deployed to produce this report &mdash; it only reads.</p>
+  <ul class="chips" id="chips"></ul>
+</header>
+
+<div class="rule"></div>
+
+<section class="master">
+  <p class="tag">The answer</p>
+  <p class="answer-line">Make <code>C:\Users\D\Documents\collider-source-Mimo</code> the master project.</p>
+  <p class="why">It is the only tree whose default branch carries the newest work of the day &mdash; <code>origin/main</code> at <b>1ad6a2c</b>, 2026-12-10 22:56 &mdash; and the live hosted build for it serves that same work.</p>
+  <ul class="evi">
+    <li><span class="k">Newest</span><span class="v">Its default branch head <span class="mono gold">1ad6a2c</span> is dated 2026-12-10 <b>22:56</b>. Every other tree's default branch stopped between 06:47 and 11:57 the same day. The live build <a href="https://collider-build-source-main.pages.dev/">collider-build-source-main</a> was deployed from that commit's neighbour <span class="mono">902ed44</span> (22:54).</span></li>
+    <li><span class="k">Shipped</span><span class="v">The premium theme market and its phone layout are merged into that default branch as <span class="mono">9052a98</span> (<code>lib/features/theme/premium_theme_market_view.dart</code>, <code>lib/main.dart</code>) with before/after 405&nbsp;px QA shots. The live wallpaper plays again after the browser takes playback away &mdash; <span class="mono">4b6e9fc</span> (<code>lib/features/theme/live_cover_video_web.dart</code>). The market media rebuild and the QA record pointing at the production deployment of <code>origin/main</code> (<span class="mono">2b8c78c</span>) are on it too.</span></li>
+    <li><span class="k">Tests</span><span class="v">10 test files / 62 test cases in this checkout; the review clone of the same upstream (<code>.mavis-review\source-main</code>) holds 20 files / 100 cases &mdash; the largest tree of the family.</span></li>
+    <li><span class="k">Live</span><span class="v">Live remote (<a href="https://github.com/Davidebri1/collider-source">Davidebri1/collider-source</a>), 89 branches, clean working copy, and a live hosted build.</span></li>
+    <li><span class="k">Runner-up</span><span class="v"><code>.mavis-review\source-main</code> &mdash; the same upstream, a review clone of it. Same default branch, slightly fewer points: no memex in the checkout.</span></li>
+  </ul>
+  <p class="tag r" style="margin-top:1.3em">The one thing still missing</p>
+  <p class="why" style="margin-bottom:.6em">The <b>Home&nbsp;+&nbsp;Consensus voting redesign</b> and its <b>settings popup</b> (<span class="mono">beef011</span>, <code>lib/features/home/home_vote_columns.dart</code>, <code>lib/features/consensus/consensus_comparison_screen.dart</code>, <code>lib/features/settings/settings_popup.dart</code>) are <b class="red">not merged into any default branch on this machine</b>. It sits on the branch <code>feat/home-consensus-voting-20261210</code> in the collider-flutter-claude family and is deployed at <a href="https://collider-build-home-consensus-vote.pages.dev/">collider-build-home-consensus-vote</a>. Merging that branch into the master is the first job.</p>
+  <p class="why" style="margin-bottom:0">Also outstanding on the master: the memex drop-in is merged into <i>this tree's own</i> main branch (<span class="mono">origin/collider-source-mimo/main</span> @ <span class="mono">8cc4bc7</span>, 1097 files under <code>third_party/memex</code>) but not yet into <code>origin/main</code>. The upstream's <code>main</code> has it (1098 files) &mdash; one merge away.</p>
+</section>
+
+<div class="rule"></div>
+
+<section>
+  <p class="tag">Table 1 &middot; candidates</p>
+  <h2>Every Collider tree on this machine</h2>
+  <p class="sub">28 folders are real git repositories &mdash; those are the candidates, with a phone-width capture of their main screen so you can compare by eye. The remaining 37 folders are copies without git history or empty shells; they are listed under the table. Score is out of 100 and the components are in the score sheet at the end. On a phone, scroll the table sideways &mdash; the capture and the tree name stay put.</p>
+  <div class="scroll"><table class="t" id="cand"></table></div>
+  <h3 style="margin-top:1.4em">The other 37 folders</h3>
+  <div class="grid2">
+    <div class="panel"><p class="tag" style="margin-bottom:.4em">Working copies, no git history</p><ul class="plain" id="otherA"></ul></div>
+    <div class="panel"><p class="tag r" style="margin-bottom:.4em">No app code / empty shells</p><ul class="plain" id="otherB"></ul></div>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<section>
+  <p class="tag">Table 2 &middot; change ledger</p>
+  <h2>Every change made on 2026-12-10</h2>
+  <p class="sub">344 commits were made that day across the trees; after removing the duplicates that live in several trees of the same upstream, <b>292</b> distinct commits remain. Each row shows the repository, the commit, whether it sits on that repository's default branch, and which hosted build shows it. Open a repository to read its commits.</p>
+  <div id="ledger"></div>
+  <h3 style="margin-top:1.5em">The hosted builds</h3>
+  <p class="sub">All fourteen answer HTTP 200 right now. The nine Collider builds were deployed from the same commit of the deploy repository; the newest one, <span class="mono">collider-build-source-main</span>, was deployed from the collider-source repository itself.</p>
+  <div class="scroll"><table class="tb" id="builds"></table></div>
+  <h3 style="margin-top:1.5em">The branch records (259 rows, straight from the closeout table)</h3>
+  <p class="sub">This is the table the four numbers are computed from: one row per branch, with where it was pushed, whether it was merged, and what is still left.</p>
+  <div id="branches"></div>
+</section>
+
+<div class="rule"></div>
+
+<section>
+  <p class="tag">Table 3 &middot; the numbers</p>
+  <h2>90 commits, 70 branches pushed, 10 merged, 126 not merged</h2>
+  <p class="sub">Each number is taken from <code>docs\mavis-git-closeout-table.csv</code> (259 branch rows, 37 repositories) and the git history behind it.</p>
+  <div class="scroll"><table class="tb" id="numbers"></table></div>
+  <h3 style="margin-top:1.4em">Why 126 branches did not merge</h3>
+  <p class="sub">In plain words: those branches forked before the big 12-10 merges landed &mdash; the memex platform abstraction, Smart&nbsp;Gen becoming the full memex app, and the premium market phone layout &mdash; and they edit the same files, so merging them into the default branch would overwrite work that is already there.</p>
+  <p class="sub">The files most often edited on 12-10, i.e. the ones that collide:</p>
+  <ul class="plain" id="hotfiles"></ul>
+  <div id="conflicts" style="margin-top:1em"></div>
+</section>
+
+<div class="rule"></div>
+
+<section>
+  <p class="tag g">Score sheet</p>
+  <h2>The score and the winner</h2>
+  <p class="sub">Six parts, 100 points. Every part is measured, not judged.</p>
+  <div class="scroll"><table class="t" id="scores"></table></div>
+  <div class="winbar" style="margin-top:1.2em">
+    <p class="tag" style="margin-bottom:.4em">Winner</p>
+    <p class="answer-line" style="font-size:clamp(17px,4.2vw,22px)">C:\Users\D\Documents\collider-source-Mimo &mdash; <span class="gold" id="winscore"></span> out of 100</p>
+    <p class="why" style="margin-bottom:0">It carries the newest work of the day on its default branch, ships the premium market with the phone layout, has a live remote and a live build, and keeps a clean working copy. The one feature still missing is the Home&nbsp;+&nbsp;Consensus voting redesign; the memex drop-in needs one merge into <code>origin/main</code>.</p>
+  </div>
+</section>
+
+<div class="rule"></div>
+
+<footer class="foot">
+  <p><b>What was not touched.</b> No project was changed, nothing was merged, no Collider build was deployed. This page is the only thing published: a new Cloudflare Pages project holding this report, its 13 phone captures and its data files.</p>
+  <p><b>How it was measured.</b> Read-only: git logs and refs in each tree, the closeout table, the merge log, the sweep results, and Cloudflare Pages deployment records. Captures were taken at a 405&nbsp;&times;&nbsp;780 viewport (the phone width) and downscaled to 405&nbsp;px wide JPEG.</p>
+  <p><b>Where the evidence lives.</b> <code>C:\Users\D\mavis-outlier\docs\mavis-git-closeout-table.csv</code> &middot; <code>C:\Users\D\mavis-outlier\closeout-report\source\</code> &middot; <code>C:\Users\D\mavis-outlier\mavis-collider-master-report\</code></p>
+</footer>
+
+</div>
+<script src="data.js"></script>
+<script src="branches.js"></script>
+<script src="conflicts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
